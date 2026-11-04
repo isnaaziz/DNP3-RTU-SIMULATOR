@@ -1,7 +1,9 @@
 mod model;
 mod outstation;
+mod pki;
 mod sim;
 mod state;
+mod tls;
 mod web;
 
 use std::collections::VecDeque;

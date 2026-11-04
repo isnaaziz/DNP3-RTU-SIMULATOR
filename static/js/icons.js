@@ -9,5 +9,6 @@ export const ICON = {
   chart: svg("0 0 24 24", 2, `<path d="M3 3v18h18"/><path d="M6 15l4-5 4 3 6-7"/>`),
   pencil: svg("0 0 24 24", 2, `<path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16v4zM13.5 6.5l4 4"/>`),
   trash: svg("0 0 24 24", 2, `<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>`),
+  unlock: svg("0 0 24 24", 2, `<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/>`),
   lock: svg("0 0 24 24", 2, `<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>`),
 };

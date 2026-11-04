@@ -104,6 +104,8 @@ pub struct Settings {
     pub master_address: u16,
     pub event_buffer: u16,
     pub unsolicited: bool,
+    #[serde(default)]
+    pub tls: bool,
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
@@ -438,6 +440,7 @@ impl Config {
                 master_address: 1,
                 event_buffer: 200,
                 unsolicited: true,
+                tls: false,
             },
             next_id: points.len() as u64 + 1,
             points,

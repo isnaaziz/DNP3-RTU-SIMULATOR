@@ -16,6 +16,7 @@ dialog { border: 0; border-radius: 8px; padding: 0; width: min(580px, calc(100vw
 dialog::backdrop { background: rgba(31,49,80,.45); }
 dialog form { display: grid; gap: 12px; padding: 18px; }
 dialog h2 { margin: 0; font-size: 18px; color: var(--navy); }
+.tls-certs { border: 1px solid var(--line-strong); border-radius: 5px; padding: 8px 10px; display: grid; gap: 8px; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 @media (max-width: 480px) { .grid2 { grid-template-columns: 1fr; } }
 label { display: grid; gap: 4px; font-size: 12.5px; color: var(--muted); }

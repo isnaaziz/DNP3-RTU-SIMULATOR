@@ -11,13 +11,18 @@ use dnp3::tcp::{AddressFilter, Server};
 
 use crate::model::{Kind, Point};
 use crate::state::{Runtime, Shared, now_ms};
+use crate::tls;
 
 pub async fn start(shared: &Shared) -> Result<(), String> {
-    let (settings, points) = {
+    let (settings, points, data) = {
         let mut app = shared.lock();
         app.runtime = None;
         app.connected = false;
-        (app.config.settings.clone(), app.config.points.clone())
+        (
+            app.config.settings.clone(),
+            app.config.points.clone(),
+            app.path.clone(),
+        )
     };
 
     let address: SocketAddr = format!("{}:{}", settings.bind_ip, settings.port)
@@ -44,7 +49,13 @@ pub async fn start(shared: &Shared) -> Result<(), String> {
         Feature::Disabled
     };
 
-    let mut server = Server::new_tcp_server(LinkErrorMode::Close, address);
+    let mut server = match settings.tls {
+        true => {
+            let config = tls::server_config(tls::dir(&data)).await?;
+            Server::new_tls_server(LinkErrorMode::Close, address, config)
+        }
+        false => Server::new_tcp_server(LinkErrorMode::Close, address),
+    };
     let outstation = server
         .add_outstation(
             config,
@@ -82,8 +93,10 @@ pub async fn start(shared: &Shared) -> Result<(), String> {
     app.log(
         true,
         format!(
-            "Outstation aktif di {address} (outstation {}, master {})",
-            settings.outstation_address, settings.master_address
+            "Outstation aktif di {address} via {} (outstation {}, master {})",
+            if settings.tls { "TLS" } else { "TCP" },
+            settings.outstation_address,
+            settings.master_address
         ),
     );
     Ok(())

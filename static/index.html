@@ -21,6 +21,7 @@
     </div>
   </div>
   <div class="conn" id="conn"><i></i><span>—</span></div>
+  <div class="tls-badge" id="tls-badge"></div>
   <div class="tools">
     <button class="icon-btn" id="add-btn" title="Tambah point" aria-label="Tambah point">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
@@ -169,7 +170,20 @@
       <label>Alamat master<input name="master_address" type="number" min="0" max="65519" required></label>
       <label>Event buffer per tipe<input name="event_buffer" type="number" min="1" max="65535" required></label>
       <label class="check" style="align-self:end"><input name="unsolicited" type="checkbox"> Unsolicited</label>
+      <label class="check"><input name="tls" type="checkbox"> TLS (mutual TLS)</label>
     </div>
+    <fieldset class="tls-certs">
+      <legend>Sertifikat TLS simulator</legend>
+      <div class="grid2">
+        <label>CA penerbit sertifikat FEP<input name="tls_ca" type="file" accept=".pem,.crt,.cer"></label>
+        <label>Sertifikat server<input name="tls_server_certificate" type="file" accept=".pem,.crt,.cer"></label>
+        <label>Private key server<input name="tls_server_key" type="file" accept=".pem,.key"></label>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn" id="tls-generate">Buat ulang sertifikat uji</button>
+        <button type="button" class="btn primary" id="tls-upload">Unggah sertifikat</button>
+      </div>
+    </fieldset>
     <div class="meta hidden" id="port-note"></div>
     <div class="meta">Menyimpan akan me-restart outstation; koneksi master terputus sebentar.</div>
     <div class="actions">

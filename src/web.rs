@@ -74,7 +74,35 @@ pub fn router(shared: Shared) -> Router {
         .route("/api/config/export", get(export_config))
         .route("/api/config/import", post(import_config))
         .route("/api/config/template", get(import_template))
+        .route("/api/tls/certificates", post(upload_tls))
+        .route("/api/tls/generate", post(generate_tls))
         .with_state(shared)
+}
+
+async fn upload_tls(
+    State(shared): State<Shared>,
+    Json(upload): Json<crate::tls::Upload>,
+) -> ApiResult {
+    let dir = crate::tls::dir(&shared.lock().path);
+    crate::tls::upload(dir, upload).await.map_err(ApiError)?;
+    shared
+        .lock()
+        .log(true, "Sertifikat TLS diperbarui lewat upload");
+    restart_if_tls(&shared).await
+}
+
+async fn generate_tls(State(shared): State<Shared>) -> ApiResult {
+    let dir = crate::tls::dir(&shared.lock().path);
+    crate::tls::regenerate(dir).await.map_err(ApiError)?;
+    shared.lock().log(true, "Sertifikat uji TLS dibuat ulang");
+    restart_if_tls(&shared).await
+}
+
+async fn restart_if_tls(shared: &Shared) -> ApiResult {
+    if shared.lock().config.settings.tls {
+        return apply_restart(shared).await;
+    }
+    Ok(Json(snapshot(&shared.lock())))
 }
 
 async fn asset(Path(path): Path<String>) -> Response {

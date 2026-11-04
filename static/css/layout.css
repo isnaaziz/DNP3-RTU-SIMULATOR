@@ -17,6 +17,13 @@
 .conn.on i { background: #3fbf5f; box-shadow: 0 0 0 3px rgba(63,191,95,.25); }
 .conn.wait i { background: #3fbf5f; }
 .conn.off i { background: var(--red); }
+.tls-badge {
+  display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px;
+  font-size: 12px; font-weight: 700; letter-spacing: .3px; white-space: nowrap;
+  border: 1px solid #5a6e92; color: #a9b6cc;
+}
+.tls-badge svg { width: 14px; height: 14px; }
+.tls-badge.on { background: rgba(63,191,95,.18); border-color: #3fbf5f; color: #7fe39a; }
 .tools { display: flex; gap: 8px; }
 .icon-btn {
   width: 40px; height: 40px; display: inline-grid; place-items: center;
