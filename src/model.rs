@@ -129,9 +129,6 @@ impl Settings {
         if self.port == 0 {
             return Err("port harus > 0".into());
         }
-        if self.outstation_address == self.master_address {
-            return Err("alamat outstation dan master tidak boleh sama".into());
-        }
         if self.event_buffer == 0 {
             return Err("event buffer harus > 0".into());
         }
