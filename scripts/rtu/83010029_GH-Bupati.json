@@ -77,7 +77,7 @@
       "index": 10,
       "name": "OUT-BUPATI LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +95,7 @@
       "index": 40,
       "name": "EXP-BANDARA LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -167,7 +167,7 @@
       "index": 70,
       "name": "OUT-BANDARA LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },

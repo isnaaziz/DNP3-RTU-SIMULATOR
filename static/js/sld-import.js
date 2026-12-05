@@ -62,6 +62,8 @@ function controls(outputs, statuses) {
       const status = statuses.find((s) => s.name === open.name && s.kind === "double_bit") ?? statuses.find((s) => s.name === open.name);
       const closed = status ? (status.kind === "double_bit" ? status.value === 2 : status.value === 1) : false;
       const lr = statuses.find((s) => s.name.startsWith(`${open.name.split(" ")[0]} LR`));
+      // Start in Remote (BI 1, DBI 1) so the master's commands are accepted right away.
+      if (lr) lr.value = 1;
       return {
         ...point(open, closed ? 1 : 0),
         close_index: close?.index ?? null,

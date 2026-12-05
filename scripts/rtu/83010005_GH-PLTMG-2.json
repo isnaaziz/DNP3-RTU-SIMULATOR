@@ -104,7 +104,7 @@
       "index": 40,
       "name": "INC-GSUT-2 LR",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -149,7 +149,7 @@
       "index": 70,
       "name": "INC-GSUT-1 LR",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },

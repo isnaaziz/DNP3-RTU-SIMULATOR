@@ -54,7 +54,7 @@ export const lrPoint = (point) => (point.lr ? find(point.lr.kind, point.lr.index
 export function isLocal(point) {
   const lr = lrPoint(point);
   if (!lr) return point.local;
-  return lr.kind === "double_bit" ? lr.value === 2 : lr.value !== 0;
+  return lr.kind === "double_bit" ? lr.value === 2 : lr.value === 0;
 }
 
 export function position(point) {

@@ -14,7 +14,7 @@
       "index": 1,
       "name": "WETT LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -212,7 +212,7 @@
       "index": 14,
       "name": "MAWAN LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },

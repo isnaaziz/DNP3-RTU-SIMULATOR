@@ -32,7 +32,7 @@
       "index": 7,
       "name": "MERKURI LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 8,
       "name": "POLDER LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -50,7 +50,7 @@
       "index": 9,
       "name": "EXPRESS-3 LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -194,7 +194,7 @@
       "index": 10,
       "name": "KELAPA-LIMA LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },

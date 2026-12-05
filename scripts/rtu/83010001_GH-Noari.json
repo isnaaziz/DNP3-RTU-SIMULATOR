@@ -32,7 +32,7 @@
       "index": 8,
       "name": "EXPRESS-1 LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 9,
       "name": "EXPRESS-2 LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -194,7 +194,7 @@
       "index": 10,
       "name": "BAMPEL LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -203,7 +203,7 @@
       "index": 11,
       "name": "BIANGKUK LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -212,7 +212,7 @@
       "index": 12,
       "name": "MULI LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },

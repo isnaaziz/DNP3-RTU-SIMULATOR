@@ -323,7 +323,7 @@ impl Config {
             .and_then(|lr| self.find(lr.kind, lr.index))
         {
             Some(status) if status.data.kind == Kind::DoubleBit => status.data.value == 2.0,
-            Some(status) => status.data.value != 0.0,
+            Some(status) => status.data.value == 0.0,
             None => point.data.local,
         }
     }
@@ -390,7 +390,7 @@ impl Config {
             },
             point(Kind::BinaryInput, 10, "OCR", 0.0),
             point(Kind::BinaryInput, 11, "GFR", 0.0),
-            point(Kind::BinaryInput, 12, "CB Incoming L/R", 0.0),
+            point(Kind::BinaryInput, 12, "CB Incoming L/R", 1.0),
             unit(
                 "kV",
                 PointInput {

@@ -20,7 +20,7 @@
       "class": "Event class 1, 2, 3, atau 0 untuk tanpa event.",
       "sim": "Simulasi otomatis (tombol A) atau null. mode: random, sine, ramp, toggle. min/max: rentang nilai. period_s: periode dalam detik. Untuk counter, setiap detik bertambah acak antara min dan max.",
       "feedback": "Khusus binary_output dan analog_output, atau null. Point status yang berubah saat master mengirim kontrol. binary_output -> double_bit atau binary_input; analog_output -> analog_input. travel_ms: waktu tempuh; double_bit melewati posisi intermediate selama waktu ini.",
-      "lr": "Khusus output, atau null. Point status Local/Remote yang dikirim ke master. kind: binary_input (1 = Local, 0 = Remote) atau double_bit (2 = Local, 1 = Remote). Saat bernilai Local, kontrol dari master ditolak dengan status Local. Saklar L/R di UI mengubah point ini.",
+      "lr": "Khusus output, atau null. Point status Local/Remote yang dikirim ke master. kind: binary_input (0 = Local, 1 = Remote) atau double_bit (2 = Local, 1 = Remote). Saat bernilai Local, kontrol dari master ditolak dengan status Local. Saklar L/R di UI mengubah point ini.",
       "local": "Khusus output tanpa lr. true = mode LOCAL internal, kontrol dari master ditolak (tidak dikirim ke master)."
     }
   },
@@ -64,7 +64,7 @@
       "kind": "binary_input",
       "index": 20,
       "name": "CB Incoming L/R",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "sim": null

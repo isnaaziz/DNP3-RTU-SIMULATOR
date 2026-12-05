@@ -176,7 +176,7 @@
       "index": 10,
       "name": "ANGKASA LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -185,7 +185,7 @@
       "index": 11,
       "name": "EXPRESS-4 LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -194,7 +194,7 @@
       "index": 12,
       "name": "BAMPEL LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -203,7 +203,7 @@
       "index": 13,
       "name": "MERKURI LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -212,7 +212,7 @@
       "index": 14,
       "name": "EXPRESS-3 LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -221,7 +221,7 @@
       "index": 15,
       "name": "KOMPI-2 LR",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -230,7 +230,7 @@
       "index": 16,
       "name": "EXP-BANDARA LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },

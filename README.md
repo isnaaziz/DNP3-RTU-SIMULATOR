@@ -14,7 +14,7 @@ Simulator RTU (outstation) DNP3 dengan web UI. Dibuat dengan Rust dan library `d
   - Kontrol 1 index (arah dari kode TRIP/CLOSE atau LATCH ON/OFF) atau 2 index (BO terpisah untuk Open dan Close; perintah apa pun ke index Open membuka, ke index Close menutup).
   - Analog output (g41v1–v4) ke Analog Output.
   - Feedback ke point status: BO → DBI melewati posisi intermediate selama waktu tempuh, lalu ke OFF/ON; BO → BI; AO → AI.
-  - Status Local/Remote per kontrol: point BI atau DBI dengan index sendiri (BI 1 = Local, 0 = Remote; DBI 2 = Local, 1 = Remote) yang ikut dikirim ke master. Saat Local, perintah ditolak dengan status `Local`.
+  - Status Local/Remote per kontrol: point BI atau DBI dengan index sendiri (BI 0 = Local, 1 = Remote; DBI 2 = Local, 1 = Remote) yang ikut dikirim ke master. Saat Local, perintah ditolak dengan status `Local`.
   - Index yang tidak ada dijawab `NotSupported`.
 - Unsolicited, time sync dari master, dan log semua kontrol serta koneksi master.
 - Semua konfigurasi dilakukan dari UI dan tersimpan otomatis.

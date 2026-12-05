@@ -194,7 +194,7 @@
       "index": 18,
       "name": "KOMPI-1 LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -203,7 +203,7 @@
       "index": 19,
       "name": "EXPRESS-1 LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -212,7 +212,7 @@
       "index": 20,
       "name": "PARAKO LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -221,7 +221,7 @@
       "index": 21,
       "name": "DUMMY LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -230,7 +230,7 @@
       "index": 22,
       "name": "MULI LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -239,7 +239,7 @@
       "index": 23,
       "name": "EXPRESS-2 LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -248,7 +248,7 @@
       "index": 24,
       "name": "POLDER LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },

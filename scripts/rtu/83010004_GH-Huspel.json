@@ -104,7 +104,7 @@
       "index": 10,
       "name": "EXPRESS-4 LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -176,7 +176,7 @@
       "index": 40,
       "name": "MULI LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -248,7 +248,7 @@
       "index": 70,
       "name": "KOMPI-1 LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -455,7 +455,7 @@
       "index": 100,
       "name": "DUMMY LRCB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
