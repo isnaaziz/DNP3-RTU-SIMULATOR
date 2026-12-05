@@ -2807,11 +2807,7 @@
       "class": 1,
       "close_index": null,
       "lr": null,
-      "feedback": {
-        "kind": "analog_input",
-        "index": 108,
-        "travel_ms": 2000
-      }
+      "feedback": null
     }
   ]
 }

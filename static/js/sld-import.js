@@ -59,7 +59,7 @@ function controls(outputs, statuses) {
     tags.sort((a, b) => closes(a) - closes(b) || a.index - b.index);
     const pairs = tags.length === 2 ? [[tags[0], tags[1]]] : tags.map((tag) => [tag, null]);
     return pairs.map(([open, close]) => {
-      const status = statuses.find((s) => s.name === open.name && s.kind === "double_bit") ?? statuses.find((s) => s.name === open.name);
+      const status = statuses.find((s) => s.name === open.name && s.kind === "double_bit") ?? statuses.find((s) => s.name === open.name && s.kind === "binary_input");
       const closed = status ? (status.kind === "double_bit" ? status.value === 2 : status.value === 1) : false;
       const lr = statuses.find((s) => s.name.startsWith(`${open.name.split(" ")[0]} LR`));
       // Start in Remote (BI 1, DBI 1) so the master's commands are accepted right away.
