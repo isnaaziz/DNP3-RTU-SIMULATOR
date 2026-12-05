@@ -10,18 +10,32 @@ trap 'rm -rf "$WORK"' EXIT
 mkdir "$WORK/seed"
 
 FILES=(scripts/rtu/*.json)
+# "83010007_GH-Semangga.json" -> "gh-semangga-83010007" (nama Service: huruf kecil, a-z0-9-, <= 63, diawali huruf)
+svc_name() {
+  local base id loc
+  base="$(basename "$1" .json)"
+  id="${base%%_*}"
+  loc="$(echo "${base#*_}" | tr 'A-Z' 'a-z' | sed 's/[^a-z0-9]\{1,\}/-/g; s/^-*//; s/-*$//')"
+  [[ "$loc" =~ ^[a-z] ]] || loc="rtu-$loc"
+  echo "${loc:0:$((62 - ${#id}))}-$id" | sed 's/--*/-/g'
+}
+
+SERVICES=()
 for i in "${!FILES[@]}"; do
   pod="$STS-$i"
+  svc="$(svc_name "${FILES[$i]}")"
+  SERVICES+=("$svc")
   python3 -I -c "import json,sys; json.dump(json.load(open(sys.argv[1])), open(sys.argv[2], 'w'), separators=(',', ':'))" "${FILES[$i]}" "$WORK/seed/$pod.json"
   cat >> "$WORK/services.yaml" <<EOF
 ---
 apiVersion: v1
 kind: Service
 metadata:
-  name: $pod
+  name: $svc
   namespace: $NAMESPACE
   labels:
     app: $STS
+    role: rtu
 spec:
   type: NodePort
   selector:
@@ -42,17 +56,21 @@ kubectl -n "$NAMESPACE" create configmap simulator-rtu-dnp3-seed --from-file="$W
   | kubectl apply --server-side --force-conflicts -f -
 sed "s|replicas: .*|replicas: ${#FILES[@]}|" k8s/simulator-rtu-dnp3-statefulset.yaml | kubectl apply -f -
 kubectl apply -f "$WORK/services.yaml"
+# Hapus Service per-RTU yang sudah tidak ada di daftar (RTU dihapus atau nama lama sts-N).
+kubectl -n "$NAMESPACE" get svc -l app="$STS" -o name | sed 's|service/||' \
+  | grep -vxF -e "$STS" "${SERVICES[@]/#/-e}" \
+  | xargs -r kubectl -n "$NAMESPACE" delete svc
 # Pod lama hanya memuat seed saat data kosong, jadi restart agar semua memuat isi terbaru.
 kubectl -n "$NAMESPACE" rollout restart statefulset/"$STS"
 
 NODE_IP="$(kubectl get nodes -o jsonpath='{.items[0].status.addresses[?(@.type=="InternalIP")].address}')"
 MAP="scripts/rtu-map.csv"
-echo "pod,rtu,ui,dnp3_nodeport,dnp3_cluster" > "$MAP"
+echo "service,pod,rtu,ui,dnp3_nodeport,dnp3_cluster" > "$MAP"
 for i in "${!FILES[@]}"; do
-  pod="$STS-$i"
-  ports="$(kubectl -n "$NAMESPACE" get svc "$pod" -o jsonpath='{.spec.ports[?(@.name=="http")].nodePort} {.spec.ports[?(@.name=="dnp3")].nodePort}')"
+  svc="${SERVICES[$i]}"
+  ports="$(kubectl -n "$NAMESPACE" get svc "$svc" -o jsonpath='{.spec.ports[?(@.name=="http")].nodePort} {.spec.ports[?(@.name=="dnp3")].nodePort}')"
   read -r ui dnp3 <<< "$ports"
-  echo "$pod,$(basename "${FILES[$i]}" .json),http://$NODE_IP:$ui,$NODE_IP:$dnp3,$pod.$STS.$NAMESPACE.svc.cluster.local:20000" >> "$MAP"
+  echo "$svc,$STS-$i,$(basename "${FILES[$i]}" .json),http://$NODE_IP:$ui,$NODE_IP:$dnp3,$svc.$NAMESPACE.svc.cluster.local:20000" >> "$MAP"
 done
 
 echo "${#FILES[@]} RTU dideploy. Daftar pod -> RTU -> UI dan DNP3: $MAP"
