@@ -1,0 +1,404 @@
+{
+  "settings": {
+    "bind_ip": "0.0.0.0",
+    "port": 20000,
+    "outstation_address": 1,
+    "master_address": 1,
+    "event_buffer": 200,
+    "unsolicited": false,
+    "tls": false
+  },
+  "points": [
+    {
+      "kind": "binary_input",
+      "index": 0,
+      "name": "MULI LOCKMK",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 6,
+      "name": "MULI VACF",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 7,
+      "name": "MULI DOOR-OP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 9,
+      "name": "MULI BTRF",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 0,
+      "name": "MULI IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 1,
+      "name": "MULI IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 2,
+      "name": "MULI IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 5,
+      "name": "MULI VAB SRC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 6,
+      "name": "MULI VBC SRC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 7,
+      "name": "MULI VCA SRC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 9,
+      "name": "MULI VAB LOAD",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 11,
+      "name": "MULI HLT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 12,
+      "name": "MULI NRML",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 13,
+      "name": "MULI ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 14,
+      "name": "MULI ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 15,
+      "name": "MULI ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 25,
+      "name": "MULI LR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 26,
+      "name": "MULI CB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 27,
+      "name": "MULI CB C",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 29,
+      "name": "MULI ARO",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 10,
+      "name": "MULI VBC LOAD",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 11,
+      "name": "MULI VCA LOAD",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 19,
+      "name": "MULI IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 20,
+      "name": "MULI IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 21,
+      "name": "MULI IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 22,
+      "name": "MULI IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 39,
+      "name": "MULI BTR V",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_output",
+      "index": 0,
+      "name": "MULI CB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 25
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 26,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 1,
+      "name": "MULI ARO",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 25
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 29,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 2,
+      "name": "MULI RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 25
+      },
+      "feedback": null
+    },
+    {
+      "kind": "binary_output",
+      "index": 3,
+      "name": "MULI NRML",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 25
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 12,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 4,
+      "name": "MULI ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 25
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 13,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 5,
+      "name": "MULI ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 25
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 13,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 6,
+      "name": "MULI ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 25
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 13,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 10,
+      "name": "MULI HLT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 25
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 11,
+        "travel_ms": 2000
+      }
+    }
+  ]
+}

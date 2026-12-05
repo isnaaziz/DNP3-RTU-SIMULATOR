@@ -1,0 +1,1292 @@
+{
+  "settings": {
+    "bind_ip": "0.0.0.0",
+    "port": 20000,
+    "outstation_address": 2,
+    "master_address": 1,
+    "event_buffer": 200,
+    "unsolicited": true,
+    "tls": false
+  },
+  "points": [
+    {
+      "kind": "binary_input",
+      "index": 4,
+      "name": "EXP-KURIK-1 VDCF",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 5,
+      "name": "EXP-KURIK-1 VACF",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 1,
+      "name": "SP-9 IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 2,
+      "name": "SP-9 IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 3,
+      "name": "SP-9 IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 4,
+      "name": "SP-9 I0",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 5,
+      "name": "SP-9 IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 6,
+      "name": "SP-9 IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 7,
+      "name": "SP-9 IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 8,
+      "name": "SP-9 IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 9,
+      "name": "SP-9 VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 1,
+      "name": "SP-9 CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 10,
+      "name": "SP-9 LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 11,
+      "name": "SP-9 RACK",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 12,
+      "name": "SP-9 ES",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 13,
+      "name": "SP-9 OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 14,
+      "name": "SP-9 GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 15,
+      "name": "SP-9 OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 16,
+      "name": "SP-9 GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 17,
+      "name": "SP-9 CBTR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 18,
+      "name": "SP-9 COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 19,
+      "name": "SP-9 COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 40,
+      "name": "KEBUN-COKELAT LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 41,
+      "name": "KEBUN-COKELAT RACK",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 42,
+      "name": "KEBUN-COKELAT ES",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 43,
+      "name": "KEBUN-COKELAT OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 44,
+      "name": "KEBUN-COKELAT GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 45,
+      "name": "KEBUN-COKELAT OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 46,
+      "name": "KEBUN-COKELAT GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 47,
+      "name": "KEBUN-COKELAT CBTR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 48,
+      "name": "KEBUN-COKELAT COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 49,
+      "name": "KEBUN-COKELAT COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 70,
+      "name": "EXP-KURIK-1 LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 71,
+      "name": "EXP-KURIK-1 RACK",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 72,
+      "name": "EXP-KURIK-1 ES",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 73,
+      "name": "EXP-KURIK-1 OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 74,
+      "name": "EXP-KURIK-1 GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 75,
+      "name": "EXP-KURIK-1 OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 76,
+      "name": "EXP-KURIK-1 GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 77,
+      "name": "EXP-KURIK-1 CBTR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 78,
+      "name": "EXP-KURIK-1 COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 79,
+      "name": "EXP-KURIK-1 COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 10,
+      "name": "SP-9 VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 11,
+      "name": "SP-9 VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 12,
+      "name": "SP-9 V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 13,
+      "name": "SP-9 P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 14,
+      "name": "SP-9 F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 15,
+      "name": "SP-9 PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 16,
+      "name": "SP-9 KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 17,
+      "name": "SP-9 KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 18,
+      "name": "SP-9 KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 19,
+      "name": "SP-9 KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 20,
+      "name": "SP-9 Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 30,
+      "name": "KEBUN-COKELAT IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 31,
+      "name": "KEBUN-COKELAT IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 32,
+      "name": "KEBUN-COKELAT IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 33,
+      "name": "KEBUN-COKELAT I0",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 34,
+      "name": "KEBUN-COKELAT IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 35,
+      "name": "KEBUN-COKELAT IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 36,
+      "name": "KEBUN-COKELAT IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 37,
+      "name": "KEBUN-COKELAT IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 38,
+      "name": "KEBUN-COKELAT VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 39,
+      "name": "KEBUN-COKELAT VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 40,
+      "name": "KEBUN-COKELAT VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 41,
+      "name": "KEBUN-COKELAT V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 42,
+      "name": "KEBUN-COKELAT P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 43,
+      "name": "KEBUN-COKELAT F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 44,
+      "name": "KEBUN-COKELAT PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 45,
+      "name": "KEBUN-COKELAT KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 46,
+      "name": "KEBUN-COKELAT KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 47,
+      "name": "KEBUN-COKELAT KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 48,
+      "name": "KEBUN-COKELAT KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 49,
+      "name": "KEBUN-COKELAT Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 60,
+      "name": "EXP-KURIK-1 IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 61,
+      "name": "EXP-KURIK-1 IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 62,
+      "name": "EXP-KURIK-1 IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 63,
+      "name": "EXP-KURIK-1 I0",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 64,
+      "name": "EXP-KURIK-1 IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 65,
+      "name": "EXP-KURIK-1 IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 66,
+      "name": "EXP-KURIK-1 IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 67,
+      "name": "EXP-KURIK-1 IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 68,
+      "name": "EXP-KURIK-1 VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 69,
+      "name": "EXP-KURIK-1 VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 70,
+      "name": "EXP-KURIK-1 VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 71,
+      "name": "EXP-KURIK-1 V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 72,
+      "name": "EXP-KURIK-1 P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 73,
+      "name": "EXP-KURIK-1 F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 74,
+      "name": "EXP-KURIK-1 PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 75,
+      "name": "EXP-KURIK-1 KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 76,
+      "name": "EXP-KURIK-1 KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 77,
+      "name": "EXP-KURIK-1 KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 78,
+      "name": "EXP-KURIK-1 KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 79,
+      "name": "EXP-KURIK-1 Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 90,
+      "name": "EXP-KURIK-2 IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 91,
+      "name": "EXP-KURIK-2 IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 92,
+      "name": "EXP-KURIK-2 IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 93,
+      "name": "EXP-KURIK-2 I0",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 94,
+      "name": "EXP-KURIK-2 IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 95,
+      "name": "EXP-KURIK-2 IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 96,
+      "name": "EXP-KURIK-2 IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 97,
+      "name": "EXP-KURIK-2 IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 98,
+      "name": "EXP-KURIK-2 VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 99,
+      "name": "EXP-KURIK-2 VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 31,
+      "name": "KEBUN-COKELAT CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 61,
+      "name": "EXP-KURIK-1 CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 91,
+      "name": "EXP-KURIK-2 CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 100,
+      "name": "EXP-KURIK-2 LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 101,
+      "name": "EXP-KURIK-2 RACK",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 102,
+      "name": "EXP-KURIK-2 ES",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 103,
+      "name": "EXP-KURIK-2 OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 104,
+      "name": "EXP-KURIK-2 GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 105,
+      "name": "EXP-KURIK-2 OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 106,
+      "name": "EXP-KURIK-2 GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 107,
+      "name": "EXP-KURIK-2 CBTR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 108,
+      "name": "EXP-KURIK-2 COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 109,
+      "name": "EXP-KURIK-2 COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 201,
+      "name": "EXP-KURIK-1 COM RTF",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 100,
+      "name": "EXP-KURIK-2 VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 101,
+      "name": "EXP-KURIK-2 V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 102,
+      "name": "EXP-KURIK-2 P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 103,
+      "name": "EXP-KURIK-2 F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 104,
+      "name": "EXP-KURIK-2 PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 105,
+      "name": "EXP-KURIK-2 KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 106,
+      "name": "EXP-KURIK-2 KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 107,
+      "name": "EXP-KURIK-2 KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 108,
+      "name": "EXP-KURIK-2 KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 109,
+      "name": "EXP-KURIK-2 Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_output",
+      "index": 2,
+      "name": "SP-9 CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 3,
+      "lr": {
+        "kind": "binary_input",
+        "index": 10
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 1,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 4,
+      "name": "SP-9 RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 10
+      },
+      "feedback": null
+    },
+    {
+      "kind": "binary_output",
+      "index": 6,
+      "name": "KEBUN-COKELAT CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 7,
+      "lr": {
+        "kind": "binary_input",
+        "index": 40
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 31,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 8,
+      "name": "KEBUN-COKELAT RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 40
+      },
+      "feedback": null
+    },
+    {
+      "kind": "binary_output",
+      "index": 10,
+      "name": "EXP-KURIK-1 CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 11,
+      "lr": {
+        "kind": "binary_input",
+        "index": 70
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 61,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 12,
+      "name": "EXP-KURIK-1 RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 70
+      },
+      "feedback": null
+    },
+    {
+      "kind": "binary_output",
+      "index": 14,
+      "name": "EXP-KURIK-2 CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 15,
+      "lr": {
+        "kind": "binary_input",
+        "index": 100
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 91,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 16,
+      "name": "EXP-KURIK-2 RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 100
+      },
+      "feedback": null
+    }
+  ]
+}

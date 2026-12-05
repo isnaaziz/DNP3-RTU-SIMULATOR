@@ -1,0 +1,112 @@
+{
+  "settings": {
+    "bind_ip": "0.0.0.0",
+    "port": 20000,
+    "outstation_address": 2,
+    "master_address": 1,
+    "event_buffer": 200,
+    "unsolicited": false,
+    "tls": false
+  },
+  "points": [
+    {
+      "kind": "analog_input",
+      "index": 0,
+      "name": "UFR VA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 1,
+      "name": "UFR VB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 2,
+      "name": "UFR VC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 3,
+      "name": "UFR V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 4,
+      "name": "UFR VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 5,
+      "name": "UFR VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 6,
+      "name": "UFR VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 7,
+      "name": "UFR F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 8,
+      "name": "UFR F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 9,
+      "name": "UFR F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 10,
+      "name": "UFR F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    }
+  ]
+}

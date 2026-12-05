@@ -245,6 +245,12 @@ impl Config {
         serde_json::from_str(&text).map_err(|e| format!("{}: {e}", path.display()))
     }
 
+    pub fn seed(path: &Path) -> Result<Self, String> {
+        let text = std::fs::read_to_string(path).map_err(|e| format!("{}: {e}", path.display()))?;
+        let export = serde_json::from_str(&text).map_err(|e| format!("{}: {e}", path.display()))?;
+        Self::import(export).map_err(|e| format!("{}: {e}", path.display()))
+    }
+
     pub fn save(&self, path: &Path) -> Result<(), String> {
         let text = serde_json::to_string_pretty(self).map_err(|e| e.to_string())?;
         let tmp = path.with_extension("json.tmp");

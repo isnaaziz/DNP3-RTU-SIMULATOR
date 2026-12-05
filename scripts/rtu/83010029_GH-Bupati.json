@@ -1,0 +1,760 @@
+{
+  "settings": {
+    "bind_ip": "0.0.0.0",
+    "port": 20000,
+    "outstation_address": 2,
+    "master_address": 1,
+    "event_buffer": 200,
+    "unsolicited": true,
+    "tls": false
+  },
+  "points": [
+    {
+      "kind": "analog_input",
+      "index": 1,
+      "name": "OUT-BANDARA IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 2,
+      "name": "OUT-BANDARA IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 3,
+      "name": "OUT-BANDARA IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 4,
+      "name": "OUT-BANDARA I AVG",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 9,
+      "name": "OUT-BANDARA VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 1,
+      "name": "OUT-BUPATI CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 9,
+      "name": "MULI CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 10,
+      "name": "OUT-BUPATI LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 19,
+      "name": "OUT-BANDARA COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 40,
+      "name": "EXP-BANDARA LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 43,
+      "name": "EXP-BANDARA OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 44,
+      "name": "EXP-BANDARA GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 45,
+      "name": "EXP-BANDARA OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 46,
+      "name": "EXP-BANDARA GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 47,
+      "name": "EXP-BANDARA CBTR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 48,
+      "name": "EXP-BANDARA COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 49,
+      "name": "EXP-BANDARA COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 70,
+      "name": "OUT-BANDARA LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 78,
+      "name": "OUT-BUPATI COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 79,
+      "name": "OUT-BUPATI COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 81,
+      "name": "OUT-BUPATI OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 82,
+      "name": "OUT-BUPATI OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 83,
+      "name": "OUT-BUPATI GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 84,
+      "name": "OUT-BUPATI GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 85,
+      "name": "OUT-BUPATI COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 10,
+      "name": "OUT-BANDARA VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 11,
+      "name": "OUT-BANDARA VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 12,
+      "name": "OUT-BANDARA V AVG",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 13,
+      "name": "OUT-BANDARA P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 14,
+      "name": "OUT-BANDARA F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 15,
+      "name": "OUT-BANDARA PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 16,
+      "name": "OUT-BANDARA KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 17,
+      "name": "OUT-BANDARA KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 18,
+      "name": "OUT-BANDARA KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 19,
+      "name": "OUT-BANDARA KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 20,
+      "name": "OUT-BANDARA Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 30,
+      "name": "EXP-BANDARA IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 31,
+      "name": "EXP-BANDARA IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 32,
+      "name": "EXP-BANDARA IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 33,
+      "name": "EXP-BANDARA I AVG",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 34,
+      "name": "EXP-BANDARA IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 35,
+      "name": "EXP-BANDARA IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 36,
+      "name": "EXP-BANDARA IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 37,
+      "name": "EXP-BANDARA IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 38,
+      "name": "EXP-BANDARA VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 39,
+      "name": "EXP-BANDARA VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 40,
+      "name": "EXP-BANDARA VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 41,
+      "name": "EXP-BANDARA V AVG",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 42,
+      "name": "EXP-BANDARA P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 43,
+      "name": "EXP-BANDARA F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 44,
+      "name": "EXP-BANDARA PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 45,
+      "name": "EXP-BANDARA KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 46,
+      "name": "EXP-BANDARA KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 47,
+      "name": "EXP-BANDARA KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 48,
+      "name": "EXP-BANDARA KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 49,
+      "name": "EXP-BANDARA Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 31,
+      "name": "EXP-BANDARA CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 61,
+      "name": "OUT-BANDARA CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 201,
+      "name": "OUT-BUPATI COM RTF",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 200,
+      "name": "OUT-BUPATI IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 201,
+      "name": "OUT-BUPATI IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 202,
+      "name": "OUT-BUPATI IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 204,
+      "name": "OUT-BUPATI VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 205,
+      "name": "OUT-BUPATI VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 206,
+      "name": "OUT-BUPATI VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 207,
+      "name": "OUT-BUPATI F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 208,
+      "name": "OUT-BUPATI P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 209,
+      "name": "OUT-BUPATI Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 210,
+      "name": "OUT-BUPATI PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 211,
+      "name": "OUT-BUPATI IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 212,
+      "name": "OUT-BUPATI IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 213,
+      "name": "OUT-BUPATI IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 214,
+      "name": "OUT-BUPATI IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 555,
+      "name": "OUT-BUPATI I AVG",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "counter",
+      "index": 666,
+      "name": "OUT-BUPATI V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_output",
+      "index": 2,
+      "name": "OUT-BUPATI CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 3,
+      "lr": {
+        "kind": "binary_input",
+        "index": 10
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 1,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 6,
+      "name": "EXP-BANDARA CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 7,
+      "lr": {
+        "kind": "binary_input",
+        "index": 40
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 31,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 8,
+      "name": "OUT-BUPATI RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 10
+      },
+      "feedback": null
+    },
+    {
+      "kind": "binary_output",
+      "index": 10,
+      "name": "OUT-BANDARA CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 11,
+      "lr": {
+        "kind": "binary_input",
+        "index": 70
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 61,
+        "travel_ms": 2000
+      }
+    }
+  ]
+}

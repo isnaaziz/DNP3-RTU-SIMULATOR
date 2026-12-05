@@ -1,0 +1,460 @@
+{
+  "settings": {
+    "bind_ip": "0.0.0.0",
+    "port": 20000,
+    "outstation_address": 1,
+    "master_address": 1234,
+    "event_buffer": 200,
+    "unsolicited": false,
+    "tls": false
+  },
+  "points": [
+    {
+      "kind": "binary_input",
+      "index": 0,
+      "name": "SIDOMULYO CB C",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 1,
+      "name": "SIDOMULYO CB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 5,
+      "name": "SIDOMULYO LR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 6,
+      "name": "SIDOMULYO ARO",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 7,
+      "name": "SIDOMULYO GRD TB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 0,
+      "name": "SIDOMULYO IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 1,
+      "name": "SIDOMULYO IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 2,
+      "name": "SIDOMULYO IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 4,
+      "name": "SIDOMULYO VA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 5,
+      "name": "SIDOMULYO VB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 6,
+      "name": "SIDOMULYO VC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 10,
+      "name": "SIDOMULYO PHS TB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 11,
+      "name": "SIDOMULYO NRML",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 12,
+      "name": "SIDOMULYO ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 13,
+      "name": "SIDOMULYO ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 14,
+      "name": "SIDOMULYO ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 15,
+      "name": "SIDOMULYO HLT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 20,
+      "name": "SIDOMULYO ACSF",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 22,
+      "name": "SIDOMULYO BTRF",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 23,
+      "name": "SIDOMULYO OCT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 24,
+      "name": "SIDOMULYO OCT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 25,
+      "name": "SIDOMULYO OCT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 26,
+      "name": "SIDOMULYO GFT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 34,
+      "name": "SIDOMULYO DOOR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 21,
+      "name": "SIDOMULYO BTR V",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 25,
+      "name": "SIDOMULYO IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 26,
+      "name": "SIDOMULYO IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 27,
+      "name": "SIDOMULYO IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 28,
+      "name": "SIDOMULYO SEF FLT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_output",
+      "index": 0,
+      "name": "SIDOMULYO CB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": 1,
+      "lr": {
+        "kind": "binary_input",
+        "index": 5
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 1,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 2,
+      "name": "SIDOMULYO ARO",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 5
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 6,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 3,
+      "name": "SIDOMULYO GRD TB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 5
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 7,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 6,
+      "name": "SIDOMULYO PHS TB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 5
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 10,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 7,
+      "name": "SIDOMULYO NRML",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 5
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 11,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 8,
+      "name": "SIDOMULYO ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 5
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 12,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 9,
+      "name": "SIDOMULYO ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 5
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 12,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 10,
+      "name": "SIDOMULYO ALT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 5
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 12,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 13,
+      "name": "SIDOMULYO RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 5
+      },
+      "feedback": null
+    },
+    {
+      "kind": "binary_output",
+      "index": 16,
+      "name": "SIDOMULYO HLT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": 15,
+      "lr": {
+        "kind": "binary_input",
+        "index": 5
+      },
+      "feedback": {
+        "kind": "binary_input",
+        "index": 15,
+        "travel_ms": 2000
+      }
+    }
+  ]
+}

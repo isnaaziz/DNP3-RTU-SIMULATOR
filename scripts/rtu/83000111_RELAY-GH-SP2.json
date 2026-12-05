@@ -1,0 +1,40 @@
+{
+  "settings": {
+    "bind_ip": "0.0.0.0",
+    "port": 20000,
+    "outstation_address": 10,
+    "master_address": 1,
+    "event_buffer": 200,
+    "unsolicited": true,
+    "tls": false
+  },
+  "points": [
+    {
+      "kind": "binary_input",
+      "index": 1,
+      "name": "DUMMY-101 LBS",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 1,
+      "name": "DUMMY-101 VA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 9,
+      "name": "DUMMY-101 P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    }
+  ]
+}

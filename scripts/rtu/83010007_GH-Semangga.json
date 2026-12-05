@@ -1,0 +1,1950 @@
+{
+  "settings": {
+    "bind_ip": "0.0.0.0",
+    "port": 20000,
+    "outstation_address": 10,
+    "master_address": 1,
+    "event_buffer": 200,
+    "unsolicited": true,
+    "tls": false
+  },
+  "points": [
+    {
+      "kind": "binary_input",
+      "index": 4,
+      "name": "MERKURI VDCF",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 5,
+      "name": "MERKURI VACF",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 1,
+      "name": "EXP-MERKURI IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 2,
+      "name": "EXP-MERKURI IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 3,
+      "name": "EXP-MERKURI IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 4,
+      "name": "EXP-MERKURI I0",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 5,
+      "name": "EXP-MERKURI IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 6,
+      "name": "EXP-MERKURI IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 7,
+      "name": "EXP-MERKURI IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 8,
+      "name": "EXP-MERKURI IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 9,
+      "name": "EXP-MERKURI VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 1,
+      "name": "MERKURI CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 10,
+      "name": "MERKURI LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 11,
+      "name": "MERKURI RACK",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 12,
+      "name": "MERKURI ES",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 13,
+      "name": "MERKURI OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 14,
+      "name": "MERKURI GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 15,
+      "name": "MERKURI OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 16,
+      "name": "MERKURI GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 17,
+      "name": "MERKURI CBTR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 18,
+      "name": "MERKURI COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 19,
+      "name": "MERKURI COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 40,
+      "name": "TANAH-MIRING LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 41,
+      "name": "TANAH-MIRING RACK",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 42,
+      "name": "TANAH-MIRING ES",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 43,
+      "name": "TANAH-MIRING OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 44,
+      "name": "TANAH-MIRING GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 45,
+      "name": "TANAH-MIRING OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 46,
+      "name": "TANAH-MIRING GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 47,
+      "name": "TANAH-MIRING CBTR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 48,
+      "name": "TANAH-MIRING COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 49,
+      "name": "TANAH-MIRING COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 70,
+      "name": "SIDOMULYO LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 71,
+      "name": "SIDOMULYO RACK",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 72,
+      "name": "SIDOMULYO ES",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 73,
+      "name": "SIDOMULYO OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 74,
+      "name": "SIDOMULYO GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 75,
+      "name": "SIDOMULYO OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 76,
+      "name": "SIDOMULYO GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 77,
+      "name": "SIDOMULYO CBTR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 78,
+      "name": "SIDOMULYO COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 79,
+      "name": "SIDOMULYO COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 10,
+      "name": "EXP-MERKURI VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 11,
+      "name": "EXP-MERKURI VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 12,
+      "name": "EXP-MERKURI V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 13,
+      "name": "EXP-MERKURI P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 14,
+      "name": "EXP-MERKURI F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 15,
+      "name": "EXP-MERKURI PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 16,
+      "name": "EXP-MERKURI KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 17,
+      "name": "EXP-MERKURI KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 18,
+      "name": "EXP-MERKURI KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 19,
+      "name": "EXP-MERKURI KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 20,
+      "name": "EXP-MERKURI Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 30,
+      "name": "TANAH-MIRING IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 31,
+      "name": "TANAH-MIRING IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 32,
+      "name": "TANAH-MIRING IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 33,
+      "name": "TANAH-MIRING I0",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 34,
+      "name": "TANAH-MIRING IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 35,
+      "name": "TANAH-MIRING IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 36,
+      "name": "TANAH-MIRING IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 37,
+      "name": "TANAH-MIRING IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 38,
+      "name": "TANAH-MIRING VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 39,
+      "name": "TANAH-MIRING VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 40,
+      "name": "TANAH-MIRING VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 41,
+      "name": "TANAH-MIRING V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 42,
+      "name": "TANAH-MIRING P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 43,
+      "name": "TANAH-MIRING F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 44,
+      "name": "TANAH-MIRING PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 45,
+      "name": "TANAH-MIRING KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 46,
+      "name": "TANAH-MIRING KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 47,
+      "name": "TANAH-MIRING KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 48,
+      "name": "TANAH-MIRING KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 49,
+      "name": "TANAH-MIRING Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 60,
+      "name": "SIDOMULYO IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 61,
+      "name": "SIDOMULYO IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 62,
+      "name": "SIDOMULYO IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 63,
+      "name": "SIDOMULYO I0",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 64,
+      "name": "SIDOMULYO IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 65,
+      "name": "SIDOMULYO IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 66,
+      "name": "SIDOMULYO IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 67,
+      "name": "SIDOMULYO IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 68,
+      "name": "SIDOMULYO VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 69,
+      "name": "SIDOMULYO VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 70,
+      "name": "SIDOMULYO VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 71,
+      "name": "SIDOMULYO V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 72,
+      "name": "SIDOMULYO P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 73,
+      "name": "SIDOMULYO F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 74,
+      "name": "SIDOMULYO PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 75,
+      "name": "SIDOMULYO KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 76,
+      "name": "SIDOMULYO KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 77,
+      "name": "SIDOMULYO KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 78,
+      "name": "SIDOMULYO KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 79,
+      "name": "SIDOMULYO Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 90,
+      "name": "EXP-LB-MOERDANI IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 91,
+      "name": "EXP-LB-MOERDANI IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 92,
+      "name": "EXP-LB-MOERDANI IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 93,
+      "name": "EXP-LB-MOERDANI I0",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 94,
+      "name": "EXP-LB-MOERDANI IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 95,
+      "name": "EXP-LB-MOERDANI IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 96,
+      "name": "EXP-LB-MOERDANI IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 97,
+      "name": "EXP-LB-MOERDANI IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 98,
+      "name": "EXP-LB-MOERDANI VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 99,
+      "name": "EXP-LB-MOERDANI VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 31,
+      "name": "TANAH-MIRING CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 61,
+      "name": "SIDOMULYO CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 91,
+      "name": "EXP-LB-MOERDANI CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 100,
+      "name": "EXP-LB-MOERDANI LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 101,
+      "name": "EXP-LB-MOERDANI RACK",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 102,
+      "name": "EXP-LB-MOERDANI ES",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 103,
+      "name": "EXP-LB-MOERDANI OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 104,
+      "name": "EXP-LB-MOERDANI GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 105,
+      "name": "EXP-LB-MOERDANI OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 106,
+      "name": "EXP-LB-MOERDANI GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 107,
+      "name": "EXP-LB-MOERDANI CBTR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 108,
+      "name": "EXP-LB-MOERDANI COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 109,
+      "name": "EXP-LB-MOERDANI COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 140,
+      "name": "EXP-KURIK-1 LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 141,
+      "name": "EXP-KURIK-1 RACK",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 142,
+      "name": "EXP-KURIK-1 ES",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 143,
+      "name": "EXP-KURIK-1 OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 144,
+      "name": "EXP-KURIK-1 GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 145,
+      "name": "EXP-KURIK-1 OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 146,
+      "name": "EXP-KURIK-1 GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 147,
+      "name": "EXP-KURIK-1 CBTR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 148,
+      "name": "EXP-KURIK-1 COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 149,
+      "name": "EXP-KURIK-1 COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 180,
+      "name": "EXP-KURIK-1 LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 181,
+      "name": "EXP-KURIK-1 RACK",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 182,
+      "name": "EXP-KURIK-1 ES",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 183,
+      "name": "EXP-KURIK-1 OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 184,
+      "name": "EXP-KURIK-1 GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 185,
+      "name": "EXP-KURIK-1 OCR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 186,
+      "name": "EXP-KURIK-1 GFR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 187,
+      "name": "EXP-KURIK-1 CBTR",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 188,
+      "name": "EXP-KURIK-1 COM RLY",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 189,
+      "name": "EXP-KURIK-1 COM PM",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 200,
+      "name": "MERKURI COM IO",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 201,
+      "name": "MERKURI COM RTF",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 100,
+      "name": "EXP-LB-MOERDANI VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 101,
+      "name": "EXP-LB-MOERDANI V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 102,
+      "name": "EXP-LB-MOERDANI P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 103,
+      "name": "EXP-LB-MOERDANI F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 104,
+      "name": "EXP-LB-MOERDANI PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 105,
+      "name": "EXP-LB-MOERDANI KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 106,
+      "name": "EXP-LB-MOERDANI KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 107,
+      "name": "EXP-LB-MOERDANI KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 108,
+      "name": "EXP-LB-MOERDANI KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 109,
+      "name": "EXP-LB-MOERDANI Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 120,
+      "name": "EXP-KURIK-1 IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 121,
+      "name": "EXP-KURIK-1 IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 122,
+      "name": "EXP-KURIK-1 IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 123,
+      "name": "EXP-KURIK-1 I0",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 124,
+      "name": "EXP-KURIK-1 IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 125,
+      "name": "EXP-KURIK-1 IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 126,
+      "name": "EXP-KURIK-1 IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 127,
+      "name": "EXP-KURIK-1 IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 128,
+      "name": "EXP-KURIK-1 VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 129,
+      "name": "EXP-KURIK-1 VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 130,
+      "name": "EXP-KURIK-1 VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 131,
+      "name": "EXP-KURIK-1 V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 132,
+      "name": "EXP-KURIK-1 P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 133,
+      "name": "EXP-KURIK-1 F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 134,
+      "name": "EXP-KURIK-1 PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 135,
+      "name": "EXP-KURIK-1 KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 136,
+      "name": "EXP-KURIK-1 KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 137,
+      "name": "EXP-KURIK-1 KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 138,
+      "name": "EXP-KURIK-1 KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 139,
+      "name": "EXP-KURIK-1 Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 150,
+      "name": "EXP-KURIK-1 IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 151,
+      "name": "EXP-KURIK-1 IB",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 152,
+      "name": "EXP-KURIK-1 IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 153,
+      "name": "EXP-KURIK-1 I0",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 154,
+      "name": "EXP-KURIK-1 IA-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 155,
+      "name": "EXP-KURIK-1 IB-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 156,
+      "name": "EXP-KURIK-1 IC-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 157,
+      "name": "EXP-KURIK-1 IN-FLT",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 158,
+      "name": "EXP-KURIK-1 VAB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 159,
+      "name": "EXP-KURIK-1 VBC",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 160,
+      "name": "EXP-KURIK-1 VCA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 161,
+      "name": "EXP-KURIK-1 V0",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 162,
+      "name": "EXP-KURIK-1 P",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 163,
+      "name": "EXP-KURIK-1 F",
+      "unit": "Hz",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 164,
+      "name": "EXP-KURIK-1 PF",
+      "unit": "MW",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 165,
+      "name": "EXP-KURIK-1 KWH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 166,
+      "name": "EXP-KURIK-1 KWH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 167,
+      "name": "EXP-KURIK-1 KVARH EXP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 168,
+      "name": "EXP-KURIK-1 KVARH IMP",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 169,
+      "name": "EXP-KURIK-1 Q",
+      "unit": "MVAR",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 131,
+      "name": "EXP-KURIK-1 CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 171,
+      "name": "EXP-KURIK-1 CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_output",
+      "index": 2,
+      "name": "MERKURI CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 3,
+      "lr": {
+        "kind": "binary_input",
+        "index": 10
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 1,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 4,
+      "name": "MERKURI RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 10
+      },
+      "feedback": null
+    },
+    {
+      "kind": "binary_output",
+      "index": 6,
+      "name": "TANAH-MIRING CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 7,
+      "lr": {
+        "kind": "binary_input",
+        "index": 40
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 31,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 8,
+      "name": "TANAH-MIRING RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 40
+      },
+      "feedback": null
+    },
+    {
+      "kind": "binary_output",
+      "index": 10,
+      "name": "SIDOMULYO CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 11,
+      "lr": {
+        "kind": "binary_input",
+        "index": 70
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 61,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 12,
+      "name": "SIDOMULYO RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 70
+      },
+      "feedback": null
+    },
+    {
+      "kind": "binary_output",
+      "index": 14,
+      "name": "EXP-LB-MOERDANI CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 15,
+      "lr": {
+        "kind": "binary_input",
+        "index": 100
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 91,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 16,
+      "name": "EXP-LB-MOERDANI RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 100
+      },
+      "feedback": null
+    },
+    {
+      "kind": "binary_output",
+      "index": 18,
+      "name": "EXP-KURIK-1 CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 140
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 131,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 19,
+      "name": "EXP-KURIK-1 CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 140
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 131,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 22,
+      "name": "EXP-KURIK-1 CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 140
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 131,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 23,
+      "name": "EXP-KURIK-1 CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 140
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 131,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 20,
+      "name": "EXP-KURIK-1 RMT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": 24,
+      "lr": {
+        "kind": "binary_input",
+        "index": 140
+      },
+      "feedback": null
+    }
+  ]
+}

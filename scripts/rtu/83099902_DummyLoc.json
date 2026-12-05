@@ -1,0 +1,159 @@
+{
+  "settings": {
+    "bind_ip": "0.0.0.0",
+    "port": 20000,
+    "outstation_address": 10,
+    "master_address": 1,
+    "event_buffer": 200,
+    "unsolicited": true,
+    "tls": false
+  },
+  "points": [
+    {
+      "kind": "analog_input",
+      "index": 0,
+      "name": "SPARE-1010 VA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 1,
+      "name": "SPARE-1010 V",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 4,
+      "name": "SPARE-1010 IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 0,
+      "name": "SPARE-1010 LBS",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "double_bit",
+      "index": 1,
+      "name": "SPARE-1010 CB",
+      "unit": "",
+      "value": 2,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 10,
+      "name": "SPARE-1010 OCT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 11,
+      "name": "SPARE-1010 GFT",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
+      "index": 14,
+      "name": "SPARE-1010 LRCB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 13,
+      "name": "SPARE-1010 IC",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 30,
+      "name": "SPARE-1010 IA",
+      "unit": "A",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 31,
+      "name": "SPARE-1010 VA",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "analog_input",
+      "index": 32,
+      "name": "SPARE-1010 VB",
+      "unit": "kV",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_output",
+      "index": 0,
+      "name": "SPARE-1010 LBS",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": 3,
+      "lr": {
+        "kind": "binary_input",
+        "index": 14
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 0,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 1,
+      "name": "SPARE-1010 CB",
+      "unit": "",
+      "value": 1,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": {
+        "kind": "binary_input",
+        "index": 14
+      },
+      "feedback": {
+        "kind": "double_bit",
+        "index": 1,
+        "travel_ms": 2000
+      }
+    }
+  ]
+}

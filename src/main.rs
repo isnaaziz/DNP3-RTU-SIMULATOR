@@ -16,12 +16,14 @@ struct Args {
     data: PathBuf,
     http: String,
     dnp3_port: Option<u16>,
+    seed: Option<PathBuf>,
 }
 
 fn parse_args() -> Result<Args, String> {
     let mut args = Args {
         data: PathBuf::from("simulator-data.json"),
         http: "0.0.0.0:8080".into(),
+        seed: None,
         dnp3_port: std::env::var("DNP3_PORT").ok().and_then(|v| v.parse().ok()),
     };
     let mut iter = std::env::args().skip(1);
@@ -29,6 +31,7 @@ fn parse_args() -> Result<Args, String> {
         match arg.as_str() {
             "--data" => args.data = iter.next().ok_or("--data butuh path file")?.into(),
             "--http" => args.http = iter.next().ok_or("--http butuh host:port")?,
+            "--seed" => args.seed = Some(iter.next().ok_or("--seed butuh path file")?.into()),
             "--dnp3-port" => {
                 let value = iter.next().ok_or("--dnp3-port butuh nomor port")?;
                 args.dnp3_port = Some(
@@ -39,7 +42,7 @@ fn parse_args() -> Result<Args, String> {
             }
             "-h" | "--help" => {
                 println!(
-                    "simulator-rtu-dnp3 [--data simulator-data.json] [--http 0.0.0.0:8080] [--dnp3-port 20000]"
+                    "simulator-rtu-dnp3 [--data simulator-data.json] [--http 0.0.0.0:8080] [--dnp3-port 20000] [--seed rtu.json]"
                 );
                 std::process::exit(0);
             }
@@ -57,7 +60,11 @@ async fn main() {
         eprintln!("{err}");
         std::process::exit(2);
     });
-    let mut config = Config::load(&args.data).unwrap_or_else(|err| {
+    let loaded = match &args.seed {
+        Some(seed) if !args.data.exists() && seed.exists() => Config::seed(seed),
+        _ => Config::load(&args.data),
+    };
+    let mut config = loaded.unwrap_or_else(|err| {
         eprintln!("gagal membaca penyimpanan: {err}");
         std::process::exit(1);
     });

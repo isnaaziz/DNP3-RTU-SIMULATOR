@@ -37,6 +37,7 @@ const ASSETS: &[(&str, &str)] = assets![
     "js/interactions.js",
     "js/toolbar.js",
     "js/config-io.js",
+    "js/sld-import.js",
     "js/render/index.js",
     "js/render/shared.js",
     "js/render/header.js",
