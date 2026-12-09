@@ -309,7 +309,7 @@ impl Controls {
     }
 
     fn apply_output(&self, kind: Kind, index: u16, value: f64, revert_after: Option<Duration>) {
-        let feedback = {
+        let (feedback, inverted) = {
             let mut app = self.shared.lock();
             let previous = app.config.find(kind, index).map(|p| p.data.value);
             app.set_value(kind, index, value);
@@ -327,7 +327,11 @@ impl Controls {
                     app.persist();
                 });
             }
-            feedback
+            let inverted = feedback
+                .as_ref()
+                .and_then(|f| app.config.find(f.kind, f.index))
+                .is_some_and(|p| p.data.invert);
+            (feedback, inverted)
         };
 
         let Some(feedback) = feedback else { return };
@@ -341,7 +345,7 @@ impl Controls {
                 }
             }
             Kind::BinaryInput => {
-                if value != 0.0 {
+                if (value != 0.0) != inverted {
                     1.0
                 } else {
                     0.0

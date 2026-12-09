@@ -25,16 +25,18 @@
       "unit": "",
       "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
       "index": 5,
       "name": "KEPI LR",
       "unit": "",
-      "value": 1,
+      "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
@@ -50,7 +52,7 @@
       "index": 0,
       "name": "KEPI IA",
       "unit": "A",
-      "value": 0,
+      "value": 114.11,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +61,7 @@
       "index": 1,
       "name": "KEPI IB",
       "unit": "A",
-      "value": 0,
+      "value": 82.72,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +70,7 @@
       "index": 2,
       "name": "KEPI IC",
       "unit": "A",
-      "value": 0,
+      "value": 84.85,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +79,7 @@
       "index": 5,
       "name": "KEPI VAB SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.46,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +88,7 @@
       "index": 6,
       "name": "KEPI VBC SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.05,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +97,7 @@
       "index": 7,
       "name": "KEPI VCA SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.09,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +106,7 @@
       "index": 9,
       "name": "KEPI VAB LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.42,
       "flags": 1,
       "class": 1
     },
@@ -194,7 +196,7 @@
       "index": 10,
       "name": "KEPI VBC LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 19.97,
       "flags": 1,
       "class": 1
     },
@@ -203,7 +205,7 @@
       "index": 11,
       "name": "KEPI VCA LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.47,
       "flags": 1,
       "class": 1
     },
@@ -247,8 +249,8 @@
       "kind": "analog_input",
       "index": 39,
       "name": "KEPI BTR V",
-      "unit": "",
-      "value": 0,
+      "unit": "V",
+      "value": 24.29,
       "flags": 1,
       "class": 1
     },
@@ -257,7 +259,7 @@
       "index": 1,
       "name": "KEPI LBS",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "close_index": 0,

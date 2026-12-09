@@ -14,7 +14,7 @@
       "index": 0,
       "name": "MERKURI CB C",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -25,23 +25,25 @@
       "unit": "",
       "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
       "index": 5,
       "name": "MERKURI LR",
       "unit": "",
-      "value": 1,
+      "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
       "index": 6,
       "name": "MERKURI ARO",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +61,7 @@
       "index": 0,
       "name": "TANAH-MIRING IA",
       "unit": "A",
-      "value": 0,
+      "value": 106.81,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +70,7 @@
       "index": 1,
       "name": "TANAH-MIRING IB",
       "unit": "A",
-      "value": 0,
+      "value": 132.68,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +79,7 @@
       "index": 2,
       "name": "TANAH-MIRING IC",
       "unit": "A",
-      "value": 0,
+      "value": 141.96,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +88,7 @@
       "index": 4,
       "name": "TANAH-MIRING VA",
       "unit": "kV",
-      "value": 0,
+      "value": 11.66,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +97,7 @@
       "index": 5,
       "name": "TANAH-MIRING VB",
       "unit": "kV",
-      "value": 0,
+      "value": 11.85,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +106,7 @@
       "index": 6,
       "name": "TANAH-MIRING VC",
       "unit": "kV",
-      "value": 0,
+      "value": 11.82,
       "flags": 1,
       "class": 1
     },
@@ -229,8 +231,8 @@
       "kind": "analog_input",
       "index": 21,
       "name": "TANAH-MIRING BTR V",
-      "unit": "",
-      "value": 0,
+      "unit": "V",
+      "value": 26.22,
       "flags": 1,
       "class": 1
     },
@@ -265,7 +267,7 @@
       "kind": "analog_input",
       "index": 28,
       "name": "TANAH-MIRING SEF FLT",
-      "unit": "",
+      "unit": "A",
       "value": 0,
       "flags": 1,
       "class": 1
@@ -275,7 +277,7 @@
       "index": 1,
       "name": "MERKURI CB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "close_index": 0,
@@ -294,7 +296,7 @@
       "index": 2,
       "name": "MERKURI ARO",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "close_index": null,

@@ -81,6 +81,8 @@ pub struct PointInput {
     pub close_index: Option<u16>,
     #[serde(default)]
     pub unit: String,
+    #[serde(default)]
+    pub invert: bool,
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
@@ -320,7 +322,7 @@ impl Config {
             .and_then(|lr| self.find(lr.kind, lr.index))
         {
             Some(status) if status.data.kind == Kind::DoubleBit => status.data.value == 2.0,
-            Some(status) => status.data.value == 0.0,
+            Some(status) => (status.data.value == 0.0) != status.data.invert,
             None => point.data.local,
         }
     }
@@ -343,6 +345,7 @@ impl Config {
             lr: None,
             close_index: None,
             unit: String::new(),
+            invert: false,
         };
         let sim = |mode, min, max, period_s| {
             Some(Simulation {

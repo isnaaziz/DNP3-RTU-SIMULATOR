@@ -25,14 +25,15 @@
       "unit": "",
       "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
       "index": 2,
       "name": "KOMPI-1 LBS C",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +87,7 @@
       "index": 1,
       "name": "KOMPI-1 IA",
       "unit": "A",
-      "value": 0,
+      "value": 118.18,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +96,7 @@
       "index": 2,
       "name": "KOMPI-1 IB",
       "unit": "A",
-      "value": 0,
+      "value": 133.52,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +105,7 @@
       "index": 3,
       "name": "KOMPI-1 IC",
       "unit": "A",
-      "value": 0,
+      "value": 84.71,
       "flags": 1,
       "class": 1
     },
@@ -113,7 +114,7 @@
       "index": 4,
       "name": "KOMPI-1 VAB SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.14,
       "flags": 1,
       "class": 1
     },
@@ -122,7 +123,7 @@
       "index": 5,
       "name": "KOMPI-1 VBC SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 19.99,
       "flags": 1,
       "class": 1
     },
@@ -131,7 +132,7 @@
       "index": 6,
       "name": "KOMPI-1 VCA SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.44,
       "flags": 1,
       "class": 1
     },
@@ -167,7 +168,7 @@
       "index": 14,
       "name": "KOMPI-1 P",
       "unit": "MW",
-      "value": 0,
+      "value": 1.43,
       "flags": 1,
       "class": 1
     },
@@ -176,7 +177,7 @@
       "index": 16,
       "name": "KOMPI-1 F",
       "unit": "Hz",
-      "value": 0,
+      "value": 49.9,
       "flags": 1,
       "class": 1
     },
@@ -184,8 +185,8 @@
       "kind": "analog_input",
       "index": 18,
       "name": "KOMPI-1 BTR V",
-      "unit": "",
-      "value": 0,
+      "unit": "V",
+      "value": 26.86,
       "flags": 1,
       "class": 1
     },
@@ -230,7 +231,7 @@
       "index": 23,
       "name": "KOMPI-1 VAB LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 19.96,
       "flags": 1,
       "class": 1
     },
@@ -239,7 +240,7 @@
       "index": 24,
       "name": "KOMPI-1 VBC LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.2,
       "flags": 1,
       "class": 1
     },
@@ -248,7 +249,7 @@
       "index": 25,
       "name": "KOMPI-1 VCA LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 19.83,
       "flags": 1,
       "class": 1
     },
@@ -257,7 +258,7 @@
       "index": 1,
       "name": "KOMPI-1 LBS",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "close_index": null,

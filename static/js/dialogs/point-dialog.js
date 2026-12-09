@@ -124,8 +124,9 @@ export function initPointDialog() {
 
   form().addEventListener("submit", (ev) => {
     ev.preventDefault();
-    const body = readForm();
     const editing = store.editing;
+    // invert is not in the form; keep the imported value when editing.
+    const body = { ...readForm(), invert: editing?.invert ?? false };
     const request = editing ? api("PUT", `/api/points/${editing.id}`, body) : api("POST", "/api/points", body);
     request
       .then(async () => {

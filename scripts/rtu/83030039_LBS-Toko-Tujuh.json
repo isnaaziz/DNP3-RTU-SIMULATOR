@@ -14,9 +14,10 @@
       "index": 0,
       "name": "BAMPEL LR",
       "unit": "",
-      "value": 1,
+      "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
@@ -25,14 +26,15 @@
       "unit": "",
       "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
       "index": 2,
       "name": "BAMPEL LBS C",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +88,7 @@
       "index": 1,
       "name": "BAMPEL IA",
       "unit": "A",
-      "value": 0,
+      "value": 80.79,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +97,7 @@
       "index": 2,
       "name": "BAMPEL IB",
       "unit": "A",
-      "value": 0,
+      "value": 102.72,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +106,7 @@
       "index": 3,
       "name": "BAMPEL IC",
       "unit": "A",
-      "value": 0,
+      "value": 139.69,
       "flags": 1,
       "class": 1
     },
@@ -113,7 +115,7 @@
       "index": 4,
       "name": "BAMPEL VAB SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.32,
       "flags": 1,
       "class": 1
     },
@@ -122,7 +124,7 @@
       "index": 5,
       "name": "BAMPEL VBC SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.26,
       "flags": 1,
       "class": 1
     },
@@ -131,7 +133,7 @@
       "index": 6,
       "name": "BAMPEL VCA SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 19.8,
       "flags": 1,
       "class": 1
     },
@@ -167,7 +169,7 @@
       "index": 14,
       "name": "BAMPEL P",
       "unit": "MW",
-      "value": 0,
+      "value": 1.29,
       "flags": 1,
       "class": 1
     },
@@ -176,7 +178,7 @@
       "index": 16,
       "name": "BAMPEL F",
       "unit": "Hz",
-      "value": 0,
+      "value": 50.05,
       "flags": 1,
       "class": 1
     },
@@ -184,8 +186,8 @@
       "kind": "analog_input",
       "index": 18,
       "name": "BAMPEL BTR V",
-      "unit": "",
-      "value": 0,
+      "unit": "V",
+      "value": 24.99,
       "flags": 1,
       "class": 1
     },
@@ -230,7 +232,7 @@
       "index": 23,
       "name": "BAMPEL VAB LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.57,
       "flags": 1,
       "class": 1
     },
@@ -239,7 +241,7 @@
       "index": 24,
       "name": "BAMPEL VBC LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.38,
       "flags": 1,
       "class": 1
     },
@@ -248,7 +250,7 @@
       "index": 25,
       "name": "BAMPEL VCA LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.4,
       "flags": 1,
       "class": 1
     },
@@ -257,7 +259,7 @@
       "index": 1,
       "name": "BAMPEL LBS",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "close_index": null,

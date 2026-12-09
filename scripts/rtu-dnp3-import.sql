@@ -16,7 +16,9 @@ SELECT
       SELECT json_agg(json_build_object(
         'tag', d.tag,
         'ioa', d.ioa,
-        'command', (SELECT min(t.tag_name) FROM scada.tag t WHERE t.tag = d.tag AND t.tag_type = 2)
+        'command', (SELECT min(t.tag_name) FROM scada.tag t WHERE t.tag = d.tag AND t.tag_type = 2),
+        'states', (SELECT string_agg(DISTINCT t.value::text || '=' || lower(t.tag_name), ', ') FROM scada.tag t
+                   WHERE t.tag = d.tag AND t.tag_type = 1 AND t.value IS NOT NULL AND t.tag_name IS NOT NULL)
       ) ORDER BY d.ioa)
       FROM public.master_datapoints d
       WHERE d.id_rtu::text = r.id_rtu::text

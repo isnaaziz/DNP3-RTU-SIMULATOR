@@ -25,7 +25,8 @@
       "unit": "",
       "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
@@ -95,7 +96,7 @@
       "index": 1,
       "name": "ALFASERA IA",
       "unit": "A",
-      "value": 0,
+      "value": 110.31,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +105,7 @@
       "index": 2,
       "name": "ALFASERA IB",
       "unit": "A",
-      "value": 0,
+      "value": 89.4,
       "flags": 1,
       "class": 1
     },
@@ -113,7 +114,7 @@
       "index": 3,
       "name": "ALFASERA IC",
       "unit": "A",
-      "value": 0,
+      "value": 130.83,
       "flags": 1,
       "class": 1
     },
@@ -122,7 +123,7 @@
       "index": 4,
       "name": "ALFASERA VAB SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.22,
       "flags": 1,
       "class": 1
     },
@@ -131,7 +132,7 @@
       "index": 5,
       "name": "ALFASERA VBC SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 19.96,
       "flags": 1,
       "class": 1
     },
@@ -140,7 +141,7 @@
       "index": 6,
       "name": "ALFASERA VCA SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.58,
       "flags": 1,
       "class": 1
     },
@@ -149,7 +150,7 @@
       "index": 7,
       "name": "ALFASERA VAB LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.27,
       "flags": 1,
       "class": 1
     },
@@ -158,7 +159,7 @@
       "index": 8,
       "name": "ALFASERA VBC LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.41,
       "flags": 1,
       "class": 1
     },
@@ -167,7 +168,7 @@
       "index": 9,
       "name": "ALFASERA VCA LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 19.94,
       "flags": 1,
       "class": 1
     },
@@ -239,7 +240,7 @@
       "index": 14,
       "name": "ALFASERA F",
       "unit": "Hz",
-      "value": 0,
+      "value": 50.03,
       "flags": 1,
       "class": 1
     },
@@ -248,7 +249,7 @@
       "index": 15,
       "name": "ALFASERA P",
       "unit": "MW",
-      "value": 0,
+      "value": 1.28,
       "flags": 1,
       "class": 1
     },
@@ -256,8 +257,8 @@
       "kind": "analog_input",
       "index": 16,
       "name": "ALFASERA BTR V",
-      "unit": "",
-      "value": 0,
+      "unit": "V",
+      "value": 24.27,
       "flags": 1,
       "class": 1
     },
@@ -266,7 +267,7 @@
       "index": 1,
       "name": "ALFASERA CB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "close_index": null,

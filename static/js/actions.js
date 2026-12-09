@@ -60,5 +60,5 @@ export function toggleLocal(point) {
   const lr = lrPoint(point);
   const local = !isLocal(point);
   if (!lr) return savePoint(point, { local });
-  setValue(lr, lr.kind === "double_bit" ? (local ? 2 : 1) : local ? 0 : 1);
+  setValue(lr, lr.kind === "double_bit" ? (local ? 2 : 1) : local !== Boolean(lr.invert) ? 0 : 1);
 }

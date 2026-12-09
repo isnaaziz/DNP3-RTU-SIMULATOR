@@ -11,8 +11,27 @@
   "points": [
     {
       "kind": "binary_input",
+      "index": 0,
+      "name": "DUMMY-101 CB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1
+    },
+    {
+      "kind": "binary_input",
       "index": 1,
-      "name": "DUMMY-101 LBS",
+      "name": "DUMMY-101 CB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "invert": true
+    },
+    {
+      "kind": "binary_input",
+      "index": 2,
+      "name": "DUMMY-101 CB C",
       "unit": "",
       "value": 0,
       "flags": 1,
@@ -23,7 +42,7 @@
       "index": 1,
       "name": "DUMMY-101 VA",
       "unit": "kV",
-      "value": 0,
+      "value": 11.47,
       "flags": 1,
       "class": 1
     },
@@ -32,9 +51,57 @@
       "index": 9,
       "name": "DUMMY-101 P",
       "unit": "MW",
-      "value": 0,
+      "value": 1.19,
       "flags": 1,
       "class": 1
+    },
+    {
+      "kind": "binary_output",
+      "index": 0,
+      "name": "DUMMY-101 CB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": null,
+      "feedback": {
+        "kind": "binary_input",
+        "index": 0,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 1,
+      "name": "DUMMY-101 CB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": null,
+      "feedback": {
+        "kind": "binary_input",
+        "index": 0,
+        "travel_ms": 2000
+      }
+    },
+    {
+      "kind": "binary_output",
+      "index": 3,
+      "name": "DUMMY-101 CB",
+      "unit": "",
+      "value": 0,
+      "flags": 1,
+      "class": 1,
+      "close_index": null,
+      "lr": null,
+      "feedback": {
+        "kind": "binary_input",
+        "index": 0,
+        "travel_ms": 2000
+      }
     }
   ]
 }

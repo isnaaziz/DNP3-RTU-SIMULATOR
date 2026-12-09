@@ -14,7 +14,7 @@
       "index": 0,
       "name": "SP-9 CB C",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -25,16 +25,18 @@
       "unit": "",
       "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
       "index": 5,
       "name": "SP-9 LR",
       "unit": "",
-      "value": 1,
+      "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
@@ -59,7 +61,7 @@
       "index": 0,
       "name": "SP-9 IA",
       "unit": "A",
-      "value": 0,
+      "value": 148.47,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +70,7 @@
       "index": 1,
       "name": "SP-9 IB",
       "unit": "A",
-      "value": 0,
+      "value": 95.46,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +79,7 @@
       "index": 2,
       "name": "SP-9 IC",
       "unit": "A",
-      "value": 0,
+      "value": 126.82,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +88,7 @@
       "index": 4,
       "name": "SP-9 VA",
       "unit": "kV",
-      "value": 0,
+      "value": 11.72,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +97,7 @@
       "index": 5,
       "name": "SP-9 VB",
       "unit": "kV",
-      "value": 0,
+      "value": 11.49,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +106,7 @@
       "index": 6,
       "name": "SP-9 VC",
       "unit": "kV",
-      "value": 0,
+      "value": 11.69,
       "flags": 1,
       "class": 1
     },
@@ -229,8 +231,8 @@
       "kind": "analog_input",
       "index": 21,
       "name": "SP-9 BTR V",
-      "unit": "",
-      "value": 0,
+      "unit": "V",
+      "value": 26.72,
       "flags": 1,
       "class": 1
     },
@@ -265,7 +267,7 @@
       "kind": "analog_input",
       "index": 28,
       "name": "SP-9 SEF FLT",
-      "unit": "",
+      "unit": "A",
       "value": 0,
       "flags": 1,
       "class": 1
@@ -275,7 +277,7 @@
       "index": 1,
       "name": "SP-9 CB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "close_index": 0,

@@ -5,7 +5,7 @@
     "outstation_address": 10,
     "master_address": 1,
     "event_buffer": 200,
-    "unsolicited": false,
+    "unsolicited": true,
     "tls": false
   },
   "points": [
@@ -14,7 +14,7 @@
       "index": 1,
       "name": "INC-MEDCO IA",
       "unit": "A",
-      "value": 0,
+      "value": 109.11,
       "flags": 1,
       "class": 1
     },
@@ -23,7 +23,7 @@
       "index": 2,
       "name": "INC-MEDCO IB",
       "unit": "A",
-      "value": 0,
+      "value": 117.97,
       "flags": 1,
       "class": 1
     },
@@ -32,7 +32,7 @@
       "index": 3,
       "name": "INC-MEDCO IC",
       "unit": "A",
-      "value": 0,
+      "value": 101.65,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 4,
       "name": "INC-MEDCO I0",
       "unit": "A",
-      "value": 0,
+      "value": 2.51,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +86,7 @@
       "index": 9,
       "name": "INC-MEDCO VAB",
       "unit": "kV",
-      "value": 0,
+      "value": 20.49,
       "flags": 1,
       "class": 1
     },
@@ -320,7 +320,7 @@
       "index": 10,
       "name": "INC-MEDCO VBC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.34,
       "flags": 1,
       "class": 1
     },
@@ -329,7 +329,7 @@
       "index": 11,
       "name": "INC-MEDCO VCA",
       "unit": "kV",
-      "value": 0,
+      "value": 19.8,
       "flags": 1,
       "class": 1
     },
@@ -338,7 +338,7 @@
       "index": 12,
       "name": "INC-MEDCO V0",
       "unit": "kV",
-      "value": 0,
+      "value": 0.12,
       "flags": 1,
       "class": 1
     },
@@ -347,7 +347,7 @@
       "index": 13,
       "name": "INC-MEDCO P",
       "unit": "MW",
-      "value": 0,
+      "value": 2.82,
       "flags": 1,
       "class": 1
     },
@@ -356,7 +356,7 @@
       "index": 14,
       "name": "INC-MEDCO F",
       "unit": "Hz",
-      "value": 0,
+      "value": 49.96,
       "flags": 1,
       "class": 1
     },
@@ -364,8 +364,8 @@
       "kind": "analog_input",
       "index": 15,
       "name": "INC-MEDCO PF",
-      "unit": "MW",
-      "value": 0,
+      "unit": "",
+      "value": 0.89,
       "flags": 1,
       "class": 1
     },
@@ -373,8 +373,8 @@
       "kind": "analog_input",
       "index": 16,
       "name": "INC-MEDCO KWH EXP",
-      "unit": "",
-      "value": 0,
+      "unit": "kWh",
+      "value": 49074.25,
       "flags": 1,
       "class": 1
     },
@@ -382,8 +382,8 @@
       "kind": "analog_input",
       "index": 17,
       "name": "INC-MEDCO KWH IMP",
-      "unit": "",
-      "value": 0,
+      "unit": "kWh",
+      "value": 21197.73,
       "flags": 1,
       "class": 1
     },
@@ -391,8 +391,8 @@
       "kind": "analog_input",
       "index": 18,
       "name": "INC-MEDCO KVARH EXP",
-      "unit": "",
-      "value": 0,
+      "unit": "kVArh",
+      "value": 8694.48,
       "flags": 1,
       "class": 1
     },
@@ -400,8 +400,8 @@
       "kind": "analog_input",
       "index": 19,
       "name": "INC-MEDCO KVARH IMP",
-      "unit": "",
-      "value": 0,
+      "unit": "kVArh",
+      "value": 10189.57,
       "flags": 1,
       "class": 1
     },
@@ -410,7 +410,7 @@
       "index": 20,
       "name": "INC-MEDCO Q",
       "unit": "MVAR",
-      "value": 0,
+      "value": 0.51,
       "flags": 1,
       "class": 1
     },
@@ -419,7 +419,7 @@
       "index": 30,
       "name": "WAPEKO IA",
       "unit": "A",
-      "value": 0,
+      "value": 83.61,
       "flags": 1,
       "class": 1
     },
@@ -428,7 +428,7 @@
       "index": 31,
       "name": "WAPEKO IB",
       "unit": "A",
-      "value": 0,
+      "value": 118.05,
       "flags": 1,
       "class": 1
     },
@@ -437,7 +437,7 @@
       "index": 32,
       "name": "WAPEKO IC",
       "unit": "A",
-      "value": 0,
+      "value": 101.96,
       "flags": 1,
       "class": 1
     },
@@ -446,7 +446,7 @@
       "index": 33,
       "name": "WAPEKO I0",
       "unit": "A",
-      "value": 0,
+      "value": 4.83,
       "flags": 1,
       "class": 1
     },
@@ -491,7 +491,7 @@
       "index": 38,
       "name": "WAPEKO VAB",
       "unit": "kV",
-      "value": 0,
+      "value": 19.83,
       "flags": 1,
       "class": 1
     },
@@ -500,7 +500,7 @@
       "index": 39,
       "name": "WAPEKO VBC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.31,
       "flags": 1,
       "class": 1
     },
@@ -509,7 +509,7 @@
       "index": 40,
       "name": "WAPEKO VCA",
       "unit": "kV",
-      "value": 0,
+      "value": 20.44,
       "flags": 1,
       "class": 1
     },
@@ -518,7 +518,7 @@
       "index": 41,
       "name": "WAPEKO V0",
       "unit": "kV",
-      "value": 0,
+      "value": 0.19,
       "flags": 1,
       "class": 1
     },
@@ -527,7 +527,7 @@
       "index": 42,
       "name": "WAPEKO P",
       "unit": "MW",
-      "value": 0,
+      "value": 1.34,
       "flags": 1,
       "class": 1
     },
@@ -536,7 +536,7 @@
       "index": 43,
       "name": "WAPEKO F",
       "unit": "Hz",
-      "value": 0,
+      "value": 49.92,
       "flags": 1,
       "class": 1
     },
@@ -544,8 +544,8 @@
       "kind": "analog_input",
       "index": 44,
       "name": "WAPEKO PF",
-      "unit": "MW",
-      "value": 0,
+      "unit": "",
+      "value": 0.91,
       "flags": 1,
       "class": 1
     },
@@ -553,8 +553,8 @@
       "kind": "analog_input",
       "index": 45,
       "name": "WAPEKO KWH EXP",
-      "unit": "",
-      "value": 0,
+      "unit": "kWh",
+      "value": 28034.02,
       "flags": 1,
       "class": 1
     },
@@ -562,8 +562,8 @@
       "kind": "analog_input",
       "index": 46,
       "name": "WAPEKO KWH IMP",
-      "unit": "",
-      "value": 0,
+      "unit": "kWh",
+      "value": 43156.49,
       "flags": 1,
       "class": 1
     },
@@ -571,8 +571,8 @@
       "kind": "analog_input",
       "index": 47,
       "name": "WAPEKO KVARH EXP",
-      "unit": "",
-      "value": 0,
+      "unit": "kVArh",
+      "value": 12987.17,
       "flags": 1,
       "class": 1
     },
@@ -580,8 +580,8 @@
       "kind": "analog_input",
       "index": 48,
       "name": "WAPEKO KVARH IMP",
-      "unit": "",
-      "value": 0,
+      "unit": "kVArh",
+      "value": 10498.52,
       "flags": 1,
       "class": 1
     },
@@ -590,7 +590,7 @@
       "index": 49,
       "name": "WAPEKO Q",
       "unit": "MVAR",
-      "value": 0,
+      "value": 0.73,
       "flags": 1,
       "class": 1
     },
@@ -599,7 +599,7 @@
       "index": 60,
       "name": "EXP-MEDCO IA",
       "unit": "A",
-      "value": 0,
+      "value": 148.84,
       "flags": 1,
       "class": 1
     },
@@ -608,7 +608,7 @@
       "index": 61,
       "name": "EXP-MEDCO IB",
       "unit": "A",
-      "value": 0,
+      "value": 102.81,
       "flags": 1,
       "class": 1
     },
@@ -617,7 +617,7 @@
       "index": 62,
       "name": "EXP-MEDCO IC",
       "unit": "A",
-      "value": 0,
+      "value": 89.77,
       "flags": 1,
       "class": 1
     },
@@ -626,7 +626,7 @@
       "index": 63,
       "name": "EXP-MEDCO I0",
       "unit": "A",
-      "value": 0,
+      "value": 4.34,
       "flags": 1,
       "class": 1
     },
@@ -671,7 +671,7 @@
       "index": 68,
       "name": "EXP-MEDCO VAB",
       "unit": "kV",
-      "value": 0,
+      "value": 20.44,
       "flags": 1,
       "class": 1
     },
@@ -680,7 +680,7 @@
       "index": 69,
       "name": "EXP-MEDCO VBC",
       "unit": "kV",
-      "value": 0,
+      "value": 19.87,
       "flags": 1,
       "class": 1
     },
@@ -689,7 +689,7 @@
       "index": 70,
       "name": "EXP-MEDCO VCA",
       "unit": "kV",
-      "value": 0,
+      "value": 19.86,
       "flags": 1,
       "class": 1
     },
@@ -698,7 +698,7 @@
       "index": 71,
       "name": "EXP-MEDCO V0",
       "unit": "kV",
-      "value": 0,
+      "value": 0.17,
       "flags": 1,
       "class": 1
     },
@@ -707,7 +707,7 @@
       "index": 72,
       "name": "EXP-MEDCO P",
       "unit": "MW",
-      "value": 0,
+      "value": 1.2,
       "flags": 1,
       "class": 1
     },
@@ -716,7 +716,7 @@
       "index": 73,
       "name": "EXP-MEDCO F",
       "unit": "Hz",
-      "value": 0,
+      "value": 50.03,
       "flags": 1,
       "class": 1
     },
@@ -724,8 +724,8 @@
       "kind": "analog_input",
       "index": 74,
       "name": "EXP-MEDCO PF",
-      "unit": "MW",
-      "value": 0,
+      "unit": "",
+      "value": 0.85,
       "flags": 1,
       "class": 1
     },
@@ -733,8 +733,8 @@
       "kind": "analog_input",
       "index": 75,
       "name": "EXP-MEDCO KWH EXP",
-      "unit": "",
-      "value": 0,
+      "unit": "kWh",
+      "value": 10033.6,
       "flags": 1,
       "class": 1
     },
@@ -742,8 +742,8 @@
       "kind": "analog_input",
       "index": 76,
       "name": "EXP-MEDCO KWH IMP",
-      "unit": "",
-      "value": 0,
+      "unit": "kWh",
+      "value": 29357.18,
       "flags": 1,
       "class": 1
     },
@@ -751,8 +751,8 @@
       "kind": "analog_input",
       "index": 77,
       "name": "EXP-MEDCO KVARH EXP",
-      "unit": "",
-      "value": 0,
+      "unit": "kVArh",
+      "value": 13192.96,
       "flags": 1,
       "class": 1
     },
@@ -760,8 +760,8 @@
       "kind": "analog_input",
       "index": 78,
       "name": "EXP-MEDCO KVARH IMP",
-      "unit": "",
-      "value": 0,
+      "unit": "kVArh",
+      "value": 4185.26,
       "flags": 1,
       "class": 1
     },
@@ -770,7 +770,7 @@
       "index": 79,
       "name": "EXP-MEDCO Q",
       "unit": "MVAR",
-      "value": 0,
+      "value": 0.3,
       "flags": 1,
       "class": 1
     },

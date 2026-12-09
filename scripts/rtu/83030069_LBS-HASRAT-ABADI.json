@@ -25,16 +25,18 @@
       "unit": "",
       "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
       "index": 5,
       "name": "MULI LR",
       "unit": "",
-      "value": 1,
+      "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
@@ -50,7 +52,7 @@
       "index": 0,
       "name": "MULI IA",
       "unit": "A",
-      "value": 0,
+      "value": 119.68,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +61,7 @@
       "index": 1,
       "name": "MULI IB",
       "unit": "A",
-      "value": 0,
+      "value": 141.81,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +70,7 @@
       "index": 2,
       "name": "MULI IC",
       "unit": "A",
-      "value": 0,
+      "value": 142.95,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +79,7 @@
       "index": 5,
       "name": "MULI VAB SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 19.9,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +88,7 @@
       "index": 6,
       "name": "MULI VBC SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.07,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +97,7 @@
       "index": 7,
       "name": "MULI VCA SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 19.98,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +106,7 @@
       "index": 9,
       "name": "MULI VAB LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20,
       "flags": 1,
       "class": 1
     },
@@ -167,7 +169,7 @@
       "index": 29,
       "name": "MULI SF6",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -203,7 +205,7 @@
       "index": 10,
       "name": "MULI VBC LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.21,
       "flags": 1,
       "class": 1
     },
@@ -212,7 +214,7 @@
       "index": 11,
       "name": "MULI VCA LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.46,
       "flags": 1,
       "class": 1
     },
@@ -256,8 +258,8 @@
       "kind": "analog_input",
       "index": 39,
       "name": "MULI BTR V",
-      "unit": "",
-      "value": 0,
+      "unit": "V",
+      "value": 24.1,
       "flags": 1,
       "class": 1
     },
@@ -266,7 +268,7 @@
       "index": 1,
       "name": "MULI LBS",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "close_index": 0,

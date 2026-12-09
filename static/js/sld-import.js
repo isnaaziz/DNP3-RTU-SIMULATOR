@@ -7,12 +7,22 @@ const KIND_BY_DIGIT = {
   8: "binary_output",
 };
 
-const UNITS = [
-  [/^V/, "kV"],
-  [/^I/, "A"],
-  [/^P/, "MW"],
-  [/^Q/, "MVAR"],
-  [/^F$/, "Hz"],
+// [component pattern, unit, typical min, typical max] for a 20 kV feeder; first match wins.
+const PROFILES = [
+  [/FLT|^SEF$/, "A", 0, 0],
+  [/^(I0|IN)$/, "A", 0, 5],
+  [/^I/, "A", 80, 150],
+  [/^V0$/, "kV", 0, 0.2],
+  [/^(VAB|VBC|VCA|VRS|VST|VRT|V)$/, "kV", 19.8, 20.6],
+  [/^V/, "kV", 11.4, 11.9],
+  [/^PF$/, "", 0.85, 0.98],
+  [/^P$/, "MW", 1, 3],
+  [/^Q$/, "MVAR", 0.3, 1],
+  [/^S$/, "MVA", 1, 3.2],
+  [/^F$/, "Hz", 49.9, 50.1],
+  [/^KWH$/, "kWh", 10000, 50000],
+  [/^KVARH$/, "kVArh", 3000, 15000],
+  [/^BTR/, "V", 24, 27],
 ];
 
 export const isSldExport = (data) => Array.isArray(data?.data) && data.data.some((row) => row?.tag);
@@ -40,17 +50,53 @@ function initialValue(kind, raw) {
   return value;
 }
 
-const unitOf = (component) => UNITS.find(([pattern]) => pattern.test(component))?.[1] ?? "";
+const profileOf = (tag) =>
+  tag.kind === "analog_input" || tag.kind === "counter" ? PROFILES.find(([pattern]) => pattern.test(tag.component)) : null;
 
-const point = (tag, value) => ({
-  kind: tag.kind,
-  index: tag.index,
-  name: tag.name,
-  unit: tag.kind === "analog_input" || tag.kind === "counter" ? unitOf(tag.component) : "",
-  value: initialValue(tag.kind, value),
-  flags: 1,
-  class: 1,
-});
+function typical(tag, value) {
+  const profile = profileOf(tag);
+  if (!profile || (value != null && Number.isFinite(Number(value)))) return value;
+  const [, , min, max] = profile;
+  return Math.round((min + Math.random() * (max - min)) * 100) / 100;
+}
+
+// "0=close, 1=open" (scada.tag mapping) -> [["0", "close"], ["1", "open"]]
+const parseStates = (text) =>
+  String(text ?? "")
+    .split(",")
+    .map((pair) => pair.trim().toLowerCase().replace("lokal", "local").split("="))
+    .filter(([value, name]) => value !== "" && name);
+
+const has = (tag, value, name) => tag.states.some(([v, n]) => v === value && n === name);
+const named = (tag, ...names) => tag.states.some(([, n]) => names.includes(n));
+
+// Simulator BI convention: 1 = close, 0 = local. Invert BI tags whose mapping says otherwise.
+const inverted = (tag) =>
+  tag.kind === "binary_input" &&
+  (((has(tag, "1", "open") || has(tag, "0", "close")) && !has(tag, "1", "close")) ||
+    ((has(tag, "1", "local") || has(tag, "0", "remote")) && !has(tag, "0", "local")));
+
+// Normal field state: CB closed, L/R remote, alarms off.
+function normal(tag, invert) {
+  if (named(tag, "local", "remote")) return tag.kind === "double_bit" ? 1 : invert ? 0 : 1;
+  if (named(tag, "open", "close")) return tag.kind === "double_bit" ? 2 : invert ? 0 : 1;
+  const off = tag.states.find(([, n]) => n === "off" || n === "in");
+  return off ? Number(off[0]) : undefined;
+}
+
+function point(tag, value) {
+  const invert = inverted(tag);
+  return {
+    kind: tag.kind,
+    index: tag.index,
+    name: tag.name,
+    unit: profileOf(tag)?.[1] ?? "",
+    value: initialValue(tag.kind, typical(tag, normal(tag, invert) ?? value)),
+    flags: 1,
+    class: 1,
+    ...(invert && { invert }),
+  };
+}
 
 function controls(outputs, statuses) {
   const groups = Map.groupBy(outputs, (tag) => tag.name);
@@ -60,10 +106,10 @@ function controls(outputs, statuses) {
     const pairs = tags.length === 2 ? [[tags[0], tags[1]]] : tags.map((tag) => [tag, null]);
     return pairs.map(([open, close]) => {
       const status = statuses.find((s) => s.name === open.name && s.kind === "double_bit") ?? statuses.find((s) => s.name === open.name && s.kind === "binary_input");
-      const closed = status ? (status.kind === "double_bit" ? status.value === 2 : status.value === 1) : false;
+      const closed = status ? (status.kind === "double_bit" ? status.value === 2 : (status.value === 1) !== Boolean(status.invert)) : false;
       const lr = statuses.find((s) => s.name.startsWith(`${open.name.split(" ")[0]} LR`));
-      // Start in Remote (BI 1, DBI 1) so the master's commands are accepted right away.
-      if (lr) lr.value = 1;
+      // Start in Remote so the master's commands are accepted right away.
+      if (lr) lr.value = lr.kind === "binary_input" && lr.invert ? 0 : 1;
       return {
         ...point(open, closed ? 1 : 0),
         close_index: close?.index ?? null,
@@ -80,7 +126,7 @@ export function fromSld(data, settings) {
     if (!row?.tag || seen.has(row.tag)) return [];
     seen.add(row.tag);
     const tag = parseTag(row.tag, row.ioa);
-    return tag ? [{ ...tag, raw: row.tabular_value ?? row.value, command: row.command?.toLowerCase() }] : [];
+    return tag ? [{ ...tag, raw: row.tabular_value ?? row.value, command: row.command?.toLowerCase(), states: parseStates(row.states) }] : [];
   });
 
   const used = new Set();

@@ -54,13 +54,13 @@ export const lrPoint = (point) => (point.lr ? find(point.lr.kind, point.lr.index
 export function isLocal(point) {
   const lr = lrPoint(point);
   if (!lr) return point.local;
-  return lr.kind === "double_bit" ? lr.value === 2 : lr.value === 0;
+  return lr.kind === "double_bit" ? lr.value === 2 : (lr.value === 0) !== Boolean(lr.invert);
 }
 
 export function position(point) {
   if (!point) return null;
   if (point.kind === "double_bit") return ["inter", "open", "close", "bad"][point.value] || "bad";
-  return point.value ? "close" : "open";
+  return Boolean(point.value) !== Boolean(point.invert) ? "close" : "open";
 }
 
 export function step(point) {

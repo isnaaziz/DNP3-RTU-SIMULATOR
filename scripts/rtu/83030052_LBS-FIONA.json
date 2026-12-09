@@ -25,14 +25,15 @@
       "unit": "",
       "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
       "index": 2,
       "name": "EXPRESS-3 LBS C",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +87,7 @@
       "index": 1,
       "name": "EXPRESS-3 IA",
       "unit": "A",
-      "value": 0,
+      "value": 122.06,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +96,7 @@
       "index": 2,
       "name": "EXPRESS-3 IB",
       "unit": "A",
-      "value": 0,
+      "value": 107.48,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +105,7 @@
       "index": 3,
       "name": "EXPRESS-3 IC",
       "unit": "A",
-      "value": 0,
+      "value": 128.84,
       "flags": 1,
       "class": 1
     },
@@ -113,7 +114,7 @@
       "index": 4,
       "name": "EXPRESS-3 VAB SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.25,
       "flags": 1,
       "class": 1
     },
@@ -122,7 +123,7 @@
       "index": 5,
       "name": "EXPRESS-3 VBC SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.11,
       "flags": 1,
       "class": 1
     },
@@ -131,7 +132,7 @@
       "index": 6,
       "name": "EXPRESS-3 VCA SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.2,
       "flags": 1,
       "class": 1
     },
@@ -167,7 +168,7 @@
       "index": 14,
       "name": "EXPRESS-3 P",
       "unit": "MW",
-      "value": 0,
+      "value": 1.67,
       "flags": 1,
       "class": 1
     },
@@ -176,7 +177,7 @@
       "index": 16,
       "name": "EXPRESS-3 F",
       "unit": "Hz",
-      "value": 0,
+      "value": 50.06,
       "flags": 1,
       "class": 1
     },
@@ -184,8 +185,8 @@
       "kind": "analog_input",
       "index": 18,
       "name": "EXPRESS-3 BTR V",
-      "unit": "",
-      "value": 0,
+      "unit": "V",
+      "value": 25.13,
       "flags": 1,
       "class": 1
     },
@@ -230,7 +231,7 @@
       "index": 23,
       "name": "EXPRESS-3 VAB LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 19.99,
       "flags": 1,
       "class": 1
     },
@@ -239,7 +240,7 @@
       "index": 24,
       "name": "EXPRESS-3 VBC LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.46,
       "flags": 1,
       "class": 1
     },
@@ -248,7 +249,7 @@
       "index": 25,
       "name": "EXPRESS-3 VCA LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.1,
       "flags": 1,
       "class": 1
     },
@@ -257,7 +258,7 @@
       "index": 1,
       "name": "EXPRESS-3 LBS",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "close_index": null,

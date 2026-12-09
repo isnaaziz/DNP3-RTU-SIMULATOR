@@ -32,7 +32,7 @@
       "index": 0,
       "name": "KOMPI-2 VA",
       "unit": "kV",
-      "value": 0,
+      "value": 11.53,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 1,
       "name": "KOMPI-2 VB",
       "unit": "kV",
-      "value": 0,
+      "value": 11.59,
       "flags": 1,
       "class": 1
     },
@@ -50,7 +50,7 @@
       "index": 2,
       "name": "KOMPI-2 VC",
       "unit": "kV",
-      "value": 0,
+      "value": 11.43,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +59,7 @@
       "index": 9,
       "name": "KOMPI-2 IA",
       "unit": "A",
-      "value": 0,
+      "value": 84.66,
       "flags": 1,
       "class": 1
     },
@@ -131,9 +131,10 @@
       "index": 25,
       "name": "KOMPI-2 LR",
       "unit": "",
-      "value": 1,
+      "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
@@ -142,7 +143,8 @@
       "unit": "",
       "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
@@ -212,7 +214,7 @@
       "index": 55,
       "name": "KOMPI-2 OCT",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -221,7 +223,7 @@
       "index": 10,
       "name": "KOMPI-2 IB",
       "unit": "A",
-      "value": 0,
+      "value": 105.67,
       "flags": 1,
       "class": 1
     },
@@ -230,7 +232,7 @@
       "index": 11,
       "name": "KOMPI-2 IC",
       "unit": "A",
-      "value": 0,
+      "value": 104.17,
       "flags": 1,
       "class": 1
     },
@@ -265,7 +267,7 @@
       "kind": "analog_input",
       "index": 16,
       "name": "KOMPI-2 SEF FLT",
-      "unit": "",
+      "unit": "A",
       "value": 0,
       "flags": 1,
       "class": 1
@@ -274,8 +276,8 @@
       "kind": "analog_input",
       "index": 19,
       "name": "KOMPI-2 BTR V",
-      "unit": "",
-      "value": 0,
+      "unit": "V",
+      "value": 26.03,
       "flags": 1,
       "class": 1
     },
@@ -284,7 +286,7 @@
       "index": 0,
       "name": "KOMPI-2 CB",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "close_index": null,

@@ -14,7 +14,7 @@
       "index": 0,
       "name": "ONGGARI IA",
       "unit": "A",
-      "value": 0,
+      "value": 120.2,
       "flags": 1,
       "class": 1
     },
@@ -23,7 +23,7 @@
       "index": 1,
       "name": "ONGGARI IB",
       "unit": "A",
-      "value": 0,
+      "value": 126.86,
       "flags": 1,
       "class": 1
     },
@@ -32,7 +32,7 @@
       "index": 2,
       "name": "ONGGARI IC",
       "unit": "A",
-      "value": 0,
+      "value": 110.06,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 10,
       "name": "ONGGARI F",
       "unit": "Hz",
-      "value": 0,
+      "value": 50.03,
       "flags": 1,
       "class": 1
     },

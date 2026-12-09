@@ -59,7 +59,7 @@
       "index": 0,
       "name": "MERKURI IA",
       "unit": "A",
-      "value": 0,
+      "value": 90.04,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +68,7 @@
       "index": 1,
       "name": "MERKURI IB",
       "unit": "A",
-      "value": 0,
+      "value": 98.51,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +77,7 @@
       "index": 2,
       "name": "MERKURI IC",
       "unit": "A",
-      "value": 0,
+      "value": 116.55,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +86,7 @@
       "index": 3,
       "name": "MERKURI I0",
       "unit": "A",
-      "value": 0,
+      "value": 1.84,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +95,7 @@
       "index": 4,
       "name": "MERKURI VA",
       "unit": "kV",
-      "value": 0,
+      "value": 11.49,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +104,7 @@
       "index": 5,
       "name": "MERKURI VB",
       "unit": "kV",
-      "value": 0,
+      "value": 11.66,
       "flags": 1,
       "class": 1
     },
@@ -113,7 +113,7 @@
       "index": 6,
       "name": "MERKURI VC",
       "unit": "kV",
-      "value": 0,
+      "value": 11.48,
       "flags": 1,
       "class": 1
     },
@@ -122,7 +122,7 @@
       "index": 7,
       "name": "MERKURI V0",
       "unit": "kV",
-      "value": 0,
+      "value": 0.08,
       "flags": 1,
       "class": 1
     },
@@ -131,7 +131,7 @@
       "index": 8,
       "name": "MERKURI F",
       "unit": "Hz",
-      "value": 0,
+      "value": 49.98,
       "flags": 1,
       "class": 1
     },
@@ -140,7 +140,7 @@
       "index": 9,
       "name": "MERKURI P",
       "unit": "MW",
-      "value": 0,
+      "value": 2.9,
       "flags": 1,
       "class": 1
     },
@@ -509,7 +509,7 @@
       "index": 10,
       "name": "MERKURI Q",
       "unit": "MVAR",
-      "value": 0,
+      "value": 0.86,
       "flags": 1,
       "class": 1
     },
@@ -563,7 +563,7 @@
       "index": 16,
       "name": "POLDER IA",
       "unit": "A",
-      "value": 0,
+      "value": 123.87,
       "flags": 1,
       "class": 1
     },
@@ -572,7 +572,7 @@
       "index": 17,
       "name": "POLDER IB",
       "unit": "A",
-      "value": 0,
+      "value": 95.93,
       "flags": 1,
       "class": 1
     },
@@ -581,7 +581,7 @@
       "index": 18,
       "name": "POLDER IC",
       "unit": "A",
-      "value": 0,
+      "value": 143.92,
       "flags": 1,
       "class": 1
     },
@@ -590,7 +590,7 @@
       "index": 19,
       "name": "POLDER I0",
       "unit": "A",
-      "value": 0,
+      "value": 1.08,
       "flags": 1,
       "class": 1
     },
@@ -599,7 +599,7 @@
       "index": 20,
       "name": "POLDER VA",
       "unit": "kV",
-      "value": 0,
+      "value": 11.4,
       "flags": 1,
       "class": 1
     },
@@ -608,7 +608,7 @@
       "index": 21,
       "name": "POLDER VB",
       "unit": "kV",
-      "value": 0,
+      "value": 11.78,
       "flags": 1,
       "class": 1
     },
@@ -617,7 +617,7 @@
       "index": 22,
       "name": "POLDER VC",
       "unit": "kV",
-      "value": 0,
+      "value": 11.5,
       "flags": 1,
       "class": 1
     },
@@ -626,7 +626,7 @@
       "index": 23,
       "name": "POLDER V0",
       "unit": "kV",
-      "value": 0,
+      "value": 0.16,
       "flags": 1,
       "class": 1
     },
@@ -635,7 +635,7 @@
       "index": 24,
       "name": "POLDER F",
       "unit": "Hz",
-      "value": 0,
+      "value": 49.94,
       "flags": 1,
       "class": 1
     },
@@ -644,7 +644,7 @@
       "index": 25,
       "name": "POLDER P",
       "unit": "MW",
-      "value": 0,
+      "value": 2.07,
       "flags": 1,
       "class": 1
     },
@@ -653,7 +653,7 @@
       "index": 26,
       "name": "POLDER Q",
       "unit": "MVAR",
-      "value": 0,
+      "value": 0.59,
       "flags": 1,
       "class": 1
     },
@@ -707,7 +707,7 @@
       "index": 32,
       "name": "EXPRESS-3 IA",
       "unit": "A",
-      "value": 0,
+      "value": 84.69,
       "flags": 1,
       "class": 1
     },
@@ -716,7 +716,7 @@
       "index": 33,
       "name": "EXPRESS-3 IB",
       "unit": "A",
-      "value": 0,
+      "value": 129.13,
       "flags": 1,
       "class": 1
     },
@@ -725,7 +725,7 @@
       "index": 34,
       "name": "EXPRESS-3 IC",
       "unit": "A",
-      "value": 0,
+      "value": 101.45,
       "flags": 1,
       "class": 1
     },
@@ -734,7 +734,7 @@
       "index": 35,
       "name": "EXPRESS-3 I0",
       "unit": "A",
-      "value": 0,
+      "value": 0.65,
       "flags": 1,
       "class": 1
     },
@@ -743,7 +743,7 @@
       "index": 36,
       "name": "EXPRESS-3 VAB",
       "unit": "kV",
-      "value": 0,
+      "value": 20.23,
       "flags": 1,
       "class": 1
     },
@@ -752,7 +752,7 @@
       "index": 37,
       "name": "EXPRESS-3 VBC",
       "unit": "kV",
-      "value": 0,
+      "value": 19.84,
       "flags": 1,
       "class": 1
     },
@@ -761,7 +761,7 @@
       "index": 38,
       "name": "EXPRESS-3 VCA",
       "unit": "kV",
-      "value": 0,
+      "value": 20.32,
       "flags": 1,
       "class": 1
     },
@@ -770,7 +770,7 @@
       "index": 39,
       "name": "EXPRESS-3 V0",
       "unit": "kV",
-      "value": 0,
+      "value": 0.14,
       "flags": 1,
       "class": 1
     },
@@ -779,7 +779,7 @@
       "index": 40,
       "name": "EXPRESS-3 F",
       "unit": "Hz",
-      "value": 0,
+      "value": 50.02,
       "flags": 1,
       "class": 1
     },
@@ -788,7 +788,7 @@
       "index": 41,
       "name": "EXPRESS-3 P",
       "unit": "MW",
-      "value": 0,
+      "value": 1.2,
       "flags": 1,
       "class": 1
     },
@@ -797,7 +797,7 @@
       "index": 42,
       "name": "EXPRESS-3 Q",
       "unit": "MVAR",
-      "value": 0,
+      "value": 0.8,
       "flags": 1,
       "class": 1
     },
@@ -805,8 +805,8 @@
       "kind": "analog_input",
       "index": 43,
       "name": "EXPRESS-3 PF",
-      "unit": "MW",
-      "value": 0,
+      "unit": "",
+      "value": 0.89,
       "flags": 1,
       "class": 1
     },
@@ -850,8 +850,8 @@
       "kind": "analog_input",
       "index": 64,
       "name": "EXPRESS-3 KWH EXP",
-      "unit": "",
-      "value": 0,
+      "unit": "kWh",
+      "value": 39394.21,
       "flags": 1,
       "class": 1
     },
@@ -859,8 +859,8 @@
       "kind": "analog_input",
       "index": 65,
       "name": "EXPRESS-3 KWH IMP",
-      "unit": "",
-      "value": 0,
+      "unit": "kWh",
+      "value": 22873.18,
       "flags": 1,
       "class": 1
     },
@@ -868,8 +868,8 @@
       "kind": "analog_input",
       "index": 66,
       "name": "EXPRESS-3 KVARH EXP",
-      "unit": "",
-      "value": 0,
+      "unit": "kVArh",
+      "value": 3026.07,
       "flags": 1,
       "class": 1
     },
@@ -877,8 +877,8 @@
       "kind": "analog_input",
       "index": 67,
       "name": "EXPRESS-3 KVARH IMP",
-      "unit": "",
-      "value": 0,
+      "unit": "kVArh",
+      "value": 10653.95,
       "flags": 1,
       "class": 1
     },
@@ -887,7 +887,7 @@
       "index": 72,
       "name": "EXPRESS-3 VA",
       "unit": "kV",
-      "value": 0,
+      "value": 11.7,
       "flags": 1,
       "class": 1
     },
@@ -896,7 +896,7 @@
       "index": 73,
       "name": "EXPRESS-3 VB",
       "unit": "kV",
-      "value": 0,
+      "value": 11.89,
       "flags": 1,
       "class": 1
     },
@@ -905,7 +905,7 @@
       "index": 74,
       "name": "EXPRESS-3 VC",
       "unit": "kV",
-      "value": 0,
+      "value": 11.67,
       "flags": 1,
       "class": 1
     },

@@ -14,7 +14,7 @@
       "index": 1,
       "name": "KOMPI-1 IA",
       "unit": "A",
-      "value": 0,
+      "value": 87.37,
       "flags": 1,
       "class": 1
     },
@@ -23,7 +23,7 @@
       "index": 2,
       "name": "KOMPI-1 IB",
       "unit": "A",
-      "value": 0,
+      "value": 118.89,
       "flags": 1,
       "class": 1
     },
@@ -32,7 +32,7 @@
       "index": 3,
       "name": "KOMPI-1 IC",
       "unit": "A",
-      "value": 0,
+      "value": 146.95,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 4,
       "name": "KOMPI-1 I AVG-",
       "unit": "A",
-      "value": 0,
+      "value": 136.22,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +86,7 @@
       "index": 9,
       "name": "KOMPI-1 VAB",
       "unit": "kV",
-      "value": 0,
+      "value": 20.16,
       "flags": 1,
       "class": 1
     },
@@ -320,7 +320,7 @@
       "index": 10,
       "name": "KOMPI-1 VBC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.19,
       "flags": 1,
       "class": 1
     },
@@ -329,7 +329,7 @@
       "index": 11,
       "name": "KOMPI-1 VCA",
       "unit": "kV",
-      "value": 0,
+      "value": 19.87,
       "flags": 1,
       "class": 1
     },
@@ -338,7 +338,7 @@
       "index": 12,
       "name": "KOMPI-1 V AVG",
       "unit": "kV",
-      "value": 0,
+      "value": 20.05,
       "flags": 1,
       "class": 1
     },
@@ -347,7 +347,7 @@
       "index": 13,
       "name": "KOMPI-1 P",
       "unit": "MW",
-      "value": 0,
+      "value": 1.39,
       "flags": 1,
       "class": 1
     },
@@ -356,7 +356,7 @@
       "index": 14,
       "name": "KOMPI-1 F",
       "unit": "Hz",
-      "value": 0,
+      "value": 50.01,
       "flags": 1,
       "class": 1
     },
@@ -364,8 +364,8 @@
       "kind": "analog_input",
       "index": 15,
       "name": "KOMPI-1 PF",
-      "unit": "MW",
-      "value": 0,
+      "unit": "",
+      "value": 0.96,
       "flags": 1,
       "class": 1
     },
@@ -373,8 +373,8 @@
       "kind": "analog_input",
       "index": 16,
       "name": "KOMPI-1 KWH EXP",
-      "unit": "",
-      "value": 0,
+      "unit": "kWh",
+      "value": 19684.54,
       "flags": 1,
       "class": 1
     },
@@ -382,8 +382,8 @@
       "kind": "analog_input",
       "index": 17,
       "name": "KOMPI-1 KWH IMP",
-      "unit": "",
-      "value": 0,
+      "unit": "kWh",
+      "value": 19696.46,
       "flags": 1,
       "class": 1
     },
@@ -391,8 +391,8 @@
       "kind": "analog_input",
       "index": 18,
       "name": "KOMPI-1 KVARH IMP",
-      "unit": "",
-      "value": 0,
+      "unit": "kVArh",
+      "value": 12324.25,
       "flags": 1,
       "class": 1
     },
@@ -400,8 +400,8 @@
       "kind": "analog_input",
       "index": 19,
       "name": "KOMPI-1 KVARH IMP",
-      "unit": "",
-      "value": 0,
+      "unit": "kVArh",
+      "value": 11670.63,
       "flags": 1,
       "class": 1
     },
@@ -410,7 +410,7 @@
       "index": 20,
       "name": "KOMPI-1 Q",
       "unit": "MVAR",
-      "value": 0,
+      "value": 0.5,
       "flags": 1,
       "class": 1
     },

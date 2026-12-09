@@ -25,16 +25,18 @@
       "unit": "",
       "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
       "index": 5,
       "name": "BIANGKUK LR",
       "unit": "",
-      "value": 1,
+      "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
@@ -50,7 +52,7 @@
       "index": 0,
       "name": "BIANGKUK IA",
       "unit": "A",
-      "value": 0,
+      "value": 131.15,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +61,7 @@
       "index": 1,
       "name": "BIANGKUK IB",
       "unit": "A",
-      "value": 0,
+      "value": 139.61,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +70,7 @@
       "index": 2,
       "name": "BIANGKUK IC",
       "unit": "A",
-      "value": 0,
+      "value": 105.38,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +79,7 @@
       "index": 5,
       "name": "BIANGKUK VAB SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.34,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +88,7 @@
       "index": 6,
       "name": "BIANGKUK VBC SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 20.59,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +97,7 @@
       "index": 7,
       "name": "BIANGKUK VCA SRC",
       "unit": "kV",
-      "value": 0,
+      "value": 19.98,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +106,7 @@
       "index": 9,
       "name": "BIANGKUK VAB LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.53,
       "flags": 1,
       "class": 1
     },
@@ -167,7 +169,7 @@
       "index": 29,
       "name": "BIANGKUK SF6",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1
     },
@@ -194,7 +196,7 @@
       "index": 10,
       "name": "BIANGKUK VBC LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 20.08,
       "flags": 1,
       "class": 1
     },
@@ -203,7 +205,7 @@
       "index": 11,
       "name": "BIANGKUK VCA LOAD",
       "unit": "kV",
-      "value": 0,
+      "value": 19.89,
       "flags": 1,
       "class": 1
     },
@@ -247,8 +249,8 @@
       "kind": "analog_input",
       "index": 39,
       "name": "BIANGKUK BTR V",
-      "unit": "",
-      "value": 0,
+      "unit": "V",
+      "value": 25.15,
       "flags": 1,
       "class": 1
     },
@@ -257,7 +259,7 @@
       "index": 1,
       "name": "BIANGKUK LBS",
       "unit": "",
-      "value": 0,
+      "value": 1,
       "flags": 1,
       "class": 1,
       "close_index": 0,
