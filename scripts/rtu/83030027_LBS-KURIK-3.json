@@ -52,7 +52,7 @@
       "index": 0,
       "name": "ONGGARI IA",
       "unit": "A",
-      "value": 80.04,
+      "value": 119.58,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "ONGGARI IB",
       "unit": "A",
-      "value": 114.85,
+      "value": 113.65,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "ONGGARI IC",
       "unit": "A",
-      "value": 124.18,
+      "value": 80,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "ONGGARI VAB SRC",
       "unit": "kV",
-      "value": 20.54,
+      "value": 20.53,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "ONGGARI VBC SRC",
       "unit": "kV",
-      "value": 20.5,
+      "value": 20.09,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "ONGGARI VCA SRC",
       "unit": "kV",
-      "value": 20.45,
+      "value": 20.53,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "ONGGARI VAB LOAD",
       "unit": "kV",
-      "value": 20.18,
+      "value": 20.17,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "ONGGARI VBC LOAD",
       "unit": "kV",
-      "value": 19.98,
+      "value": 20.22,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "ONGGARI VCA LOAD",
       "unit": "kV",
-      "value": 20.28,
+      "value": 20.24,
       "flags": 1,
       "class": 1
     },

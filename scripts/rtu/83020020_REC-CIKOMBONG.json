@@ -14,9 +14,10 @@
       "index": 0,
       "name": "KOMPI-2 LR",
       "unit": "",
-      "value": 1,
+      "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
@@ -87,7 +88,7 @@
       "index": 0,
       "name": "KOMPI-2 IA",
       "unit": "A",
-      "value": 114.2,
+      "value": 148.9,
       "flags": 1,
       "class": 1
     },
@@ -96,7 +97,7 @@
       "index": 1,
       "name": "KOMPI-2 IB",
       "unit": "A",
-      "value": 142.91,
+      "value": 139.94,
       "flags": 1,
       "class": 1
     },
@@ -105,7 +106,7 @@
       "index": 2,
       "name": "KOMPI-2 IC",
       "unit": "A",
-      "value": 111.94,
+      "value": 84.38,
       "flags": 1,
       "class": 1
     },
@@ -114,7 +115,7 @@
       "index": 4,
       "name": "KOMPI-2 VA",
       "unit": "kV",
-      "value": 11.81,
+      "value": 11.89,
       "flags": 1,
       "class": 1
     },
@@ -123,7 +124,7 @@
       "index": 5,
       "name": "KOMPI-2 VB",
       "unit": "kV",
-      "value": 11.74,
+      "value": 11.51,
       "flags": 1,
       "class": 1
     },
@@ -132,7 +133,7 @@
       "index": 6,
       "name": "KOMPI-2 VC",
       "unit": "kV",
-      "value": 11.72,
+      "value": 11.86,
       "flags": 1,
       "class": 1
     },
@@ -276,7 +277,7 @@
       "index": 12,
       "name": "KOMPI-2 BTR V",
       "unit": "V",
-      "value": 24.35,
+      "value": 26.25,
       "flags": 1,
       "class": 1
     },

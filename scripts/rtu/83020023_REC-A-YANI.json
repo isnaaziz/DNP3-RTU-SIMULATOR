@@ -61,7 +61,7 @@
       "index": 0,
       "name": "MULI IA",
       "unit": "A",
-      "value": 136.61,
+      "value": 136.7,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 1,
       "name": "MULI IB",
       "unit": "A",
-      "value": 112.83,
+      "value": 129.21,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 2,
       "name": "MULI IC",
       "unit": "A",
-      "value": 92.39,
+      "value": 111.14,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 4,
       "name": "MULI VA",
       "unit": "kV",
-      "value": 11.47,
+      "value": 11.67,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 5,
       "name": "MULI VB",
       "unit": "kV",
-      "value": 11.72,
+      "value": 11.66,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 6,
       "name": "MULI VC",
       "unit": "kV",
-      "value": 11.8,
+      "value": 11.83,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 21,
       "name": "MULI BTR V",
       "unit": "V",
-      "value": 24.91,
+      "value": 26.33,
       "flags": 1,
       "class": 1
     },

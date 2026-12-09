@@ -52,7 +52,7 @@
       "index": 0,
       "name": "MULI IA",
       "unit": "A",
-      "value": 126.69,
+      "value": 88.35,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "MULI IB",
       "unit": "A",
-      "value": 122.94,
+      "value": 112.09,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "MULI IC",
       "unit": "A",
-      "value": 138.26,
+      "value": 90.42,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "MULI VAB SRC",
       "unit": "kV",
-      "value": 20.3,
+      "value": 20.54,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "MULI VBC SRC",
       "unit": "kV",
-      "value": 20.25,
+      "value": 20.5,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "MULI VCA SRC",
       "unit": "kV",
-      "value": 20.43,
+      "value": 20,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "MULI VAB LOAD",
       "unit": "kV",
-      "value": 20.39,
+      "value": 20,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "MULI VBC LOAD",
       "unit": "kV",
-      "value": 20.3,
+      "value": 20.5,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "MULI VCA LOAD",
       "unit": "kV",
-      "value": 19.95,
+      "value": 19.93,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 39,
       "name": "MULI BTR V",
       "unit": "V",
-      "value": 24.52,
+      "value": 25.1,
       "flags": 1,
       "class": 1
     },

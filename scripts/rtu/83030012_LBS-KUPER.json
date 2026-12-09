@@ -52,7 +52,7 @@
       "index": 0,
       "name": "SIDOMULYO IA",
       "unit": "A",
-      "value": 96.29,
+      "value": 107.28,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "SIDOMULYO IB",
       "unit": "A",
-      "value": 143.71,
+      "value": 100.6,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "SIDOMULYO IC",
       "unit": "A",
-      "value": 81.14,
+      "value": 143,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "SIDOMULYO VAB SRC",
       "unit": "kV",
-      "value": 20.55,
+      "value": 20.51,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "SIDOMULYO VBC SRC",
       "unit": "kV",
-      "value": 20.2,
+      "value": 19.84,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "SIDOMULYO VCA SRC",
       "unit": "kV",
-      "value": 20.09,
+      "value": 20.21,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "SIDOMULYO VAB LOAD",
       "unit": "kV",
-      "value": 19.95,
+      "value": 20.19,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "SIDOMULYO VBC LOAD",
       "unit": "kV",
-      "value": 20.02,
+      "value": 19.85,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "SIDOMULYO VCA LOAD",
       "unit": "kV",
-      "value": 20.52,
+      "value": 20.29,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 38,
       "name": "SIDOMULYO BTR V",
       "unit": "V",
-      "value": 26.89,
+      "value": 26.09,
       "flags": 1,
       "class": 1
     },

@@ -61,7 +61,7 @@
       "index": 0,
       "name": "BAMPEL IA",
       "unit": "A",
-      "value": 131.48,
+      "value": 115.5,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 1,
       "name": "BAMPEL IB",
       "unit": "A",
-      "value": 139.01,
+      "value": 139.07,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 2,
       "name": "BAMPEL IC",
       "unit": "A",
-      "value": 88.79,
+      "value": 86.84,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 4,
       "name": "BAMPEL VA",
       "unit": "kV",
-      "value": 11.87,
+      "value": 11.69,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 5,
       "name": "BAMPEL VB",
       "unit": "kV",
-      "value": 11.55,
+      "value": 11.89,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 6,
       "name": "BAMPEL VC",
       "unit": "kV",
-      "value": 11.65,
+      "value": 11.51,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 21,
       "name": "BAMPEL BTR V",
       "unit": "V",
-      "value": 25.38,
+      "value": 26.73,
       "flags": 1,
       "class": 1
     },

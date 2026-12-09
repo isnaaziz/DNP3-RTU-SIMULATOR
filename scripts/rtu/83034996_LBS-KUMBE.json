@@ -88,7 +88,7 @@
       "index": 1,
       "name": "ONGGARI IA",
       "unit": "A",
-      "value": 89.61,
+      "value": 107.89,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 2,
       "name": "ONGGARI IB",
       "unit": "A",
-      "value": 145.82,
+      "value": 109.55,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 3,
       "name": "ONGGARI IC",
       "unit": "A",
-      "value": 123.68,
+      "value": 91.31,
       "flags": 1,
       "class": 1
     },
@@ -115,7 +115,7 @@
       "index": 4,
       "name": "ONGGARI VAB SRC",
       "unit": "kV",
-      "value": 19.84,
+      "value": 20.08,
       "flags": 1,
       "class": 1
     },
@@ -124,7 +124,7 @@
       "index": 5,
       "name": "ONGGARI VBC SRC",
       "unit": "kV",
-      "value": 20.43,
+      "value": 20.34,
       "flags": 1,
       "class": 1
     },
@@ -133,7 +133,7 @@
       "index": 6,
       "name": "ONGGARI VCA SRC",
       "unit": "kV",
-      "value": 20.3,
+      "value": 19.82,
       "flags": 1,
       "class": 1
     },
@@ -169,7 +169,7 @@
       "index": 14,
       "name": "ONGGARI P",
       "unit": "MW",
-      "value": 2.39,
+      "value": 1.25,
       "flags": 1,
       "class": 1
     },
@@ -178,7 +178,7 @@
       "index": 16,
       "name": "ONGGARI F",
       "unit": "Hz",
-      "value": 50.09,
+      "value": 50,
       "flags": 1,
       "class": 1
     },
@@ -187,7 +187,7 @@
       "index": 18,
       "name": "ONGGARI BTR V",
       "unit": "V",
-      "value": 24.14,
+      "value": 24.19,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 23,
       "name": "ONGGARI VAB LOAD",
       "unit": "kV",
-      "value": 20.27,
+      "value": 19.84,
       "flags": 1,
       "class": 1
     },
@@ -241,7 +241,7 @@
       "index": 24,
       "name": "ONGGARI VBC LOAD",
       "unit": "kV",
-      "value": 19.81,
+      "value": 19.95,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 25,
       "name": "ONGGARI VCA LOAD",
       "unit": "kV",
-      "value": 20.4,
+      "value": 19.89,
       "flags": 1,
       "class": 1
     },

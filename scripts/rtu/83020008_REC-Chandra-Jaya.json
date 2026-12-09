@@ -61,7 +61,7 @@
       "index": 0,
       "name": "HARAPAN IA",
       "unit": "A",
-      "value": 138.16,
+      "value": 103.82,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 1,
       "name": "HARAPAN IB",
       "unit": "A",
-      "value": 89.23,
+      "value": 82.88,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 2,
       "name": "HARAPAN IC",
       "unit": "A",
-      "value": 132.08,
+      "value": 90.77,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 4,
       "name": "HARAPAN VA",
       "unit": "kV",
-      "value": 11.89,
+      "value": 11.73,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 5,
       "name": "HARAPAN VB",
       "unit": "kV",
-      "value": 11.69,
+      "value": 11.82,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 6,
       "name": "HARAPAN VC",
       "unit": "kV",
-      "value": 11.89,
+      "value": 11.64,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 21,
       "name": "HARAPAN BTR V",
       "unit": "V",
-      "value": 25.13,
+      "value": 24.58,
       "flags": 1,
       "class": 1
     },

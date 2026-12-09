@@ -14,7 +14,7 @@
       "index": 0,
       "name": "UFR VA",
       "unit": "kV",
-      "value": 11.77,
+      "value": 11.73,
       "flags": 1,
       "class": 1
     },
@@ -23,7 +23,7 @@
       "index": 1,
       "name": "UFR VB",
       "unit": "kV",
-      "value": 11.8,
+      "value": 11.52,
       "flags": 1,
       "class": 1
     },
@@ -32,7 +32,7 @@
       "index": 2,
       "name": "UFR VC",
       "unit": "kV",
-      "value": 11.72,
+      "value": 11.77,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 3,
       "name": "UFR V0",
       "unit": "kV",
-      "value": 0.17,
+      "value": 0.06,
       "flags": 1,
       "class": 1
     },
@@ -50,7 +50,7 @@
       "index": 4,
       "name": "UFR VAB",
       "unit": "kV",
-      "value": 20.13,
+      "value": 19.93,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +59,7 @@
       "index": 5,
       "name": "UFR VBC",
       "unit": "kV",
-      "value": 20.22,
+      "value": 19.97,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +68,7 @@
       "index": 6,
       "name": "UFR VCA",
       "unit": "kV",
-      "value": 20.23,
+      "value": 20.14,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +77,7 @@
       "index": 7,
       "name": "UFR F",
       "unit": "Hz",
-      "value": 49.98,
+      "value": 50.06,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +86,7 @@
       "index": 8,
       "name": "UFR F",
       "unit": "Hz",
-      "value": 50.05,
+      "value": 49.9,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +95,7 @@
       "index": 9,
       "name": "UFR F",
       "unit": "Hz",
-      "value": 50.09,
+      "value": 49.95,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +104,7 @@
       "index": 10,
       "name": "UFR F",
       "unit": "Hz",
-      "value": 50.08,
+      "value": 49.93,
       "flags": 1,
       "class": 1
     }

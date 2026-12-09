@@ -52,7 +52,7 @@
       "index": 0,
       "name": "KALIKI IA",
       "unit": "A",
-      "value": 149.5,
+      "value": 114.89,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "KALIKI IB",
       "unit": "A",
-      "value": 148.46,
+      "value": 92.53,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "KALIKI IC",
       "unit": "A",
-      "value": 92.81,
+      "value": 126.4,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "KALIKI VAB SRC",
       "unit": "kV",
-      "value": 19.9,
+      "value": 20.27,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "KALIKI VBC SRC",
       "unit": "kV",
-      "value": 20.04,
+      "value": 19.95,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "KALIKI VCA SRC",
       "unit": "kV",
-      "value": 20.18,
+      "value": 20.58,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "KALIKI VAB LOAD",
       "unit": "kV",
-      "value": 20.57,
+      "value": 20.1,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "KALIKI VBC LOAD",
       "unit": "kV",
-      "value": 19.83,
+      "value": 20.17,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "KALIKI VCA LOAD",
       "unit": "kV",
-      "value": 20.23,
+      "value": 20.37,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 38,
       "name": "KALIKI BTR V",
       "unit": "V",
-      "value": 25.32,
+      "value": 26.01,
       "flags": 1,
       "class": 1
     },
@@ -259,7 +259,7 @@
       "index": 39,
       "name": "KALIKI BTR V",
       "unit": "V",
-      "value": 25.34,
+      "value": 26.54,
       "flags": 1,
       "class": 1
     },

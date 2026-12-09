@@ -14,7 +14,7 @@
       "index": 0,
       "name": "ANGKASA IA",
       "unit": "A",
-      "value": 117.88,
+      "value": 117.87,
       "flags": 1,
       "class": 1
     },
@@ -23,7 +23,7 @@
       "index": 1,
       "name": "ANGKASA IB",
       "unit": "A",
-      "value": 145.26,
+      "value": 139.76,
       "flags": 1,
       "class": 1
     },
@@ -32,7 +32,7 @@
       "index": 2,
       "name": "ANGKASA IC",
       "unit": "A",
-      "value": 121.46,
+      "value": 135.63,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 3,
       "name": "ANGKASA I0",
       "unit": "A",
-      "value": 1.92,
+      "value": 4.15,
       "flags": 1,
       "class": 1
     },
@@ -50,7 +50,7 @@
       "index": 4,
       "name": "ANGKASA VAB",
       "unit": "kV",
-      "value": 20.51,
+      "value": 20.22,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +59,7 @@
       "index": 5,
       "name": "ANGKASA VBC",
       "unit": "kV",
-      "value": 19.93,
+      "value": 20.22,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +68,7 @@
       "index": 6,
       "name": "ANGKASA VCA",
       "unit": "kV",
-      "value": 20.39,
+      "value": 20.37,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +77,7 @@
       "index": 7,
       "name": "ANGKASA VA",
       "unit": "kV",
-      "value": 11.53,
+      "value": 11.59,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +86,7 @@
       "index": 8,
       "name": "ANGKASA VB",
       "unit": "kV",
-      "value": 11.89,
+      "value": 11.66,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +95,7 @@
       "index": 9,
       "name": "ANGKASA VC",
       "unit": "kV",
-      "value": 11.49,
+      "value": 11.57,
       "flags": 1,
       "class": 1
     },
@@ -680,7 +680,7 @@
       "index": 10,
       "name": "ANGKASA V0",
       "unit": "kV",
-      "value": 0.11,
+      "value": 0.04,
       "flags": 1,
       "class": 1
     },
@@ -689,7 +689,7 @@
       "index": 11,
       "name": "ANGKASA F",
       "unit": "Hz",
-      "value": 50.04,
+      "value": 49.94,
       "flags": 1,
       "class": 1
     },
@@ -698,7 +698,7 @@
       "index": 12,
       "name": "ANGKASA P",
       "unit": "MW",
-      "value": 1.58,
+      "value": 2.77,
       "flags": 1,
       "class": 1
     },
@@ -707,7 +707,7 @@
       "index": 13,
       "name": "ANGKASA Q",
       "unit": "MVAR",
-      "value": 0.47,
+      "value": 0.91,
       "flags": 1,
       "class": 1
     },
@@ -716,7 +716,7 @@
       "index": 14,
       "name": "ANGKASA PF",
       "unit": "",
-      "value": 0.88,
+      "value": 0.97,
       "flags": 1,
       "class": 1
     },
@@ -725,7 +725,7 @@
       "index": 15,
       "name": "ANGKASA KWH EXP",
       "unit": "kWh",
-      "value": 14584.38,
+      "value": 18326.38,
       "flags": 1,
       "class": 1
     },
@@ -734,7 +734,7 @@
       "index": 16,
       "name": "ANGKASA KWH IMP",
       "unit": "kWh",
-      "value": 13679.49,
+      "value": 24837.63,
       "flags": 1,
       "class": 1
     },
@@ -743,7 +743,7 @@
       "index": 17,
       "name": "ANGKASA KVARH EXP",
       "unit": "kVArh",
-      "value": 7478.98,
+      "value": 5286.62,
       "flags": 1,
       "class": 1
     },
@@ -752,7 +752,7 @@
       "index": 18,
       "name": "ANGKASA KVARH IMP",
       "unit": "kVArh",
-      "value": 8999.15,
+      "value": 7627.6,
       "flags": 1,
       "class": 1
     },
@@ -797,7 +797,7 @@
       "index": 30,
       "name": "EXP-4 VA",
       "unit": "kV",
-      "value": 11.6,
+      "value": 11.79,
       "flags": 1,
       "class": 1
     },
@@ -806,7 +806,7 @@
       "index": 31,
       "name": "EXP-4 VB",
       "unit": "kV",
-      "value": 11.51,
+      "value": 11.73,
       "flags": 1,
       "class": 1
     },
@@ -815,7 +815,7 @@
       "index": 32,
       "name": "EXP-4 VC",
       "unit": "kV",
-      "value": 11.63,
+      "value": 11.74,
       "flags": 1,
       "class": 1
     },
@@ -824,7 +824,7 @@
       "index": 33,
       "name": "EXP-4 V0",
       "unit": "kV",
-      "value": 0.11,
+      "value": 0.02,
       "flags": 1,
       "class": 1
     },
@@ -833,7 +833,7 @@
       "index": 34,
       "name": "EXP-4 F",
       "unit": "Hz",
-      "value": 49.92,
+      "value": 49.94,
       "flags": 1,
       "class": 1
     },
@@ -842,7 +842,7 @@
       "index": 37,
       "name": "EXP-4 PF",
       "unit": "",
-      "value": 0.91,
+      "value": 0.92,
       "flags": 1,
       "class": 1
     },
@@ -851,7 +851,7 @@
       "index": 38,
       "name": "EXP-4 KWH EXP",
       "unit": "kWh",
-      "value": 24709.37,
+      "value": 41441.82,
       "flags": 1,
       "class": 1
     },
@@ -860,7 +860,7 @@
       "index": 39,
       "name": "EXP-4 KWH IMP",
       "unit": "kWh",
-      "value": 24481.64,
+      "value": 41167.43,
       "flags": 1,
       "class": 1
     },
@@ -869,7 +869,7 @@
       "index": 40,
       "name": "EXP-4 KVARH EXP",
       "unit": "kVArh",
-      "value": 9449.5,
+      "value": 8144.01,
       "flags": 1,
       "class": 1
     },
@@ -878,7 +878,7 @@
       "index": 41,
       "name": "EXP-4 KVARH IMP",
       "unit": "kVArh",
-      "value": 11104.64,
+      "value": 7721.04,
       "flags": 1,
       "class": 1
     },
@@ -923,7 +923,7 @@
       "index": 46,
       "name": "BAMPEL IA",
       "unit": "A",
-      "value": 112.43,
+      "value": 142.81,
       "flags": 1,
       "class": 1
     },
@@ -932,7 +932,7 @@
       "index": 47,
       "name": "BAMPEL IB",
       "unit": "A",
-      "value": 142.82,
+      "value": 92.91,
       "flags": 1,
       "class": 1
     },
@@ -941,7 +941,7 @@
       "index": 48,
       "name": "BAMPEL IC",
       "unit": "A",
-      "value": 146.63,
+      "value": 125.11,
       "flags": 1,
       "class": 1
     },
@@ -950,7 +950,7 @@
       "index": 49,
       "name": "BAMPEL I0",
       "unit": "A",
-      "value": 0.17,
+      "value": 1.06,
       "flags": 1,
       "class": 1
     },
@@ -959,7 +959,7 @@
       "index": 50,
       "name": "BAMPEL VAB",
       "unit": "kV",
-      "value": 20.34,
+      "value": 20.35,
       "flags": 1,
       "class": 1
     },
@@ -968,7 +968,7 @@
       "index": 51,
       "name": "BAMPEL VBC",
       "unit": "kV",
-      "value": 20.2,
+      "value": 19.92,
       "flags": 1,
       "class": 1
     },
@@ -977,7 +977,7 @@
       "index": 52,
       "name": "BAMPEL VCA",
       "unit": "kV",
-      "value": 20.23,
+      "value": 19.95,
       "flags": 1,
       "class": 1
     },
@@ -986,7 +986,7 @@
       "index": 53,
       "name": "BAMPEL VA",
       "unit": "kV",
-      "value": 11.84,
+      "value": 11.46,
       "flags": 1,
       "class": 1
     },
@@ -995,7 +995,7 @@
       "index": 54,
       "name": "BAMPEL VB",
       "unit": "kV",
-      "value": 11.67,
+      "value": 11.5,
       "flags": 1,
       "class": 1
     },
@@ -1004,7 +1004,7 @@
       "index": 55,
       "name": "BAMPEL VC",
       "unit": "kV",
-      "value": 11.76,
+      "value": 11.75,
       "flags": 1,
       "class": 1
     },
@@ -1013,7 +1013,7 @@
       "index": 56,
       "name": "BAMPEL V0",
       "unit": "kV",
-      "value": 0.07,
+      "value": 0.14,
       "flags": 1,
       "class": 1
     },
@@ -1022,7 +1022,7 @@
       "index": 57,
       "name": "BAMPEL F",
       "unit": "Hz",
-      "value": 50.03,
+      "value": 50.05,
       "flags": 1,
       "class": 1
     },
@@ -1031,7 +1031,7 @@
       "index": 58,
       "name": "BAMPEL P",
       "unit": "MW",
-      "value": 2.95,
+      "value": 1.12,
       "flags": 1,
       "class": 1
     },
@@ -1040,7 +1040,7 @@
       "index": 59,
       "name": "BAMPEL Q",
       "unit": "MVAR",
-      "value": 0.44,
+      "value": 0.41,
       "flags": 1,
       "class": 1
     },
@@ -1049,7 +1049,7 @@
       "index": 60,
       "name": "BAMPEL PF",
       "unit": "",
-      "value": 0.93,
+      "value": 0.97,
       "flags": 1,
       "class": 1
     },
@@ -1058,7 +1058,7 @@
       "index": 61,
       "name": "BAMPEL KWH EXP",
       "unit": "kWh",
-      "value": 21266.92,
+      "value": 29596.6,
       "flags": 1,
       "class": 1
     },
@@ -1067,7 +1067,7 @@
       "index": 62,
       "name": "BAMPEL KWH IMP",
       "unit": "kWh",
-      "value": 32434.19,
+      "value": 28354.85,
       "flags": 1,
       "class": 1
     },
@@ -1076,7 +1076,7 @@
       "index": 63,
       "name": "BAMPEL KVARH EXP",
       "unit": "kVArh",
-      "value": 13064.02,
+      "value": 13435.72,
       "flags": 1,
       "class": 1
     },
@@ -1085,7 +1085,7 @@
       "index": 64,
       "name": "BAMPEL KVARH IMP",
       "unit": "kVArh",
-      "value": 8502.55,
+      "value": 6341.06,
       "flags": 1,
       "class": 1
     },
@@ -1130,7 +1130,7 @@
       "index": 69,
       "name": "MERKURI IA",
       "unit": "A",
-      "value": 82.45,
+      "value": 108.31,
       "flags": 1,
       "class": 1
     },
@@ -1139,7 +1139,7 @@
       "index": 70,
       "name": "MERKURI IB",
       "unit": "A",
-      "value": 93.97,
+      "value": 124.58,
       "flags": 1,
       "class": 1
     },
@@ -1148,7 +1148,7 @@
       "index": 71,
       "name": "MERKURI IC",
       "unit": "A",
-      "value": 146.64,
+      "value": 86.9,
       "flags": 1,
       "class": 1
     },
@@ -1157,7 +1157,7 @@
       "index": 72,
       "name": "MERKURI I0",
       "unit": "A",
-      "value": 0.59,
+      "value": 2.35,
       "flags": 1,
       "class": 1
     },
@@ -1166,7 +1166,7 @@
       "index": 73,
       "name": "MERKURI VAB",
       "unit": "kV",
-      "value": 19.83,
+      "value": 20.27,
       "flags": 1,
       "class": 1
     },
@@ -1175,7 +1175,7 @@
       "index": 74,
       "name": "MERKURI VBC",
       "unit": "kV",
-      "value": 19.85,
+      "value": 20.44,
       "flags": 1,
       "class": 1
     },
@@ -1184,7 +1184,7 @@
       "index": 75,
       "name": "MERKURI VCA",
       "unit": "kV",
-      "value": 20.08,
+      "value": 19.95,
       "flags": 1,
       "class": 1
     },
@@ -1193,7 +1193,7 @@
       "index": 76,
       "name": "MERKURI VA",
       "unit": "kV",
-      "value": 11.42,
+      "value": 11.59,
       "flags": 1,
       "class": 1
     },
@@ -1202,7 +1202,7 @@
       "index": 77,
       "name": "MERKURI VB",
       "unit": "kV",
-      "value": 11.71,
+      "value": 11.79,
       "flags": 1,
       "class": 1
     },
@@ -1211,7 +1211,7 @@
       "index": 78,
       "name": "MERKURI VC",
       "unit": "kV",
-      "value": 11.7,
+      "value": 11.46,
       "flags": 1,
       "class": 1
     },
@@ -1220,7 +1220,7 @@
       "index": 79,
       "name": "MERKURI V0",
       "unit": "kV",
-      "value": 0.11,
+      "value": 0.13,
       "flags": 1,
       "class": 1
     },
@@ -1229,7 +1229,7 @@
       "index": 80,
       "name": "MERKURI F",
       "unit": "Hz",
-      "value": 50.02,
+      "value": 50.04,
       "flags": 1,
       "class": 1
     },
@@ -1238,7 +1238,7 @@
       "index": 81,
       "name": "MERKURI P",
       "unit": "MW",
-      "value": 1.45,
+      "value": 1.24,
       "flags": 1,
       "class": 1
     },
@@ -1247,7 +1247,7 @@
       "index": 82,
       "name": "MERKURI Q",
       "unit": "MVAR",
-      "value": 0.97,
+      "value": 0.38,
       "flags": 1,
       "class": 1
     },
@@ -1256,7 +1256,7 @@
       "index": 83,
       "name": "MERKURI PF",
       "unit": "",
-      "value": 0.92,
+      "value": 0.91,
       "flags": 1,
       "class": 1
     },
@@ -1265,7 +1265,7 @@
       "index": 84,
       "name": "MERKURI KWH EXP",
       "unit": "kWh",
-      "value": 19883.84,
+      "value": 12207.14,
       "flags": 1,
       "class": 1
     },
@@ -1274,7 +1274,7 @@
       "index": 85,
       "name": "MERKURI KWH IMP",
       "unit": "kWh",
-      "value": 22363.13,
+      "value": 38407.72,
       "flags": 1,
       "class": 1
     },
@@ -1283,7 +1283,7 @@
       "index": 86,
       "name": "MERKURI KVARH EXP",
       "unit": "kVArh",
-      "value": 4061.3,
+      "value": 4225.87,
       "flags": 1,
       "class": 1
     },
@@ -1292,7 +1292,7 @@
       "index": 87,
       "name": "MERKURI KVARH IMP",
       "unit": "kVArh",
-      "value": 14120.77,
+      "value": 4368.2,
       "flags": 1,
       "class": 1
     },
@@ -1337,7 +1337,7 @@
       "index": 99,
       "name": "EXP-3 VA",
       "unit": "kV",
-      "value": 11.46,
+      "value": 11.43,
       "flags": 1,
       "class": 1
     },
@@ -1346,7 +1346,7 @@
       "index": 100,
       "name": "EXP-3 VB",
       "unit": "kV",
-      "value": 11.74,
+      "value": 11.65,
       "flags": 1,
       "class": 1
     },
@@ -1355,7 +1355,7 @@
       "index": 101,
       "name": "EXP-3 VC",
       "unit": "kV",
-      "value": 11.49,
+      "value": 11.69,
       "flags": 1,
       "class": 1
     },
@@ -1364,7 +1364,7 @@
       "index": 102,
       "name": "EXP-3 V0",
       "unit": "kV",
-      "value": 0.17,
+      "value": 0.02,
       "flags": 1,
       "class": 1
     },
@@ -1373,7 +1373,7 @@
       "index": 103,
       "name": "EXP-3 F",
       "unit": "Hz",
-      "value": 50.01,
+      "value": 50.1,
       "flags": 1,
       "class": 1
     },
@@ -1382,7 +1382,7 @@
       "index": 106,
       "name": "EXP-3 PF",
       "unit": "",
-      "value": 0.95,
+      "value": 0.92,
       "flags": 1,
       "class": 1
     },
@@ -1391,7 +1391,7 @@
       "index": 107,
       "name": "EXP-3 KWH EXP",
       "unit": "kWh",
-      "value": 19241.21,
+      "value": 22370.59,
       "flags": 1,
       "class": 1
     },
@@ -1400,7 +1400,7 @@
       "index": 108,
       "name": "EXP-3 KWH IMP",
       "unit": "kWh",
-      "value": 17609.47,
+      "value": 31219.11,
       "flags": 1,
       "class": 1
     },
@@ -1409,7 +1409,7 @@
       "index": 109,
       "name": "EXP-3 KVARH EXP",
       "unit": "kVArh",
-      "value": 6830.64,
+      "value": 9695.72,
       "flags": 1,
       "class": 1
     },
@@ -1418,7 +1418,7 @@
       "index": 110,
       "name": "EXP-3 KVARH IMP",
       "unit": "kVArh",
-      "value": 3403.28,
+      "value": 4223.45,
       "flags": 1,
       "class": 1
     },
@@ -1463,7 +1463,7 @@
       "index": 115,
       "name": "KOMPI-2 IA",
       "unit": "A",
-      "value": 91.49,
+      "value": 132.68,
       "flags": 1,
       "class": 1
     },
@@ -1472,7 +1472,7 @@
       "index": 116,
       "name": "KOMPI-2 IB",
       "unit": "A",
-      "value": 141.08,
+      "value": 128.76,
       "flags": 1,
       "class": 1
     },
@@ -1481,7 +1481,7 @@
       "index": 117,
       "name": "KOMPI-2 IC",
       "unit": "A",
-      "value": 131.64,
+      "value": 97.03,
       "flags": 1,
       "class": 1
     },
@@ -1490,7 +1490,7 @@
       "index": 118,
       "name": "KOMPI-2 I0",
       "unit": "A",
-      "value": 0.08,
+      "value": 1.03,
       "flags": 1,
       "class": 1
     },
@@ -1499,7 +1499,7 @@
       "index": 119,
       "name": "KOMPI-2 VAB",
       "unit": "kV",
-      "value": 20.16,
+      "value": 20,
       "flags": 1,
       "class": 1
     },
@@ -1508,7 +1508,7 @@
       "index": 120,
       "name": "KOMPI-2 VBC",
       "unit": "kV",
-      "value": 20.01,
+      "value": 20.03,
       "flags": 1,
       "class": 1
     },
@@ -1517,7 +1517,7 @@
       "index": 121,
       "name": "KOMPI-2 VCA",
       "unit": "kV",
-      "value": 20.47,
+      "value": 20.21,
       "flags": 1,
       "class": 1
     },
@@ -1526,7 +1526,7 @@
       "index": 122,
       "name": "KOMPI-2 VA",
       "unit": "kV",
-      "value": 11.59,
+      "value": 11.62,
       "flags": 1,
       "class": 1
     },
@@ -1535,7 +1535,7 @@
       "index": 123,
       "name": "KOMPI-2 VB",
       "unit": "kV",
-      "value": 11.51,
+      "value": 11.55,
       "flags": 1,
       "class": 1
     },
@@ -1544,7 +1544,7 @@
       "index": 124,
       "name": "KOMPI-2 VC",
       "unit": "kV",
-      "value": 11.68,
+      "value": 11.72,
       "flags": 1,
       "class": 1
     },
@@ -1553,7 +1553,7 @@
       "index": 125,
       "name": "KOMPI-2 V0",
       "unit": "kV",
-      "value": 0.17,
+      "value": 0.12,
       "flags": 1,
       "class": 1
     },
@@ -1562,7 +1562,7 @@
       "index": 126,
       "name": "KOMPI-2 F",
       "unit": "Hz",
-      "value": 50.01,
+      "value": 49.96,
       "flags": 1,
       "class": 1
     },
@@ -1571,7 +1571,7 @@
       "index": 127,
       "name": "KOMPI-2 P",
       "unit": "MW",
-      "value": 2.42,
+      "value": 1.68,
       "flags": 1,
       "class": 1
     },
@@ -1580,7 +1580,7 @@
       "index": 128,
       "name": "KOMPI-2 Q",
       "unit": "MVAR",
-      "value": 0.38,
+      "value": 0.34,
       "flags": 1,
       "class": 1
     },
@@ -1589,7 +1589,7 @@
       "index": 129,
       "name": "KOMPI-2 PF",
       "unit": "",
-      "value": 0.86,
+      "value": 0.87,
       "flags": 1,
       "class": 1
     },
@@ -1598,7 +1598,7 @@
       "index": 130,
       "name": "KOMPI-2 KWH EXP",
       "unit": "kWh",
-      "value": 15784.53,
+      "value": 29653.58,
       "flags": 1,
       "class": 1
     },
@@ -1607,7 +1607,7 @@
       "index": 131,
       "name": "KOMPI-2 KWH IMP",
       "unit": "kWh",
-      "value": 15798.97,
+      "value": 17009.22,
       "flags": 1,
       "class": 1
     },
@@ -1616,7 +1616,7 @@
       "index": 132,
       "name": "KOMPI-2 KVARH EXP",
       "unit": "kVArh",
-      "value": 5594.32,
+      "value": 12158.83,
       "flags": 1,
       "class": 1
     },
@@ -1625,7 +1625,7 @@
       "index": 133,
       "name": "KOMPI-2 KVARH IMP",
       "unit": "kVArh",
-      "value": 4098.26,
+      "value": 14436.65,
       "flags": 1,
       "class": 1
     },
@@ -1670,7 +1670,7 @@
       "index": 138,
       "name": "EXP-BANDARA IA",
       "unit": "A",
-      "value": 102.31,
+      "value": 91.67,
       "flags": 1,
       "class": 1
     },
@@ -1679,7 +1679,7 @@
       "index": 139,
       "name": "EXP-BANDARA IB",
       "unit": "A",
-      "value": 118.16,
+      "value": 126.14,
       "flags": 1,
       "class": 1
     },
@@ -1688,7 +1688,7 @@
       "index": 140,
       "name": "EXP-BANDARA IC",
       "unit": "A",
-      "value": 131.2,
+      "value": 148.42,
       "flags": 1,
       "class": 1
     },
@@ -1697,7 +1697,7 @@
       "index": 141,
       "name": "EXP-BANDARA I0",
       "unit": "A",
-      "value": 3.81,
+      "value": 1.56,
       "flags": 1,
       "class": 1
     },
@@ -1706,7 +1706,7 @@
       "index": 142,
       "name": "EXP-BANDARA VAB",
       "unit": "kV",
-      "value": 20.39,
+      "value": 20.05,
       "flags": 1,
       "class": 1
     },
@@ -1715,7 +1715,7 @@
       "index": 143,
       "name": "EXP-BANDARA VBC",
       "unit": "kV",
-      "value": 19.84,
+      "value": 20.15,
       "flags": 1,
       "class": 1
     },
@@ -1724,7 +1724,7 @@
       "index": 144,
       "name": "EXP-BANDARA VCA",
       "unit": "kV",
-      "value": 20.2,
+      "value": 20.23,
       "flags": 1,
       "class": 1
     },
@@ -1733,7 +1733,7 @@
       "index": 145,
       "name": "EXP-BANDARA VA",
       "unit": "kV",
-      "value": 11.48,
+      "value": 11.85,
       "flags": 1,
       "class": 1
     },
@@ -1742,7 +1742,7 @@
       "index": 146,
       "name": "EXP-BANDARA VB",
       "unit": "kV",
-      "value": 11.64,
+      "value": 11.85,
       "flags": 1,
       "class": 1
     },
@@ -1751,7 +1751,7 @@
       "index": 147,
       "name": "EXP-BANDARA VC",
       "unit": "kV",
-      "value": 11.84,
+      "value": 11.67,
       "flags": 1,
       "class": 1
     },
@@ -1760,7 +1760,7 @@
       "index": 148,
       "name": "EXP-BANDARA V0",
       "unit": "kV",
-      "value": 0.17,
+      "value": 0.03,
       "flags": 1,
       "class": 1
     },
@@ -1769,7 +1769,7 @@
       "index": 149,
       "name": "EXP-BANDARA F",
       "unit": "Hz",
-      "value": 50.02,
+      "value": 50.03,
       "flags": 1,
       "class": 1
     },
@@ -1778,7 +1778,7 @@
       "index": 150,
       "name": "EXP-BANDARA P",
       "unit": "MW",
-      "value": 2.34,
+      "value": 1.82,
       "flags": 1,
       "class": 1
     },
@@ -1787,7 +1787,7 @@
       "index": 151,
       "name": "EXP-BANDARA Q",
       "unit": "MVAR",
-      "value": 0.41,
+      "value": 0.73,
       "flags": 1,
       "class": 1
     },
@@ -1796,7 +1796,7 @@
       "index": 152,
       "name": "EXP-BANDARA PF",
       "unit": "",
-      "value": 0.95,
+      "value": 0.97,
       "flags": 1,
       "class": 1
     },
@@ -1805,7 +1805,7 @@
       "index": 153,
       "name": "EXP-BANDARA KWH EXP",
       "unit": "kWh",
-      "value": 49905.37,
+      "value": 10184.29,
       "flags": 1,
       "class": 1
     },
@@ -1814,7 +1814,7 @@
       "index": 154,
       "name": "EXP-BANDARA KWH IMP",
       "unit": "kWh",
-      "value": 35549.28,
+      "value": 46303.77,
       "flags": 1,
       "class": 1
     },
@@ -1823,7 +1823,7 @@
       "index": 155,
       "name": "EXP-BANDARA KVARH EXP",
       "unit": "kVArh",
-      "value": 11185.22,
+      "value": 6624.48,
       "flags": 1,
       "class": 1
     },
@@ -1832,7 +1832,7 @@
       "index": 156,
       "name": "EXP-BANDARA KVARH IMP",
       "unit": "kVArh",
-      "value": 5419.99,
+      "value": 12927.86,
       "flags": 1,
       "class": 1
     },
@@ -1877,7 +1877,7 @@
       "index": 241,
       "name": "EXP-3 IA",
       "unit": "A",
-      "value": 90.08,
+      "value": 139.78,
       "flags": 1,
       "class": 1
     },
@@ -1886,7 +1886,7 @@
       "index": 242,
       "name": "EXP-3 IB",
       "unit": "A",
-      "value": 91.77,
+      "value": 99.23,
       "flags": 1,
       "class": 1
     },
@@ -1895,7 +1895,7 @@
       "index": 243,
       "name": "EXP-3 IC",
       "unit": "A",
-      "value": 106.09,
+      "value": 123.15,
       "flags": 1,
       "class": 1
     },
@@ -1904,7 +1904,7 @@
       "index": 244,
       "name": "EXP-3 I0",
       "unit": "A",
-      "value": 2.27,
+      "value": 1.71,
       "flags": 1,
       "class": 1
     },
@@ -1913,7 +1913,7 @@
       "index": 245,
       "name": "EXP-3 VAB",
       "unit": "kV",
-      "value": 20.15,
+      "value": 20.44,
       "flags": 1,
       "class": 1
     },
@@ -1922,7 +1922,7 @@
       "index": 246,
       "name": "EXP-3 VBC",
       "unit": "kV",
-      "value": 20.25,
+      "value": 20.34,
       "flags": 1,
       "class": 1
     },
@@ -1931,7 +1931,7 @@
       "index": 247,
       "name": "EXP-3 VCA",
       "unit": "kV",
-      "value": 20.47,
+      "value": 20.06,
       "flags": 1,
       "class": 1
     },
@@ -1940,7 +1940,7 @@
       "index": 248,
       "name": "EXP-3 P",
       "unit": "MW",
-      "value": 1.47,
+      "value": 2.42,
       "flags": 1,
       "class": 1
     },
@@ -1949,7 +1949,7 @@
       "index": 249,
       "name": "EXP-3 Q",
       "unit": "MVAR",
-      "value": 0.68,
+      "value": 0.47,
       "flags": 1,
       "class": 1
     },
@@ -1958,7 +1958,7 @@
       "index": 250,
       "name": "EXP-4 IA",
       "unit": "A",
-      "value": 88.67,
+      "value": 103.58,
       "flags": 1,
       "class": 1
     },
@@ -1967,7 +1967,7 @@
       "index": 251,
       "name": "EXP-4 IB",
       "unit": "A",
-      "value": 89.3,
+      "value": 145.33,
       "flags": 1,
       "class": 1
     },
@@ -1976,7 +1976,7 @@
       "index": 252,
       "name": "EXP-4 IC",
       "unit": "A",
-      "value": 99,
+      "value": 90.62,
       "flags": 1,
       "class": 1
     },
@@ -1985,7 +1985,7 @@
       "index": 253,
       "name": "EXP-4 I0",
       "unit": "A",
-      "value": 0.19,
+      "value": 1.84,
       "flags": 1,
       "class": 1
     },
@@ -1994,7 +1994,7 @@
       "index": 254,
       "name": "EXP-4 VAB",
       "unit": "kV",
-      "value": 20.2,
+      "value": 20.11,
       "flags": 1,
       "class": 1
     },
@@ -2003,7 +2003,7 @@
       "index": 255,
       "name": "EXP-4 VBC",
       "unit": "kV",
-      "value": 20.31,
+      "value": 20.27,
       "flags": 1,
       "class": 1
     },
@@ -2012,7 +2012,7 @@
       "index": 256,
       "name": "EXP-4 VCA",
       "unit": "kV",
-      "value": 20.55,
+      "value": 20.26,
       "flags": 1,
       "class": 1
     },
@@ -2021,7 +2021,7 @@
       "index": 257,
       "name": "EXP-4 P",
       "unit": "MW",
-      "value": 2.95,
+      "value": 2.43,
       "flags": 1,
       "class": 1
     },
@@ -2030,7 +2030,7 @@
       "index": 258,
       "name": "EXP-4 Q",
       "unit": "MVAR",
-      "value": 0.8,
+      "value": 0.47,
       "flags": 1,
       "class": 1
     },
@@ -2075,7 +2075,7 @@
       "index": 666,
       "name": "ANGKASA V AVG",
       "unit": "kV",
-      "value": 20,
+      "value": 19,
       "flags": 1,
       "class": 1
     },
@@ -2093,7 +2093,7 @@
       "index": 668,
       "name": "KOMPI-2 V AVG",
       "unit": "kV",
-      "value": 20,
+      "value": 19,
       "flags": 1,
       "class": 1
     },

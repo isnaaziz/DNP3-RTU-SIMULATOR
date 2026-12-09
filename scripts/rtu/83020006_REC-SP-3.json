@@ -61,7 +61,7 @@
       "index": 0,
       "name": "SP-9 IA",
       "unit": "A",
-      "value": 148.47,
+      "value": 108.56,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 1,
       "name": "SP-9 IB",
       "unit": "A",
-      "value": 95.46,
+      "value": 121.62,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 2,
       "name": "SP-9 IC",
       "unit": "A",
-      "value": 126.82,
+      "value": 134.63,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 4,
       "name": "SP-9 VA",
       "unit": "kV",
-      "value": 11.72,
+      "value": 11.4,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 5,
       "name": "SP-9 VB",
       "unit": "kV",
-      "value": 11.49,
+      "value": 11.51,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 6,
       "name": "SP-9 VC",
       "unit": "kV",
-      "value": 11.69,
+      "value": 11.54,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 21,
       "name": "SP-9 BTR V",
       "unit": "V",
-      "value": 26.72,
+      "value": 24.73,
       "flags": 1,
       "class": 1
     },

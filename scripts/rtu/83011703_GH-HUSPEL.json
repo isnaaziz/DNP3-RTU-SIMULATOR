@@ -14,7 +14,7 @@
       "index": 0,
       "name": "EXPRESS-4 IA",
       "unit": "A",
-      "value": 87.13,
+      "value": 106.7,
       "flags": 1,
       "class": 1
     },
@@ -23,7 +23,7 @@
       "index": 1,
       "name": "EXPRESS-4 IB",
       "unit": "A",
-      "value": 112.94,
+      "value": 90.21,
       "flags": 1,
       "class": 1
     },
@@ -32,7 +32,7 @@
       "index": 2,
       "name": "EXPRESS-4 IC",
       "unit": "A",
-      "value": 144.34,
+      "value": 96.48,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 3,
       "name": "EXPRESS-4 VA",
       "unit": "kV",
-      "value": 11.85,
+      "value": 11.49,
       "flags": 1,
       "class": 1
     },
@@ -50,7 +50,7 @@
       "index": 4,
       "name": "EXPRESS-4 VB",
       "unit": "kV",
-      "value": 11.67,
+      "value": 11.72,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +59,7 @@
       "index": 5,
       "name": "EXPRESS-4 VC",
       "unit": "kV",
-      "value": 11.75,
+      "value": 11.87,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +68,7 @@
       "index": 6,
       "name": "EXPRESS-4 VAB",
       "unit": "kV",
-      "value": 20.01,
+      "value": 19.83,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +77,7 @@
       "index": 7,
       "name": "EXPRESS-4 VBC",
       "unit": "kV",
-      "value": 20.09,
+      "value": 20.45,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +86,7 @@
       "index": 8,
       "name": "EXPRESS-4 VCA",
       "unit": "kV",
-      "value": 20.08,
+      "value": 20.55,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +95,7 @@
       "index": 9,
       "name": "EXPRESS-4 P",
       "unit": "MW",
-      "value": 2.76,
+      "value": 2.45,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +104,7 @@
       "index": 10,
       "name": "EXPRESS-4 F",
       "unit": "Hz",
-      "value": 50.04,
+      "value": 49.96,
       "flags": 1,
       "class": 1
     },

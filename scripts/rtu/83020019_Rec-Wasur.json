@@ -50,7 +50,7 @@
       "index": 0,
       "name": "KOMPI-2 VA",
       "unit": "kV",
-      "value": 11.42,
+      "value": 11.49,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +59,7 @@
       "index": 1,
       "name": "KOMPI-2 VB",
       "unit": "kV",
-      "value": 11.76,
+      "value": 11.82,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +68,7 @@
       "index": 2,
       "name": "KOMPI-2 VC",
       "unit": "kV",
-      "value": 11.81,
+      "value": 11.54,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +77,7 @@
       "index": 9,
       "name": "KOMPI-2 IA",
       "unit": "A",
-      "value": 82.59,
+      "value": 89.48,
       "flags": 1,
       "class": 1
     },
@@ -159,7 +159,7 @@
       "index": 10,
       "name": "KOMPI-2 IB",
       "unit": "A",
-      "value": 127.81,
+      "value": 99.84,
       "flags": 1,
       "class": 1
     },
@@ -168,7 +168,7 @@
       "index": 11,
       "name": "KOMPI-2 IC",
       "unit": "A",
-      "value": 133.23,
+      "value": 112.23,
       "flags": 1,
       "class": 1
     },

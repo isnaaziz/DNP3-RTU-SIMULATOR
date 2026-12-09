@@ -61,7 +61,7 @@
       "index": 0,
       "name": "POLDER IA",
       "unit": "A",
-      "value": 108.93,
+      "value": 144.97,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 1,
       "name": "POLDER IB",
       "unit": "A",
-      "value": 133.01,
+      "value": 135.55,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 2,
       "name": "POLDER IC",
       "unit": "A",
-      "value": 145.14,
+      "value": 147.27,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 4,
       "name": "POLDER VA",
       "unit": "kV",
-      "value": 11.51,
+      "value": 11.77,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 5,
       "name": "POLDER VB",
       "unit": "kV",
-      "value": 11.46,
+      "value": 11.82,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 6,
       "name": "POLDER VC",
       "unit": "kV",
-      "value": 11.84,
+      "value": 11.61,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 21,
       "name": "POLDER BTR V",
       "unit": "V",
-      "value": 25.32,
+      "value": 24.94,
       "flags": 1,
       "class": 1
     },

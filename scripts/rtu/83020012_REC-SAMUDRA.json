@@ -61,7 +61,7 @@
       "index": 0,
       "name": "ANGKASA IA",
       "unit": "A",
-      "value": 132.94,
+      "value": 128.72,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 1,
       "name": "ANGKASA IB",
       "unit": "A",
-      "value": 146.67,
+      "value": 146.45,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 2,
       "name": "ANGKASA IC",
       "unit": "A",
-      "value": 82.44,
+      "value": 119.62,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 4,
       "name": "ANGKASA VA",
       "unit": "kV",
-      "value": 11.46,
+      "value": 11.7,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 5,
       "name": "ANGKASA VB",
       "unit": "kV",
-      "value": 11.77,
+      "value": 11.74,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 6,
       "name": "ANGKASA VC",
       "unit": "kV",
-      "value": 11.76,
+      "value": 11.67,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 21,
       "name": "ANGKASA BTR V",
       "unit": "V",
-      "value": 24.27,
+      "value": 24.63,
       "flags": 1,
       "class": 1
     },

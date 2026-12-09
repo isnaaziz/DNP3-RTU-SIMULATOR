@@ -52,7 +52,7 @@
       "index": 0,
       "name": "OBAA IA",
       "unit": "A",
-      "value": 130.48,
+      "value": 121.15,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "OBAA IB",
       "unit": "A",
-      "value": 147.05,
+      "value": 90.78,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "OBAA IC",
       "unit": "A",
-      "value": 135.27,
+      "value": 143.27,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "OBAA VAB SRC",
       "unit": "kV",
-      "value": 20.36,
+      "value": 20.55,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "OBAA VBC SRC",
       "unit": "kV",
-      "value": 20.39,
+      "value": 20.45,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "OBAA VCA SRC",
       "unit": "kV",
-      "value": 20.38,
+      "value": 19.84,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "OBAA VAB LOAD",
       "unit": "kV",
-      "value": 19.88,
+      "value": 20.11,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "OBAA VBC LOAD",
       "unit": "kV",
-      "value": 20.01,
+      "value": 20.17,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "OBAA VCA LOAD",
       "unit": "kV",
-      "value": 19.85,
+      "value": 20.09,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 38,
       "name": "OBAA BTR V",
       "unit": "V",
-      "value": 24.64,
+      "value": 26.11,
       "flags": 1,
       "class": 1
     },

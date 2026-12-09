@@ -14,9 +14,10 @@
       "index": 0,
       "name": "BUPUL LR",
       "unit": "",
-      "value": 1,
+      "value": 0,
       "flags": 1,
-      "class": 1
+      "class": 1,
+      "invert": true
     },
     {
       "kind": "binary_input",
@@ -96,7 +97,7 @@
       "index": 1,
       "name": "BUPUL IA",
       "unit": "A",
-      "value": 123.94,
+      "value": 145.51,
       "flags": 1,
       "class": 1
     },
@@ -105,7 +106,7 @@
       "index": 2,
       "name": "BUPUL IB",
       "unit": "A",
-      "value": 146,
+      "value": 124.48,
       "flags": 1,
       "class": 1
     },
@@ -114,7 +115,7 @@
       "index": 3,
       "name": "BUPUL IC",
       "unit": "A",
-      "value": 140.01,
+      "value": 87.33,
       "flags": 1,
       "class": 1
     },
@@ -123,7 +124,7 @@
       "index": 4,
       "name": "BUPUL VAB SRC",
       "unit": "kV",
-      "value": 19.93,
+      "value": 20.42,
       "flags": 1,
       "class": 1
     },
@@ -132,7 +133,7 @@
       "index": 5,
       "name": "BUPUL VBC SRC",
       "unit": "kV",
-      "value": 20.06,
+      "value": 20.29,
       "flags": 1,
       "class": 1
     },
@@ -141,7 +142,7 @@
       "index": 6,
       "name": "BUPUL VCA SRC",
       "unit": "kV",
-      "value": 20.15,
+      "value": 20.2,
       "flags": 1,
       "class": 1
     },
@@ -150,7 +151,7 @@
       "index": 7,
       "name": "BUPUL VAB LOAD",
       "unit": "kV",
-      "value": 20.51,
+      "value": 20.07,
       "flags": 1,
       "class": 1
     },
@@ -159,7 +160,7 @@
       "index": 8,
       "name": "BUPUL VBC LOAD",
       "unit": "kV",
-      "value": 20.41,
+      "value": 19.86,
       "flags": 1,
       "class": 1
     },
@@ -168,7 +169,7 @@
       "index": 9,
       "name": "BUPUL VCA LOAD",
       "unit": "kV",
-      "value": 20.45,
+      "value": 19.87,
       "flags": 1,
       "class": 1
     },
@@ -240,7 +241,7 @@
       "index": 14,
       "name": "BUPUL F",
       "unit": "Hz",
-      "value": 50.08,
+      "value": 49.92,
       "flags": 1,
       "class": 1
     },
@@ -249,7 +250,7 @@
       "index": 15,
       "name": "BUPUL P",
       "unit": "MW",
-      "value": 1.31,
+      "value": 2.18,
       "flags": 1,
       "class": 1
     },
@@ -258,7 +259,7 @@
       "index": 16,
       "name": "BUPUL BTR V",
       "unit": "V",
-      "value": 25.11,
+      "value": 26.92,
       "flags": 1,
       "class": 1
     },

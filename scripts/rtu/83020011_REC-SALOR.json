@@ -61,7 +61,7 @@
       "index": 0,
       "name": "SALOR IA",
       "unit": "A",
-      "value": 112.15,
+      "value": 87.28,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 1,
       "name": "SALOR IB",
       "unit": "A",
-      "value": 87.33,
+      "value": 114.18,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 2,
       "name": "SALOR IC",
       "unit": "A",
-      "value": 91.92,
+      "value": 140.09,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 4,
       "name": "SALOR VA",
       "unit": "kV",
-      "value": 11.76,
+      "value": 11.5,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 5,
       "name": "SALOR VB",
       "unit": "kV",
-      "value": 11.55,
+      "value": 11.57,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 6,
       "name": "SALOR VC",
       "unit": "kV",
-      "value": 11.42,
+      "value": 11.79,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 21,
       "name": "SALOR BTR V",
       "unit": "V",
-      "value": 25.93,
+      "value": 25.81,
       "flags": 1,
       "class": 1
     },

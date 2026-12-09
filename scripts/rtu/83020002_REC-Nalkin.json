@@ -61,7 +61,7 @@
       "index": 0,
       "name": "MERKURI IA",
       "unit": "A",
-      "value": 85.43,
+      "value": 92.89,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 1,
       "name": "MERKURI IB",
       "unit": "A",
-      "value": 140.85,
+      "value": 142.39,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 2,
       "name": "MERKURI IC",
       "unit": "A",
-      "value": 87.59,
+      "value": 112.25,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 4,
       "name": "MERKURI VA",
       "unit": "kV",
-      "value": 11.86,
+      "value": 11.8,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 5,
       "name": "MERKURI VB",
       "unit": "kV",
-      "value": 11.72,
+      "value": 11.85,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 6,
       "name": "MERKURI VC",
       "unit": "kV",
-      "value": 11.45,
+      "value": 11.41,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 21,
       "name": "MERKURI BTR V",
       "unit": "V",
-      "value": 25.67,
+      "value": 26.8,
       "flags": 1,
       "class": 1
     },

@@ -14,7 +14,7 @@
       "index": 0,
       "name": "SPARE-1010 VA",
       "unit": "kV",
-      "value": 11.77,
+      "value": 11.84,
       "flags": 1,
       "class": 1
     },
@@ -23,7 +23,7 @@
       "index": 1,
       "name": "SPARE-1010 V",
       "unit": "kV",
-      "value": 20.45,
+      "value": 20.09,
       "flags": 1,
       "class": 1
     },
@@ -32,7 +32,7 @@
       "index": 4,
       "name": "SPARE-1010 IA",
       "unit": "A",
-      "value": 90.67,
+      "value": 119.9,
       "flags": 1,
       "class": 1
     },
@@ -87,7 +87,7 @@
       "index": 13,
       "name": "SPARE-1010 IC",
       "unit": "A",
-      "value": 110.59,
+      "value": 145.11,
       "flags": 1,
       "class": 1
     },
@@ -96,7 +96,7 @@
       "index": 30,
       "name": "SPARE-1010 IA",
       "unit": "A",
-      "value": 93.22,
+      "value": 130.3,
       "flags": 1,
       "class": 1
     },
@@ -105,7 +105,7 @@
       "index": 31,
       "name": "SPARE-1010 VA",
       "unit": "kV",
-      "value": 11.86,
+      "value": 11.42,
       "flags": 1,
       "class": 1
     },
@@ -114,7 +114,7 @@
       "index": 32,
       "name": "SPARE-1010 VB",
       "unit": "kV",
-      "value": 11.44,
+      "value": 11.76,
       "flags": 1,
       "class": 1
     },

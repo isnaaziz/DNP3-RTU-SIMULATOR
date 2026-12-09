@@ -32,7 +32,7 @@
       "index": 1,
       "name": "SP-9 IA",
       "unit": "A",
-      "value": 140.69,
+      "value": 149.2,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 2,
       "name": "SP-9 IB",
       "unit": "A",
-      "value": 138.53,
+      "value": 124.55,
       "flags": 1,
       "class": 1
     },
@@ -50,7 +50,7 @@
       "index": 3,
       "name": "SP-9 IC",
       "unit": "A",
-      "value": 88.53,
+      "value": 144.98,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +59,7 @@
       "index": 4,
       "name": "SP-9 I0",
       "unit": "A",
-      "value": 0.63,
+      "value": 1.24,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +104,7 @@
       "index": 9,
       "name": "SP-9 VAB",
       "unit": "kV",
-      "value": 20.55,
+      "value": 20.56,
       "flags": 1,
       "class": 1
     },
@@ -392,7 +392,7 @@
       "index": 10,
       "name": "SP-9 VBC",
       "unit": "kV",
-      "value": 19.99,
+      "value": 20.1,
       "flags": 1,
       "class": 1
     },
@@ -401,7 +401,7 @@
       "index": 11,
       "name": "SP-9 VCA",
       "unit": "kV",
-      "value": 19.96,
+      "value": 19.84,
       "flags": 1,
       "class": 1
     },
@@ -410,7 +410,7 @@
       "index": 12,
       "name": "SP-9 V0",
       "unit": "kV",
-      "value": 0.18,
+      "value": 0.16,
       "flags": 1,
       "class": 1
     },
@@ -419,7 +419,7 @@
       "index": 13,
       "name": "SP-9 P",
       "unit": "MW",
-      "value": 2.22,
+      "value": 1.51,
       "flags": 1,
       "class": 1
     },
@@ -428,7 +428,7 @@
       "index": 14,
       "name": "SP-9 F",
       "unit": "Hz",
-      "value": 50.01,
+      "value": 49.99,
       "flags": 1,
       "class": 1
     },
@@ -446,7 +446,7 @@
       "index": 16,
       "name": "SP-9 KWH EXP",
       "unit": "kWh",
-      "value": 37395.25,
+      "value": 23470.51,
       "flags": 1,
       "class": 1
     },
@@ -455,7 +455,7 @@
       "index": 17,
       "name": "SP-9 KWH IMP",
       "unit": "kWh",
-      "value": 37893.36,
+      "value": 32088.15,
       "flags": 1,
       "class": 1
     },
@@ -464,7 +464,7 @@
       "index": 18,
       "name": "SP-9 KVARH EXP",
       "unit": "kVArh",
-      "value": 3223.38,
+      "value": 14946.62,
       "flags": 1,
       "class": 1
     },
@@ -473,7 +473,7 @@
       "index": 19,
       "name": "SP-9 KVARH IMP",
       "unit": "kVArh",
-      "value": 8031.81,
+      "value": 13743.41,
       "flags": 1,
       "class": 1
     },
@@ -482,7 +482,7 @@
       "index": 20,
       "name": "SP-9 Q",
       "unit": "MVAR",
-      "value": 0.33,
+      "value": 0.98,
       "flags": 1,
       "class": 1
     },
@@ -491,7 +491,7 @@
       "index": 30,
       "name": "KEBUN-COKELAT IA",
       "unit": "A",
-      "value": 87.41,
+      "value": 107.57,
       "flags": 1,
       "class": 1
     },
@@ -500,7 +500,7 @@
       "index": 31,
       "name": "KEBUN-COKELAT IB",
       "unit": "A",
-      "value": 90.18,
+      "value": 87.6,
       "flags": 1,
       "class": 1
     },
@@ -509,7 +509,7 @@
       "index": 32,
       "name": "KEBUN-COKELAT IC",
       "unit": "A",
-      "value": 109.37,
+      "value": 132.57,
       "flags": 1,
       "class": 1
     },
@@ -518,7 +518,7 @@
       "index": 33,
       "name": "KEBUN-COKELAT I0",
       "unit": "A",
-      "value": 1.02,
+      "value": 3.87,
       "flags": 1,
       "class": 1
     },
@@ -563,7 +563,7 @@
       "index": 38,
       "name": "KEBUN-COKELAT VAB",
       "unit": "kV",
-      "value": 20.17,
+      "value": 20.59,
       "flags": 1,
       "class": 1
     },
@@ -572,7 +572,7 @@
       "index": 39,
       "name": "KEBUN-COKELAT VBC",
       "unit": "kV",
-      "value": 20.02,
+      "value": 20.17,
       "flags": 1,
       "class": 1
     },
@@ -581,7 +581,7 @@
       "index": 40,
       "name": "KEBUN-COKELAT VCA",
       "unit": "kV",
-      "value": 19.92,
+      "value": 19.9,
       "flags": 1,
       "class": 1
     },
@@ -590,7 +590,7 @@
       "index": 41,
       "name": "KEBUN-COKELAT V0",
       "unit": "kV",
-      "value": 0.15,
+      "value": 0.04,
       "flags": 1,
       "class": 1
     },
@@ -599,7 +599,7 @@
       "index": 42,
       "name": "KEBUN-COKELAT P",
       "unit": "MW",
-      "value": 1.33,
+      "value": 2.4,
       "flags": 1,
       "class": 1
     },
@@ -617,7 +617,7 @@
       "index": 44,
       "name": "KEBUN-COKELAT PF",
       "unit": "",
-      "value": 0.89,
+      "value": 0.9,
       "flags": 1,
       "class": 1
     },
@@ -626,7 +626,7 @@
       "index": 45,
       "name": "KEBUN-COKELAT KWH EXP",
       "unit": "kWh",
-      "value": 42566.55,
+      "value": 21239.18,
       "flags": 1,
       "class": 1
     },
@@ -635,7 +635,7 @@
       "index": 46,
       "name": "KEBUN-COKELAT KWH IMP",
       "unit": "kWh",
-      "value": 38531.61,
+      "value": 39714.38,
       "flags": 1,
       "class": 1
     },
@@ -644,7 +644,7 @@
       "index": 47,
       "name": "KEBUN-COKELAT KVARH EXP",
       "unit": "kVArh",
-      "value": 14913.38,
+      "value": 5916.58,
       "flags": 1,
       "class": 1
     },
@@ -653,7 +653,7 @@
       "index": 48,
       "name": "KEBUN-COKELAT KVARH IMP",
       "unit": "kVArh",
-      "value": 14413.67,
+      "value": 14944.04,
       "flags": 1,
       "class": 1
     },
@@ -662,7 +662,7 @@
       "index": 49,
       "name": "KEBUN-COKELAT Q",
       "unit": "MVAR",
-      "value": 0.66,
+      "value": 0.9,
       "flags": 1,
       "class": 1
     },
@@ -671,7 +671,7 @@
       "index": 60,
       "name": "EXP-KURIK-1 IA",
       "unit": "A",
-      "value": 146.13,
+      "value": 133.47,
       "flags": 1,
       "class": 1
     },
@@ -680,7 +680,7 @@
       "index": 61,
       "name": "EXP-KURIK-1 IB",
       "unit": "A",
-      "value": 83.99,
+      "value": 119.54,
       "flags": 1,
       "class": 1
     },
@@ -689,7 +689,7 @@
       "index": 62,
       "name": "EXP-KURIK-1 IC",
       "unit": "A",
-      "value": 95.48,
+      "value": 123.04,
       "flags": 1,
       "class": 1
     },
@@ -698,7 +698,7 @@
       "index": 63,
       "name": "EXP-KURIK-1 I0",
       "unit": "A",
-      "value": 4.42,
+      "value": 3.37,
       "flags": 1,
       "class": 1
     },
@@ -743,7 +743,7 @@
       "index": 68,
       "name": "EXP-KURIK-1 VAB",
       "unit": "kV",
-      "value": 20.55,
+      "value": 20.03,
       "flags": 1,
       "class": 1
     },
@@ -752,7 +752,7 @@
       "index": 69,
       "name": "EXP-KURIK-1 VBC",
       "unit": "kV",
-      "value": 20.17,
+      "value": 20.09,
       "flags": 1,
       "class": 1
     },
@@ -761,7 +761,7 @@
       "index": 70,
       "name": "EXP-KURIK-1 VCA",
       "unit": "kV",
-      "value": 19.81,
+      "value": 20.5,
       "flags": 1,
       "class": 1
     },
@@ -779,7 +779,7 @@
       "index": 72,
       "name": "EXP-KURIK-1 P",
       "unit": "MW",
-      "value": 2.17,
+      "value": 2.7,
       "flags": 1,
       "class": 1
     },
@@ -788,7 +788,7 @@
       "index": 73,
       "name": "EXP-KURIK-1 F",
       "unit": "Hz",
-      "value": 50.01,
+      "value": 49.91,
       "flags": 1,
       "class": 1
     },
@@ -797,7 +797,7 @@
       "index": 74,
       "name": "EXP-KURIK-1 PF",
       "unit": "",
-      "value": 0.96,
+      "value": 0.95,
       "flags": 1,
       "class": 1
     },
@@ -806,7 +806,7 @@
       "index": 75,
       "name": "EXP-KURIK-1 KWH EXP",
       "unit": "kWh",
-      "value": 48172.96,
+      "value": 43419.7,
       "flags": 1,
       "class": 1
     },
@@ -815,7 +815,7 @@
       "index": 76,
       "name": "EXP-KURIK-1 KWH IMP",
       "unit": "kWh",
-      "value": 41468.14,
+      "value": 40505.35,
       "flags": 1,
       "class": 1
     },
@@ -824,7 +824,7 @@
       "index": 77,
       "name": "EXP-KURIK-1 KVARH EXP",
       "unit": "kVArh",
-      "value": 7522.89,
+      "value": 6966.3,
       "flags": 1,
       "class": 1
     },
@@ -833,7 +833,7 @@
       "index": 78,
       "name": "EXP-KURIK-1 KVARH IMP",
       "unit": "kVArh",
-      "value": 12772.58,
+      "value": 11884.16,
       "flags": 1,
       "class": 1
     },
@@ -842,7 +842,7 @@
       "index": 79,
       "name": "EXP-KURIK-1 Q",
       "unit": "MVAR",
-      "value": 0.77,
+      "value": 0.99,
       "flags": 1,
       "class": 1
     },
@@ -851,7 +851,7 @@
       "index": 90,
       "name": "EXP-KURIK-2 IA",
       "unit": "A",
-      "value": 126.83,
+      "value": 127.17,
       "flags": 1,
       "class": 1
     },
@@ -860,7 +860,7 @@
       "index": 91,
       "name": "EXP-KURIK-2 IB",
       "unit": "A",
-      "value": 146.74,
+      "value": 105.96,
       "flags": 1,
       "class": 1
     },
@@ -869,7 +869,7 @@
       "index": 92,
       "name": "EXP-KURIK-2 IC",
       "unit": "A",
-      "value": 87.12,
+      "value": 130.29,
       "flags": 1,
       "class": 1
     },
@@ -878,7 +878,7 @@
       "index": 93,
       "name": "EXP-KURIK-2 I0",
       "unit": "A",
-      "value": 0.86,
+      "value": 4.59,
       "flags": 1,
       "class": 1
     },
@@ -923,7 +923,7 @@
       "index": 98,
       "name": "EXP-KURIK-2 VAB",
       "unit": "kV",
-      "value": 20.51,
+      "value": 20.3,
       "flags": 1,
       "class": 1
     },
@@ -932,7 +932,7 @@
       "index": 99,
       "name": "EXP-KURIK-2 VBC",
       "unit": "kV",
-      "value": 20.52,
+      "value": 19.84,
       "flags": 1,
       "class": 1
     },
@@ -1067,7 +1067,7 @@
       "index": 100,
       "name": "EXP-KURIK-2 VCA",
       "unit": "kV",
-      "value": 20.37,
+      "value": 20.48,
       "flags": 1,
       "class": 1
     },
@@ -1076,7 +1076,7 @@
       "index": 101,
       "name": "EXP-KURIK-2 V0",
       "unit": "kV",
-      "value": 0.12,
+      "value": 0.19,
       "flags": 1,
       "class": 1
     },
@@ -1085,7 +1085,7 @@
       "index": 102,
       "name": "EXP-KURIK-2 P",
       "unit": "MW",
-      "value": 1.53,
+      "value": 1.59,
       "flags": 1,
       "class": 1
     },
@@ -1094,7 +1094,7 @@
       "index": 103,
       "name": "EXP-KURIK-2 F",
       "unit": "Hz",
-      "value": 50.05,
+      "value": 50.01,
       "flags": 1,
       "class": 1
     },
@@ -1112,7 +1112,7 @@
       "index": 105,
       "name": "EXP-KURIK-2 KWH EXP",
       "unit": "kWh",
-      "value": 48356.55,
+      "value": 30061.81,
       "flags": 1,
       "class": 1
     },
@@ -1121,7 +1121,7 @@
       "index": 106,
       "name": "EXP-KURIK-2 KWH IMP",
       "unit": "kWh",
-      "value": 10832.68,
+      "value": 11670.96,
       "flags": 1,
       "class": 1
     },
@@ -1130,7 +1130,7 @@
       "index": 107,
       "name": "EXP-KURIK-2 KVARH EXP",
       "unit": "kVArh",
-      "value": 5177.05,
+      "value": 14150.24,
       "flags": 1,
       "class": 1
     },
@@ -1139,7 +1139,7 @@
       "index": 108,
       "name": "EXP-KURIK-2 KVARH IMP",
       "unit": "kVArh",
-      "value": 14312.74,
+      "value": 14249.78,
       "flags": 1,
       "class": 1
     },
@@ -1148,7 +1148,7 @@
       "index": 109,
       "name": "EXP-KURIK-2 Q",
       "unit": "MVAR",
-      "value": 0.65,
+      "value": 0.79,
       "flags": 1,
       "class": 1
     },

@@ -74,7 +74,9 @@ const named = (tag, ...names) => tag.states.some(([, n]) => names.includes(n));
 const inverted = (tag) =>
   tag.kind === "binary_input" &&
   (((has(tag, "1", "open") || has(tag, "0", "close")) && !has(tag, "1", "close")) ||
-    ((has(tag, "1", "local") || has(tag, "0", "remote")) && !has(tag, "0", "local")));
+    // HMI reads conflicting L/R mappings ("0=local, 0=remote, 1=local, 1=remote") as 1 = local.
+    has(tag, "1", "local") ||
+    (has(tag, "0", "remote") && !has(tag, "0", "local")));
 
 // Normal field state: CB closed, L/R remote, alarms off.
 function normal(tag, invert) {

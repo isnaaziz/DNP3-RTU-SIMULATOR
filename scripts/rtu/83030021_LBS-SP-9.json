@@ -52,7 +52,7 @@
       "index": 0,
       "name": "EXP-KURIK-2 IA",
       "unit": "A",
-      "value": 115.37,
+      "value": 98.41,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "EXP-KURIK-2 IB",
       "unit": "A",
-      "value": 144.74,
+      "value": 115.35,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "EXP-KURIK-2 IC",
       "unit": "A",
-      "value": 99.82,
+      "value": 98.3,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "EXP-KURIK-2 VAB SRC",
       "unit": "kV",
-      "value": 20.18,
+      "value": 20.01,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "EXP-KURIK-2 VBC SRC",
       "unit": "kV",
-      "value": 20.4,
+      "value": 20.21,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "EXP-KURIK-2 VCA SRC",
       "unit": "kV",
-      "value": 20.49,
+      "value": 20.58,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "EXP-KURIK-2 VAB LOAD",
       "unit": "kV",
-      "value": 19.86,
+      "value": 20.58,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "EXP-KURIK-2 VBC LOAD",
       "unit": "kV",
-      "value": 20.51,
+      "value": 19.96,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "EXP-KURIK-2 VCA LOAD",
       "unit": "kV",
-      "value": 20.59,
+      "value": 19.81,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 38,
       "name": "EXP-KURIK-2 BTR V",
       "unit": "V",
-      "value": 24.64,
+      "value": 25.47,
       "flags": 1,
       "class": 1
     },

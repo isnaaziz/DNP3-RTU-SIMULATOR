@@ -14,7 +14,7 @@
       "index": 0,
       "name": "BIANGKUK IA",
       "unit": "A",
-      "value": 117.26,
+      "value": 83.01,
       "flags": 1,
       "class": 1
     },
@@ -23,7 +23,7 @@
       "index": 1,
       "name": "BIANGKUK IB",
       "unit": "A",
-      "value": 106.03,
+      "value": 143.49,
       "flags": 1,
       "class": 1
     },
@@ -32,7 +32,7 @@
       "index": 2,
       "name": "BIANGKUK IC",
       "unit": "A",
-      "value": 89.69,
+      "value": 93.93,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 3,
       "name": "BIANGKUK VA",
       "unit": "kV",
-      "value": 11.87,
+      "value": 11.54,
       "flags": 1,
       "class": 1
     },
@@ -50,7 +50,7 @@
       "index": 4,
       "name": "BIANGKUK VB",
       "unit": "kV",
-      "value": 11.7,
+      "value": 11.6,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +59,7 @@
       "index": 5,
       "name": "BIANGKUK VC",
       "unit": "kV",
-      "value": 11.5,
+      "value": 11.42,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +68,7 @@
       "index": 6,
       "name": "BIANGKUK VAB",
       "unit": "kV",
-      "value": 19.83,
+      "value": 19.92,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +77,7 @@
       "index": 7,
       "name": "BIANGKUK VBC",
       "unit": "kV",
-      "value": 20.17,
+      "value": 19.87,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +86,7 @@
       "index": 8,
       "name": "BIANGKUK VCA",
       "unit": "kV",
-      "value": 19.88,
+      "value": 19.85,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +95,7 @@
       "index": 9,
       "name": "BIANGKUK P",
       "unit": "MW",
-      "value": 2.45,
+      "value": 2.89,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +104,7 @@
       "index": 10,
       "name": "BIANGKUK F",
       "unit": "Hz",
-      "value": 49.98,
+      "value": 49.99,
       "flags": 1,
       "class": 1
     },

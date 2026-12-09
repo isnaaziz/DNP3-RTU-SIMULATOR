@@ -88,7 +88,7 @@
       "index": 1,
       "name": "WETT IA",
       "unit": "A",
-      "value": 82.23,
+      "value": 95.29,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 2,
       "name": "WETT IB",
       "unit": "A",
-      "value": 84.41,
+      "value": 143.21,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 3,
       "name": "WETT IC",
       "unit": "A",
-      "value": 147.35,
+      "value": 120.49,
       "flags": 1,
       "class": 1
     },
@@ -115,7 +115,7 @@
       "index": 4,
       "name": "WETT VAB SRC",
       "unit": "kV",
-      "value": 20.52,
+      "value": 20.49,
       "flags": 1,
       "class": 1
     },
@@ -124,7 +124,7 @@
       "index": 5,
       "name": "WETT VBC SRC",
       "unit": "kV",
-      "value": 20.36,
+      "value": 20.35,
       "flags": 1,
       "class": 1
     },
@@ -133,7 +133,7 @@
       "index": 6,
       "name": "WETT VCA SRC",
       "unit": "kV",
-      "value": 20.1,
+      "value": 19.8,
       "flags": 1,
       "class": 1
     },
@@ -169,7 +169,7 @@
       "index": 14,
       "name": "WETT P",
       "unit": "MW",
-      "value": 1.16,
+      "value": 1.98,
       "flags": 1,
       "class": 1
     },
@@ -178,7 +178,7 @@
       "index": 16,
       "name": "WETT F",
       "unit": "Hz",
-      "value": 49.91,
+      "value": 49.93,
       "flags": 1,
       "class": 1
     },
@@ -187,7 +187,7 @@
       "index": 18,
       "name": "WETT BTR V",
       "unit": "V",
-      "value": 24.68,
+      "value": 24.1,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 23,
       "name": "WETT VAB LOAD",
       "unit": "kV",
-      "value": 20.56,
+      "value": 20.44,
       "flags": 1,
       "class": 1
     },
@@ -241,7 +241,7 @@
       "index": 24,
       "name": "WETT VBC LOAD",
       "unit": "kV",
-      "value": 19.98,
+      "value": 20.37,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 25,
       "name": "WETT VCA LOAD",
       "unit": "kV",
-      "value": 19.88,
+      "value": 20.5,
       "flags": 1,
       "class": 1
     },

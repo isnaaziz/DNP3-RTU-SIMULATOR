@@ -86,7 +86,7 @@
       "index": 0,
       "name": "KOMPI-2 VA",
       "unit": "kV",
-      "value": 11.56,
+      "value": 11.5,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +95,7 @@
       "index": 1,
       "name": "KOMPI-2 VB",
       "unit": "kV",
-      "value": 11.7,
+      "value": 11.49,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +104,7 @@
       "index": 2,
       "name": "KOMPI-2 VC",
       "unit": "kV",
-      "value": 11.79,
+      "value": 11.66,
       "flags": 1,
       "class": 1
     },
@@ -113,7 +113,7 @@
       "index": 3,
       "name": "KOMPI-2 VRS",
       "unit": "kV",
-      "value": 20.36,
+      "value": 20.52,
       "flags": 1,
       "class": 1
     },
@@ -122,7 +122,7 @@
       "index": 4,
       "name": "KOMPI-2 VST",
       "unit": "kV",
-      "value": 19.95,
+      "value": 20.52,
       "flags": 1,
       "class": 1
     },
@@ -131,7 +131,7 @@
       "index": 5,
       "name": "KOMPI-2 VRT",
       "unit": "kV",
-      "value": 20.41,
+      "value": 20.07,
       "flags": 1,
       "class": 1
     },
@@ -140,7 +140,7 @@
       "index": 6,
       "name": "KOMPI-2 VAB",
       "unit": "kV",
-      "value": 19.82,
+      "value": 19.93,
       "flags": 1,
       "class": 1
     },
@@ -149,7 +149,7 @@
       "index": 7,
       "name": "KOMPI-2 VBC",
       "unit": "kV",
-      "value": 20.12,
+      "value": 20.49,
       "flags": 1,
       "class": 1
     },
@@ -158,7 +158,7 @@
       "index": 8,
       "name": "KOMPI-2 VCA",
       "unit": "kV",
-      "value": 19.87,
+      "value": 20.1,
       "flags": 1,
       "class": 1
     },
@@ -357,7 +357,7 @@
       "index": 17,
       "name": "KOMPI-2 F",
       "unit": "Hz",
-      "value": 50.07,
+      "value": 50.05,
       "flags": 1,
       "class": 1
     },
@@ -366,7 +366,7 @@
       "index": 18,
       "name": "KOMPI-2 F",
       "unit": "Hz",
-      "value": 49.91,
+      "value": 49.99,
       "flags": 1,
       "class": 1
     },
@@ -375,7 +375,7 @@
       "index": 19,
       "name": "KOMPI-2 IA",
       "unit": "A",
-      "value": 138.95,
+      "value": 90.67,
       "flags": 1,
       "class": 1
     },
@@ -384,7 +384,7 @@
       "index": 20,
       "name": "KOMPI-2 IB",
       "unit": "A",
-      "value": 145.51,
+      "value": 82.37,
       "flags": 1,
       "class": 1
     },
@@ -393,7 +393,7 @@
       "index": 21,
       "name": "KOMPI-2 IC",
       "unit": "A",
-      "value": 134.36,
+      "value": 102.44,
       "flags": 1,
       "class": 1
     },
@@ -402,7 +402,7 @@
       "index": 22,
       "name": "KOMPI-2 IR",
       "unit": "A",
-      "value": 84.94,
+      "value": 99.96,
       "flags": 1,
       "class": 1
     },
@@ -411,7 +411,7 @@
       "index": 23,
       "name": "KOMPI-2 IS",
       "unit": "A",
-      "value": 114.63,
+      "value": 109.67,
       "flags": 1,
       "class": 1
     },
@@ -420,7 +420,7 @@
       "index": 24,
       "name": "KOMPI-2 IT",
       "unit": "A",
-      "value": 83.06,
+      "value": 117.2,
       "flags": 1,
       "class": 1
     },
@@ -429,7 +429,7 @@
       "index": 25,
       "name": "KOMPI-2 BTR V",
       "unit": "V",
-      "value": 26.15,
+      "value": 26.99,
       "flags": 1,
       "class": 1
     },
@@ -438,7 +438,7 @@
       "index": 26,
       "name": "KOMPI-2 S",
       "unit": "MVA",
-      "value": 1.62,
+      "value": 2,
       "flags": 1,
       "class": 1
     },
@@ -447,7 +447,7 @@
       "index": 27,
       "name": "KOMPI-2 P",
       "unit": "MW",
-      "value": 1.68,
+      "value": 1.54,
       "flags": 1,
       "class": 1
     },
@@ -456,7 +456,7 @@
       "index": 28,
       "name": "KOMPI-2 Q",
       "unit": "MVAR",
-      "value": 0.92,
+      "value": 0.88,
       "flags": 1,
       "class": 1
     },

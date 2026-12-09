@@ -52,7 +52,7 @@
       "index": 0,
       "name": "BIANGKUK IA",
       "unit": "A",
-      "value": 131.15,
+      "value": 137.75,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "BIANGKUK IB",
       "unit": "A",
-      "value": 139.61,
+      "value": 116.52,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "BIANGKUK IC",
       "unit": "A",
-      "value": 105.38,
+      "value": 88.03,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "BIANGKUK VAB SRC",
       "unit": "kV",
-      "value": 20.34,
+      "value": 20.43,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "BIANGKUK VBC SRC",
       "unit": "kV",
-      "value": 20.59,
+      "value": 20.23,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "BIANGKUK VCA SRC",
       "unit": "kV",
-      "value": 19.98,
+      "value": 19.87,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "BIANGKUK VAB LOAD",
       "unit": "kV",
-      "value": 20.53,
+      "value": 19.82,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "BIANGKUK VBC LOAD",
       "unit": "kV",
-      "value": 20.08,
+      "value": 20.31,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "BIANGKUK VCA LOAD",
       "unit": "kV",
-      "value": 19.89,
+      "value": 19.97,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 39,
       "name": "BIANGKUK BTR V",
       "unit": "V",
-      "value": 25.15,
+      "value": 25.14,
       "flags": 1,
       "class": 1
     },

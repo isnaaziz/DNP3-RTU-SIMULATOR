@@ -14,7 +14,7 @@
       "index": 0,
       "name": "SWISSBELL IA",
       "unit": "A",
-      "value": 89.84,
+      "value": 101.71,
       "flags": 1,
       "class": 1
     },
@@ -23,7 +23,7 @@
       "index": 1,
       "name": "SWISSBELL IB",
       "unit": "A",
-      "value": 93.29,
+      "value": 111.16,
       "flags": 1,
       "class": 1
     },
@@ -32,7 +32,7 @@
       "index": 2,
       "name": "SWISSBELL IC",
       "unit": "A",
-      "value": 134.31,
+      "value": 110.24,
       "flags": 1,
       "class": 1
     },
@@ -41,7 +41,7 @@
       "index": 3,
       "name": "SWISSBELL VA",
       "unit": "kV",
-      "value": 11.42,
+      "value": 11.81,
       "flags": 1,
       "class": 1
     },
@@ -50,7 +50,7 @@
       "index": 4,
       "name": "SWISSBELL VB",
       "unit": "kV",
-      "value": 11.53,
+      "value": 11.63,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +59,7 @@
       "index": 5,
       "name": "SWISSBELL VC",
       "unit": "kV",
-      "value": 11.69,
+      "value": 11.9,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +68,7 @@
       "index": 6,
       "name": "SWISSBELL VAB",
       "unit": "kV",
-      "value": 19.87,
+      "value": 20.04,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +77,7 @@
       "index": 7,
       "name": "SWISSBELL VBC",
       "unit": "kV",
-      "value": 19.82,
+      "value": 20.14,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +86,7 @@
       "index": 8,
       "name": "SWISSBELL VCA",
       "unit": "kV",
-      "value": 20.56,
+      "value": 20.13,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +95,7 @@
       "index": 9,
       "name": "SWISSBELL P",
       "unit": "MW",
-      "value": 2.67,
+      "value": 2.2,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +104,7 @@
       "index": 10,
       "name": "SWISSBELL F",
       "unit": "Hz",
-      "value": 50.09,
+      "value": 50.07,
       "flags": 1,
       "class": 1
     },

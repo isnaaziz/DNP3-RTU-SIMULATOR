@@ -61,7 +61,7 @@
       "index": 0,
       "name": "KALIKI IA",
       "unit": "A",
-      "value": 132.99,
+      "value": 82.14,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 1,
       "name": "KALIKI IB",
       "unit": "A",
-      "value": 107.01,
+      "value": 123.68,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 2,
       "name": "KALIKI IC",
       "unit": "A",
-      "value": 123.84,
+      "value": 110.09,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 4,
       "name": "KALIKI VA",
       "unit": "kV",
-      "value": 11.62,
+      "value": 11.68,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 5,
       "name": "KALIKI VB",
       "unit": "kV",
-      "value": 11.79,
+      "value": 11.55,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 6,
       "name": "KALIKI VC",
       "unit": "kV",
-      "value": 11.77,
+      "value": 11.86,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 21,
       "name": "KALIKI BTR V",
       "unit": "V",
-      "value": 26.49,
+      "value": 25.12,
       "flags": 1,
       "class": 1
     },

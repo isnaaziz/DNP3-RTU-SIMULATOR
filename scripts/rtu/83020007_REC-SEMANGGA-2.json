@@ -61,7 +61,7 @@
       "index": 0,
       "name": "TANAH-MIRING IA",
       "unit": "A",
-      "value": 106.81,
+      "value": 82.42,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 1,
       "name": "TANAH-MIRING IB",
       "unit": "A",
-      "value": 132.68,
+      "value": 92.47,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 2,
       "name": "TANAH-MIRING IC",
       "unit": "A",
-      "value": 141.96,
+      "value": 115.17,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 4,
       "name": "TANAH-MIRING VA",
       "unit": "kV",
-      "value": 11.66,
+      "value": 11.49,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 5,
       "name": "TANAH-MIRING VB",
       "unit": "kV",
-      "value": 11.85,
+      "value": 11.63,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 6,
       "name": "TANAH-MIRING VC",
       "unit": "kV",
-      "value": 11.82,
+      "value": 11.81,
       "flags": 1,
       "class": 1
     },
@@ -232,7 +232,7 @@
       "index": 21,
       "name": "TANAH-MIRING BTR V",
       "unit": "V",
-      "value": 26.22,
+      "value": 25.07,
       "flags": 1,
       "class": 1
     },

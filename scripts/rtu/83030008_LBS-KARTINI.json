@@ -52,7 +52,7 @@
       "index": 0,
       "name": "MERKURI IA",
       "unit": "A",
-      "value": 83.16,
+      "value": 137.04,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "MERKURI IB",
       "unit": "A",
-      "value": 100.61,
+      "value": 86.46,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "MERKURI IC",
       "unit": "A",
-      "value": 118.37,
+      "value": 128.04,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "MERKURI VAB SRC",
       "unit": "kV",
-      "value": 19.91,
+      "value": 20.26,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "MERKURI VBC SRC",
       "unit": "kV",
-      "value": 20.11,
+      "value": 19.91,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "MERKURI VCA SRC",
       "unit": "kV",
-      "value": 20.24,
+      "value": 20.14,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "MERKURI VAB LOAD",
       "unit": "kV",
-      "value": 20.37,
+      "value": 20.29,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "MERKURI VBC LOAD",
       "unit": "kV",
-      "value": 20.52,
+      "value": 20.59,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "MERKURI VCA LOAD",
       "unit": "kV",
-      "value": 20.12,
+      "value": 19.87,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 38,
       "name": "MERKURI BTR V",
       "unit": "V",
-      "value": 26.84,
+      "value": 24.16,
       "flags": 1,
       "class": 1
     },
@@ -259,7 +259,7 @@
       "index": 39,
       "name": "MERKURI BTR V",
       "unit": "V",
-      "value": 26.96,
+      "value": 25.14,
       "flags": 1,
       "class": 1
     },

@@ -52,7 +52,7 @@
       "index": 0,
       "name": "ANGKASA IA",
       "unit": "A",
-      "value": 86.04,
+      "value": 138.4,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "ANGKASA IB",
       "unit": "A",
-      "value": 120.86,
+      "value": 87.01,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "ANGKASA IC",
       "unit": "A",
-      "value": 115.04,
+      "value": 135.76,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "ANGKASA VAB SRC",
       "unit": "kV",
-      "value": 19.81,
+      "value": 19.92,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "ANGKASA VBC SRC",
       "unit": "kV",
-      "value": 19.91,
+      "value": 20.52,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "ANGKASA VCA SRC",
       "unit": "kV",
-      "value": 19.95,
+      "value": 19.88,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "ANGKASA VAB LOAD",
       "unit": "kV",
-      "value": 20.34,
+      "value": 20.1,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "ANGKASA VBC LOAD",
       "unit": "kV",
-      "value": 20.33,
+      "value": 19.84,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "ANGKASA VCA LOAD",
       "unit": "kV",
-      "value": 19.8,
+      "value": 19.9,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 38,
       "name": "ANGKASA BTR V",
       "unit": "V",
-      "value": 25.15,
+      "value": 26.62,
       "flags": 1,
       "class": 1
     },
@@ -259,7 +259,7 @@
       "index": 39,
       "name": "ANGKASA BTR V",
       "unit": "V",
-      "value": 25.4,
+      "value": 25.52,
       "flags": 1,
       "class": 1
     },

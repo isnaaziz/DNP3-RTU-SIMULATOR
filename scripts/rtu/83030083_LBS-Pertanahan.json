@@ -52,7 +52,7 @@
       "index": 0,
       "name": "POLDER IA",
       "unit": "A",
-      "value": 103.77,
+      "value": 90.31,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "POLDER IB",
       "unit": "A",
-      "value": 116.92,
+      "value": 120.23,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "POLDER IC",
       "unit": "A",
-      "value": 124.51,
+      "value": 130.53,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "POLDER VAB SRC",
       "unit": "kV",
-      "value": 20.4,
+      "value": 20.09,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "POLDER VBC SRC",
       "unit": "kV",
-      "value": 20.46,
+      "value": 20.03,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "POLDER VCA SRC",
       "unit": "kV",
-      "value": 20.3,
+      "value": 20.4,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "POLDER VAB LOAD",
       "unit": "kV",
-      "value": 19.83,
+      "value": 20.38,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "POLDER VBC LOAD",
       "unit": "kV",
-      "value": 20.24,
+      "value": 20.53,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "POLDER VCA LOAD",
       "unit": "kV",
-      "value": 19.83,
+      "value": 19.89,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 39,
       "name": "POLDER BTR V",
       "unit": "V",
-      "value": 26.57,
+      "value": 26.74,
       "flags": 1,
       "class": 1
     },

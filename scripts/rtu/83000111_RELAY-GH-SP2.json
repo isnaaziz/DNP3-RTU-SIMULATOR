@@ -42,7 +42,7 @@
       "index": 1,
       "name": "DUMMY-101 VA",
       "unit": "kV",
-      "value": 11.47,
+      "value": 11.45,
       "flags": 1,
       "class": 1
     },
@@ -51,7 +51,7 @@
       "index": 9,
       "name": "DUMMY-101 P",
       "unit": "MW",
-      "value": 1.19,
+      "value": 2.57,
       "flags": 1,
       "class": 1
     },

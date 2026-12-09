@@ -52,7 +52,7 @@
       "index": 0,
       "name": "EXP-MEDCO IA",
       "unit": "A",
-      "value": 128.31,
+      "value": 87.02,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "EXP-MEDCO IB",
       "unit": "A",
-      "value": 111.3,
+      "value": 129.21,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "EXP-MEDCO IC",
       "unit": "A",
-      "value": 100.84,
+      "value": 148.05,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "EXP-MEDCO VAB SRC",
       "unit": "kV",
-      "value": 20.06,
+      "value": 20.25,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "EXP-MEDCO VBC SRC",
       "unit": "kV",
-      "value": 20.09,
+      "value": 20.17,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "EXP-MEDCO VCA SRC",
       "unit": "kV",
-      "value": 20.59,
+      "value": 20.38,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "EXP-MEDCO VAB LOAD",
       "unit": "kV",
-      "value": 20.5,
+      "value": 20.06,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "EXP-MEDCO VBC LOAD",
       "unit": "kV",
-      "value": 20.28,
+      "value": 19.85,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "EXP-MEDCO VCA LOAD",
       "unit": "kV",
-      "value": 20.41,
+      "value": 19.86,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 38,
       "name": "EXP-MEDCO BTR V",
       "unit": "V",
-      "value": 25.25,
+      "value": 26.41,
       "flags": 1,
       "class": 1
     },

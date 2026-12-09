@@ -52,7 +52,7 @@
       "index": 0,
       "name": "ERMASU IA",
       "unit": "A",
-      "value": 101.69,
+      "value": 145.35,
       "flags": 1,
       "class": 1
     },
@@ -61,7 +61,7 @@
       "index": 1,
       "name": "ERMASU IB",
       "unit": "A",
-      "value": 99.37,
+      "value": 140.34,
       "flags": 1,
       "class": 1
     },
@@ -70,7 +70,7 @@
       "index": 2,
       "name": "ERMASU IC",
       "unit": "A",
-      "value": 133.32,
+      "value": 108.33,
       "flags": 1,
       "class": 1
     },
@@ -79,7 +79,7 @@
       "index": 5,
       "name": "ERMASU VAB SRC",
       "unit": "kV",
-      "value": 20,
+      "value": 20.25,
       "flags": 1,
       "class": 1
     },
@@ -88,7 +88,7 @@
       "index": 6,
       "name": "ERMASU VBC SRC",
       "unit": "kV",
-      "value": 19.95,
+      "value": 20.42,
       "flags": 1,
       "class": 1
     },
@@ -97,7 +97,7 @@
       "index": 7,
       "name": "ERMASU VCA SRC",
       "unit": "kV",
-      "value": 20.28,
+      "value": 20.17,
       "flags": 1,
       "class": 1
     },
@@ -106,7 +106,7 @@
       "index": 9,
       "name": "ERMASU VAB LOAD",
       "unit": "kV",
-      "value": 19.93,
+      "value": 20.35,
       "flags": 1,
       "class": 1
     },
@@ -196,7 +196,7 @@
       "index": 10,
       "name": "ERMASU VBC LOAD",
       "unit": "kV",
-      "value": 20.46,
+      "value": 20.08,
       "flags": 1,
       "class": 1
     },
@@ -205,7 +205,7 @@
       "index": 11,
       "name": "ERMASU VCA LOAD",
       "unit": "kV",
-      "value": 20.3,
+      "value": 20.56,
       "flags": 1,
       "class": 1
     },
@@ -250,7 +250,7 @@
       "index": 39,
       "name": "ERMASU BTR V",
       "unit": "V",
-      "value": 24.66,
+      "value": 26.01,
       "flags": 1,
       "class": 1
     },

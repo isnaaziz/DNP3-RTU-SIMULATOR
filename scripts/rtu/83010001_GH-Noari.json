@@ -50,7 +50,7 @@
       "index": 0,
       "name": "EXPRESS-1 IA",
       "unit": "A",
-      "value": 136.54,
+      "value": 149.97,
       "flags": 1,
       "class": 1
     },
@@ -59,7 +59,7 @@
       "index": 1,
       "name": "EXPRESS-1 IB",
       "unit": "A",
-      "value": 92.27,
+      "value": 113.45,
       "flags": 1,
       "class": 1
     },
@@ -68,7 +68,7 @@
       "index": 2,
       "name": "EXPRESS-1 IC",
       "unit": "A",
-      "value": 95.56,
+      "value": 134.82,
       "flags": 1,
       "class": 1
     },
@@ -77,7 +77,7 @@
       "index": 3,
       "name": "EXPRESS-1 I0",
       "unit": "A",
-      "value": 2.94,
+      "value": 0.43,
       "flags": 1,
       "class": 1
     },
@@ -86,7 +86,7 @@
       "index": 4,
       "name": "EXPRESS-1 VAB",
       "unit": "kV",
-      "value": 19.9,
+      "value": 20.18,
       "flags": 1,
       "class": 1
     },
@@ -95,7 +95,7 @@
       "index": 5,
       "name": "EXPRESS-1 VBC",
       "unit": "kV",
-      "value": 19.93,
+      "value": 20.4,
       "flags": 1,
       "class": 1
     },
@@ -104,7 +104,7 @@
       "index": 6,
       "name": "EXPRESS-1 VCA",
       "unit": "kV",
-      "value": 20.14,
+      "value": 20.24,
       "flags": 1,
       "class": 1
     },
@@ -113,7 +113,7 @@
       "index": 7,
       "name": "EXPRESS-1 V0",
       "unit": "kV",
-      "value": 0.18,
+      "value": 0.02,
       "flags": 1,
       "class": 1
     },
@@ -122,7 +122,7 @@
       "index": 8,
       "name": "EXPRESS-1 F",
       "unit": "Hz",
-      "value": 49.92,
+      "value": 50.05,
       "flags": 1,
       "class": 1
     },
@@ -131,7 +131,7 @@
       "index": 9,
       "name": "EXPRESS-1 P",
       "unit": "MW",
-      "value": 2.33,
+      "value": 1.28,
       "flags": 1,
       "class": 1
     },
@@ -518,7 +518,7 @@
       "index": 10,
       "name": "EXPRESS-1 Q",
       "unit": "MVAR",
-      "value": 0.52,
+      "value": 0.57,
       "flags": 1,
       "class": 1
     },
@@ -527,7 +527,7 @@
       "index": 11,
       "name": "EXPRESS-1 PF",
       "unit": "",
-      "value": 0.92,
+      "value": 0.86,
       "flags": 1,
       "class": 1
     },
@@ -572,7 +572,7 @@
       "index": 16,
       "name": "EXPRESS-2 IA",
       "unit": "A",
-      "value": 94.64,
+      "value": 81.42,
       "flags": 1,
       "class": 1
     },
@@ -581,7 +581,7 @@
       "index": 17,
       "name": "EXPRESS-2 IB",
       "unit": "A",
-      "value": 128.41,
+      "value": 126.31,
       "flags": 1,
       "class": 1
     },
@@ -590,7 +590,7 @@
       "index": 18,
       "name": "EXPRESS-2 IC",
       "unit": "A",
-      "value": 114.16,
+      "value": 145.55,
       "flags": 1,
       "class": 1
     },
@@ -599,7 +599,7 @@
       "index": 19,
       "name": "EXPRESS-2 I0",
       "unit": "A",
-      "value": 3.62,
+      "value": 4.85,
       "flags": 1,
       "class": 1
     },
@@ -608,7 +608,7 @@
       "index": 20,
       "name": "EXPRESS-2 VAB",
       "unit": "kV",
-      "value": 20.11,
+      "value": 20.24,
       "flags": 1,
       "class": 1
     },
@@ -617,7 +617,7 @@
       "index": 21,
       "name": "EXPRESS-2 VBC",
       "unit": "kV",
-      "value": 19.94,
+      "value": 20.21,
       "flags": 1,
       "class": 1
     },
@@ -626,7 +626,7 @@
       "index": 22,
       "name": "EXPRESS-2 VCA",
       "unit": "kV",
-      "value": 19.92,
+      "value": 20.45,
       "flags": 1,
       "class": 1
     },
@@ -635,7 +635,7 @@
       "index": 23,
       "name": "EXPRESS-2 V0",
       "unit": "kV",
-      "value": 0.17,
+      "value": 0.05,
       "flags": 1,
       "class": 1
     },
@@ -644,7 +644,7 @@
       "index": 24,
       "name": "EXPRESS-2 F",
       "unit": "Hz",
-      "value": 50.1,
+      "value": 49.9,
       "flags": 1,
       "class": 1
     },
@@ -653,7 +653,7 @@
       "index": 25,
       "name": "EXPRESS-2 P",
       "unit": "MW",
-      "value": 1.58,
+      "value": 2.8,
       "flags": 1,
       "class": 1
     },
@@ -662,7 +662,7 @@
       "index": 26,
       "name": "EXPRESS-2 Q",
       "unit": "MVAR",
-      "value": 0.3,
+      "value": 0.78,
       "flags": 1,
       "class": 1
     },
@@ -671,7 +671,7 @@
       "index": 27,
       "name": "EXPRESS-2 PF",
       "unit": "",
-      "value": 0.86,
+      "value": 0.89,
       "flags": 1,
       "class": 1
     },
@@ -716,7 +716,7 @@
       "index": 32,
       "name": "BAMPEL IA",
       "unit": "A",
-      "value": 139.95,
+      "value": 138.69,
       "flags": 1,
       "class": 1
     },
@@ -725,7 +725,7 @@
       "index": 33,
       "name": "BAMPEL IB",
       "unit": "A",
-      "value": 83.52,
+      "value": 91.08,
       "flags": 1,
       "class": 1
     },
@@ -734,7 +734,7 @@
       "index": 34,
       "name": "BAMPEL IC",
       "unit": "A",
-      "value": 128.02,
+      "value": 91.68,
       "flags": 1,
       "class": 1
     },
@@ -743,7 +743,7 @@
       "index": 35,
       "name": "BAMPEL I0",
       "unit": "A",
-      "value": 0.66,
+      "value": 1.12,
       "flags": 1,
       "class": 1
     },
@@ -752,7 +752,7 @@
       "index": 36,
       "name": "BAMPEL VAB",
       "unit": "kV",
-      "value": 20.52,
+      "value": 20.21,
       "flags": 1,
       "class": 1
     },
@@ -761,7 +761,7 @@
       "index": 37,
       "name": "BAMPEL VBC",
       "unit": "kV",
-      "value": 20.01,
+      "value": 20.3,
       "flags": 1,
       "class": 1
     },
@@ -770,7 +770,7 @@
       "index": 38,
       "name": "BAMPEL VCA",
       "unit": "kV",
-      "value": 20.54,
+      "value": 20.2,
       "flags": 1,
       "class": 1
     },
@@ -779,7 +779,7 @@
       "index": 39,
       "name": "BAMPEL V0",
       "unit": "kV",
-      "value": 0.19,
+      "value": 0.15,
       "flags": 1,
       "class": 1
     },
@@ -788,7 +788,7 @@
       "index": 40,
       "name": "BAMPEL F",
       "unit": "Hz",
-      "value": 49.99,
+      "value": 50.02,
       "flags": 1,
       "class": 1
     },
@@ -797,7 +797,7 @@
       "index": 41,
       "name": "BAMPEL P",
       "unit": "MW",
-      "value": 1.04,
+      "value": 1.92,
       "flags": 1,
       "class": 1
     },
@@ -806,7 +806,7 @@
       "index": 42,
       "name": "BAMPEL Q",
       "unit": "MVAR",
-      "value": 0.46,
+      "value": 0.88,
       "flags": 1,
       "class": 1
     },
@@ -815,7 +815,7 @@
       "index": 43,
       "name": "BAMPEL PF",
       "unit": "",
-      "value": 0.9,
+      "value": 0.87,
       "flags": 1,
       "class": 1
     },
@@ -860,7 +860,7 @@
       "index": 48,
       "name": "BIANGKUK IA",
       "unit": "A",
-      "value": 107.57,
+      "value": 82.81,
       "flags": 1,
       "class": 1
     },
@@ -869,7 +869,7 @@
       "index": 49,
       "name": "BIANGKUK IB",
       "unit": "A",
-      "value": 91.94,
+      "value": 95.36,
       "flags": 1,
       "class": 1
     },
@@ -878,7 +878,7 @@
       "index": 50,
       "name": "BIANGKUK IC",
       "unit": "A",
-      "value": 133.96,
+      "value": 137.53,
       "flags": 1,
       "class": 1
     },
@@ -887,7 +887,7 @@
       "index": 51,
       "name": "BIANGKUK I0",
       "unit": "A",
-      "value": 4.26,
+      "value": 2.45,
       "flags": 1,
       "class": 1
     },
@@ -896,7 +896,7 @@
       "index": 52,
       "name": "BIANGKUK VAB",
       "unit": "kV",
-      "value": 20,
+      "value": 20.15,
       "flags": 1,
       "class": 1
     },
@@ -905,7 +905,7 @@
       "index": 53,
       "name": "BIANGKUK VBC",
       "unit": "kV",
-      "value": 19.82,
+      "value": 19.83,
       "flags": 1,
       "class": 1
     },
@@ -914,7 +914,7 @@
       "index": 54,
       "name": "BIANGKUK VCA",
       "unit": "kV",
-      "value": 19.9,
+      "value": 20.15,
       "flags": 1,
       "class": 1
     },
@@ -923,7 +923,7 @@
       "index": 55,
       "name": "BIANGKUK V0",
       "unit": "kV",
-      "value": 0,
+      "value": 0.02,
       "flags": 1,
       "class": 1
     },
@@ -932,7 +932,7 @@
       "index": 56,
       "name": "BIANGKUK F",
       "unit": "Hz",
-      "value": 49.93,
+      "value": 49.92,
       "flags": 1,
       "class": 1
     },
@@ -941,7 +941,7 @@
       "index": 57,
       "name": "BIANGKUK P",
       "unit": "MW",
-      "value": 1.87,
+      "value": 2.89,
       "flags": 1,
       "class": 1
     },
@@ -950,7 +950,7 @@
       "index": 58,
       "name": "BIANGKUK Q",
       "unit": "MVAR",
-      "value": 0.34,
+      "value": 0.69,
       "flags": 1,
       "class": 1
     },
@@ -959,7 +959,7 @@
       "index": 59,
       "name": "BIANGKUK PF",
       "unit": "",
-      "value": 0.88,
+      "value": 0.95,
       "flags": 1,
       "class": 1
     },
@@ -1004,7 +1004,7 @@
       "index": 64,
       "name": "MULI IA",
       "unit": "A",
-      "value": 136.94,
+      "value": 112.2,
       "flags": 1,
       "class": 1
     },
@@ -1013,7 +1013,7 @@
       "index": 65,
       "name": "MULI IB",
       "unit": "A",
-      "value": 86.91,
+      "value": 96.97,
       "flags": 1,
       "class": 1
     },
@@ -1022,7 +1022,7 @@
       "index": 66,
       "name": "MULI IC",
       "unit": "A",
-      "value": 121.86,
+      "value": 96.47,
       "flags": 1,
       "class": 1
     },
@@ -1031,7 +1031,7 @@
       "index": 67,
       "name": "MULI I0",
       "unit": "A",
-      "value": 4.95,
+      "value": 0.42,
       "flags": 1,
       "class": 1
     },
@@ -1040,7 +1040,7 @@
       "index": 68,
       "name": "MULI VAB",
       "unit": "kV",
-      "value": 19.88,
+      "value": 19.99,
       "flags": 1,
       "class": 1
     },
@@ -1049,7 +1049,7 @@
       "index": 69,
       "name": "MULI VBC",
       "unit": "kV",
-      "value": 19.97,
+      "value": 20.44,
       "flags": 1,
       "class": 1
     },
@@ -1058,7 +1058,7 @@
       "index": 70,
       "name": "MULI VCA",
       "unit": "kV",
-      "value": 20.11,
+      "value": 20.18,
       "flags": 1,
       "class": 1
     },
@@ -1067,7 +1067,7 @@
       "index": 71,
       "name": "MULI V0",
       "unit": "kV",
-      "value": 0.11,
+      "value": 0.13,
       "flags": 1,
       "class": 1
     },
@@ -1076,7 +1076,7 @@
       "index": 72,
       "name": "MULI F",
       "unit": "Hz",
-      "value": 49.98,
+      "value": 50.05,
       "flags": 1,
       "class": 1
     },
@@ -1085,7 +1085,7 @@
       "index": 73,
       "name": "MULI P",
       "unit": "MW",
-      "value": 2.83,
+      "value": 1.91,
       "flags": 1,
       "class": 1
     },
@@ -1094,7 +1094,7 @@
       "index": 74,
       "name": "MULI Q",
       "unit": "MVAR",
-      "value": 0.4,
+      "value": 0.57,
       "flags": 1,
       "class": 1
     },
@@ -1103,7 +1103,7 @@
       "index": 75,
       "name": "MULI PF",
       "unit": "",
-      "value": 0.94,
+      "value": 0.96,
       "flags": 1,
       "class": 1
     },
@@ -1148,7 +1148,7 @@
       "index": 80,
       "name": "EXPRESS-1 KWH EXP",
       "unit": "kWh",
-      "value": 11578.73,
+      "value": 47798,
       "flags": 1,
       "class": 1
     },
@@ -1157,7 +1157,7 @@
       "index": 81,
       "name": "EXPRESS-1 KWH IMP",
       "unit": "kWh",
-      "value": 29042.57,
+      "value": 22829.56,
       "flags": 1,
       "class": 1
     },
@@ -1166,7 +1166,7 @@
       "index": 82,
       "name": "EXPRESS-1 KVARH EXP",
       "unit": "kVArh",
-      "value": 14340.15,
+      "value": 5939.2,
       "flags": 1,
       "class": 1
     },
@@ -1175,7 +1175,7 @@
       "index": 83,
       "name": "EXPRESS-1 KVARH IMP",
       "unit": "kVArh",
-      "value": 5262.6,
+      "value": 5725.06,
       "flags": 1,
       "class": 1
     },
@@ -1184,7 +1184,7 @@
       "index": 84,
       "name": "EXPRESS-2 KWH EXP",
       "unit": "kWh",
-      "value": 34798.36,
+      "value": 36888.02,
       "flags": 1,
       "class": 1
     },
@@ -1193,7 +1193,7 @@
       "index": 85,
       "name": "EXPRESS-2 KWH IMP",
       "unit": "kWh",
-      "value": 27052,
+      "value": 48376.41,
       "flags": 1,
       "class": 1
     },
@@ -1202,7 +1202,7 @@
       "index": 86,
       "name": "EXPRESS-2 KVARH EXP",
       "unit": "kVArh",
-      "value": 13781.24,
+      "value": 9458.61,
       "flags": 1,
       "class": 1
     },
@@ -1211,7 +1211,7 @@
       "index": 87,
       "name": "EXPRESS-2 KVARH IMP",
       "unit": "kVArh",
-      "value": 4126.53,
+      "value": 3763.51,
       "flags": 1,
       "class": 1
     },
@@ -1220,7 +1220,7 @@
       "index": 88,
       "name": "BAMPEL KWH EXP",
       "unit": "kWh",
-      "value": 46544.89,
+      "value": 17757.09,
       "flags": 1,
       "class": 1
     },
@@ -1229,7 +1229,7 @@
       "index": 89,
       "name": "BAMPEL KWH IMP",
       "unit": "kWh",
-      "value": 14662.3,
+      "value": 47129.04,
       "flags": 1,
       "class": 1
     },
@@ -1238,7 +1238,7 @@
       "index": 90,
       "name": "BAMPEL KVARH EXP",
       "unit": "kVArh",
-      "value": 4804.51,
+      "value": 14974.06,
       "flags": 1,
       "class": 1
     },
@@ -1247,7 +1247,7 @@
       "index": 91,
       "name": "BAMPEL KVARH IMP",
       "unit": "kVArh",
-      "value": 9675.2,
+      "value": 6743.49,
       "flags": 1,
       "class": 1
     },
@@ -1256,7 +1256,7 @@
       "index": 92,
       "name": "BIANGKUK KWH EXP",
       "unit": "kWh",
-      "value": 29945.54,
+      "value": 25529.61,
       "flags": 1,
       "class": 1
     },
@@ -1265,7 +1265,7 @@
       "index": 93,
       "name": "BIANGKUK KWH IMP",
       "unit": "kWh",
-      "value": 16421.62,
+      "value": 19092.25,
       "flags": 1,
       "class": 1
     },
@@ -1274,7 +1274,7 @@
       "index": 94,
       "name": "BIANGKUK KVARH EXP",
       "unit": "kVArh",
-      "value": 3362.72,
+      "value": 9472.75,
       "flags": 1,
       "class": 1
     },
@@ -1283,7 +1283,7 @@
       "index": 95,
       "name": "BIANGKUK KVARH IMP",
       "unit": "kVArh",
-      "value": 4632.86,
+      "value": 7167.33,
       "flags": 1,
       "class": 1
     },
@@ -1292,7 +1292,7 @@
       "index": 96,
       "name": "MULI KWH EXP",
       "unit": "kWh",
-      "value": 30466.72,
+      "value": 24381.91,
       "flags": 1,
       "class": 1
     },
@@ -1301,7 +1301,7 @@
       "index": 97,
       "name": "MULI KWH IMP",
       "unit": "kWh",
-      "value": 23343.92,
+      "value": 49620.31,
       "flags": 1,
       "class": 1
     },
@@ -1310,7 +1310,7 @@
       "index": 98,
       "name": "MULI KVARH EXP",
       "unit": "kVArh",
-      "value": 14107.36,
+      "value": 5911.98,
       "flags": 1,
       "class": 1
     },
@@ -1319,7 +1319,7 @@
       "index": 99,
       "name": "MULI KVARH IMP",
       "unit": "kVArh",
-      "value": 9353.68,
+      "value": 6691.97,
       "flags": 1,
       "class": 1
     },
@@ -1328,7 +1328,7 @@
       "index": 100,
       "name": "EXPRESS-1 VA",
       "unit": "kV",
-      "value": 11.65,
+      "value": 11.69,
       "flags": 1,
       "class": 1
     },
@@ -1337,7 +1337,7 @@
       "index": 101,
       "name": "EXPRESS-1 VB",
       "unit": "kV",
-      "value": 11.82,
+      "value": 11.53,
       "flags": 1,
       "class": 1
     },
@@ -1346,7 +1346,7 @@
       "index": 102,
       "name": "EXPRESS-1 VC",
       "unit": "kV",
-      "value": 11.69,
+      "value": 11.77,
       "flags": 1,
       "class": 1
     },
@@ -1355,7 +1355,7 @@
       "index": 103,
       "name": "EXPRESS-2 VA",
       "unit": "kV",
-      "value": 11.47,
+      "value": 11.61,
       "flags": 1,
       "class": 1
     },
@@ -1364,7 +1364,7 @@
       "index": 104,
       "name": "EXPRESS-2 VB",
       "unit": "kV",
-      "value": 11.57,
+      "value": 11.85,
       "flags": 1,
       "class": 1
     },
@@ -1373,7 +1373,7 @@
       "index": 105,
       "name": "EXPRESS-2 VC",
       "unit": "kV",
-      "value": 11.7,
+      "value": 11.87,
       "flags": 1,
       "class": 1
     },
@@ -1382,7 +1382,7 @@
       "index": 106,
       "name": "BAMPEL VA",
       "unit": "kV",
-      "value": 11.87,
+      "value": 11.8,
       "flags": 1,
       "class": 1
     },
@@ -1391,7 +1391,7 @@
       "index": 107,
       "name": "BAMPEL VB",
       "unit": "kV",
-      "value": 11.7,
+      "value": 11.62,
       "flags": 1,
       "class": 1
     },
@@ -1400,7 +1400,7 @@
       "index": 108,
       "name": "BAMPEL VC",
       "unit": "kV",
-      "value": 11.86,
+      "value": 11.59,
       "flags": 1,
       "class": 1
     },
@@ -1409,7 +1409,7 @@
       "index": 109,
       "name": "BIANGKUK VA",
       "unit": "kV",
-      "value": 11.55,
+      "value": 11.69,
       "flags": 1,
       "class": 1
     },
@@ -1418,7 +1418,7 @@
       "index": 110,
       "name": "BIANGKUK VB",
       "unit": "kV",
-      "value": 11.64,
+      "value": 11.51,
       "flags": 1,
       "class": 1
     },
@@ -1427,7 +1427,7 @@
       "index": 111,
       "name": "BIANGKUK VC",
       "unit": "kV",
-      "value": 11.75,
+      "value": 11.42,
       "flags": 1,
       "class": 1
     },
@@ -1436,7 +1436,7 @@
       "index": 112,
       "name": "MULI VA",
       "unit": "kV",
-      "value": 11.7,
+      "value": 11.54,
       "flags": 1,
       "class": 1
     },
@@ -1454,7 +1454,7 @@
       "index": 114,
       "name": "MULI VC",
       "unit": "kV",
-      "value": 11.87,
+      "value": 11.52,
       "flags": 1,
       "class": 1
     },
