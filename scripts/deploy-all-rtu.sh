@@ -60,8 +60,9 @@ kubectl apply -f "$WORK/services.yaml"
 kubectl -n "$NAMESPACE" get svc -l app="$STS" -o name | sed 's|service/||' \
   | grep -vxF -e "$STS" "${SERVICES[@]/#/-e}" \
   | xargs -r kubectl -n "$NAMESPACE" delete svc
-# Pod lama hanya memuat seed saat data kosong, jadi restart agar semua memuat isi terbaru.
-kubectl -n "$NAMESPACE" rollout restart statefulset/"$STS"
+# Pod lama hanya memuat seed saat data kosong, jadi buat ulang semua pod sekaligus
+# (rollout restart StatefulSet mengganti satu per satu: 140 pod bisa makan 10-20 menit).
+kubectl -n "$NAMESPACE" delete pod -l app="$STS" --wait=false
 
 NODE_IP="$(kubectl get nodes -o jsonpath='{.items[0].status.addresses[?(@.type=="InternalIP")].address}')"
 MAP="scripts/rtu-map.csv"
